@@ -29978,6 +29978,121 @@ window.GWM_LATEST_BUNDLE = {
         }
       ]
     },
+    "v10_2_simulated_day": {
+      "racedate": "2026-12-23",
+      "season": "2026/27",
+      "stake": 230.0,
+      "return": 250.0,
+      "pnl": 20.0,
+      "roi_pct": 8.7,
+      "stake_races": [
+        7,
+        9
+      ],
+      "tickets": [
+        {
+          "race_no": 7,
+          "post_time": "21:45",
+          "bet_type": "位置Q",
+          "horses": [
+            "10 明德輝煌",
+            "7 烈焰光芒"
+          ],
+          "combo": "10 明德輝煌＋7 烈焰光芒",
+          "stake": 50,
+          "mkt_odds": 3.2,
+          "fair_odds": 2.5,
+          "ev_pct": 27.4,
+          "reason": "moderate 雙強位置Q核心",
+          "return": 162.5,
+          "hit": true
+        },
+        {
+          "race_no": 7,
+          "post_time": "21:45",
+          "bet_type": "連贏",
+          "horses": [
+            "10 明德輝煌",
+            "7 烈焰光芒"
+          ],
+          "combo": "10 明德輝煌＋7 烈焰光芒",
+          "stake": 20,
+          "mkt_odds": 7.4,
+          "fair_odds": 5.8,
+          "ev_pct": 27.2,
+          "reason": "moderate 連贏增值",
+          "return": 0.0,
+          "hit": false
+        },
+        {
+          "race_no": 7,
+          "post_time": "21:45",
+          "bet_type": "位置Q",
+          "horses": [
+            "10 明德輝煌",
+            "8 喵喵怪"
+          ],
+          "combo": "10 明德輝煌＋8 喵喵怪",
+          "stake": 10,
+          "mkt_odds": 3.1,
+          "fair_odds": 3.1,
+          "ev_pct": 1.0,
+          "reason": "主推拖第三強防冷腳",
+          "return": 31.5,
+          "hit": true
+        },
+        {
+          "race_no": 9,
+          "post_time": "22:50",
+          "bet_type": "獨贏",
+          "horses": [
+            "5 幸運派彩"
+          ],
+          "combo": "5 幸運派彩",
+          "stake": 20,
+          "mkt_odds": 3.0,
+          "fair_odds": 3.04,
+          "ev_pct": -1.3,
+          "reason": "強結構/正溢價首選 (32.89%)",
+          "return": 56.0,
+          "hit": true
+        },
+        {
+          "race_no": 9,
+          "post_time": "22:50",
+          "bet_type": "連贏",
+          "horses": [
+            "5 幸運派彩",
+            "12 盈好威楓"
+          ],
+          "combo": "5 幸運派彩＋12 盈好威楓",
+          "stake": 90,
+          "mkt_odds": 5.8,
+          "fair_odds": 6.9,
+          "ev_pct": -16.2,
+          "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
+          "return": 0.0,
+          "hit": false
+        },
+        {
+          "race_no": 9,
+          "post_time": "22:50",
+          "bet_type": "位置Q",
+          "horses": [
+            "5 幸運派彩",
+            "12 盈好威楓"
+          ],
+          "combo": "5 幸運派彩＋12 盈好威楓",
+          "stake": 40,
+          "mkt_odds": 2.2,
+          "fair_odds": 3.1,
+          "ev_pct": -28.2,
+          "reason": "位置Q三甲保護墊",
+          "return": 0.0,
+          "hit": false
+        }
+      ]
+    },
     "v10_1_simulated_day": {
       "racedate": "2026-12-26",
       "season": "2026/27",
@@ -30842,7 +30957,7 @@ window.GWM_LATEST_BUNDLE = {
           }
         },
         {
-          "label": "舊版基準 v10.0（未修新馬6仗Bug＋常規買三/四重彩＋無假大熱/單位置門檻）",
+          "label": "初代基準 v10.0（每期硬性 $500＋常規買三/四重彩＋未修新馬6仗Bug）",
           "code": "v10.0_legacy",
           "total_meetings": 108,
           "total_races": 1012,
@@ -31263,11 +31378,11 @@ window.GWM_LATEST_BUNDLE = {
             "2025/26": {
               "meetings": 76,
               "races": 721,
-              "stake": 38000.0,
-              "return": 35760.5,
-              "pnl": -2239.5,
-              "roi_pct": -5.89,
-              "win_day_pct": 38.2,
+              "stake": 20530.0,
+              "return": 21824.5,
+              "pnl": 1294.5,
+              "roi_pct": 6.31,
+              "win_day_pct": 40.8,
               "log_loss": 2.0805,
               "top1_hit_pct": 28.15
             },
@@ -31516,11 +31631,11 @@ window.GWM_LATEST_BUNDLE = {
             "2025/26": {
               "meetings": 76,
               "races": 721,
-              "stake": 38000.0,
-              "return": 36166.5,
-              "pnl": -1833.5,
-              "roi_pct": -4.83,
-              "win_day_pct": 39.5,
+              "stake": 23100.0,
+              "return": 24515.5,
+              "pnl": 1415.5,
+              "roi_pct": 6.13,
+              "win_day_pct": 44.7,
               "log_loss": 2.0805,
               "top1_hit_pct": 28.15
             },
@@ -32067,6 +32182,7 @@ window.GWM_LATEST_BUNDLE = {
         "edge_notes": [
           "五班高雜訊(-35)"
         ],
+        "is_staked_v10_2": false,
         "is_staked_v10_1": false,
         "v10_top3": [
           {
@@ -32490,6 +32606,7 @@ window.GWM_LATEST_BUNDLE = {
         "edge_notes": [
           "主連贏過熱-46.2%(-10)"
         ],
+        "is_staked_v10_2": false,
         "is_staked_v10_1": false,
         "v10_top3": [
           {

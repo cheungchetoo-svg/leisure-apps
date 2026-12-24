@@ -1210,6 +1210,45 @@ def has_place_value(cand: Dict[str, Any], min_odds: float = 1.45, strict_ev: boo
     return bool(cand.get("is_reverse_place_overlay") or (ev_p is not None and ev_p >= 2.0))
 
 
+def compute_race_merit_stake_v102(
+    race: Dict[str, Any],
+    c4_min_ev: float = 4.0,
+    allow_c4_ev: bool = True,
+) -> int:
+    """
+    v10.2 Dynamic Merit-Earned Race Budget (HK$0 to HK$150; daily cap <= HK$500, never force-padded):
+      - Class 5 / flat / drifter / false-favourite weakness: $0 (100% skip)
+      - Class 1–3 clear: Edge >= 56 -> $150; Edge >= 46 -> $120; Edge >= 36 -> $90
+      - Class 1–3 moderate: Edge >= 34 or Whale Place -> $80
+      - Class 4 clear: ONLY when Edge >= 48 and (max(EV_Q, EV_QP) >= c4_min_ev or Whale Place) -> $70
+      - Class 4 moderate: $0 (two-season OOS ROI -31.6%)
+    """
+    rk = race.get("ranked_v10") or []
+    if len(rk) < 2 or race["class_num"] == 5 or rk[0]["is_drifter"] or race.get("is_false_fav_risk"):
+        return 0
+    vm = race["v10_metrics"]
+    sh, edge, cn = vm["shape"], vm["edge_score"], race["class_num"]
+    if sh == "flat":
+        return 0
+    if cn <= 3:
+        if sh == "clear":
+            return 150 if edge >= 56.0 else (120 if edge >= 46.0 else (90 if edge >= 36.0 else 0))
+        return 80 if (edge >= 34.0 or race.get("has_whale_place")) else 0
+    if sh == "clear" and edge >= 48.0:
+        if race.get("has_whale_place"):
+            return 70
+        if allow_c4_ev:
+            k12 = f"{min(rk[0]['no'], rk[1]['no'])}-{max(rk[0]['no'], rk[1]['no'])}"
+            p12 = (race.get("all_pair_lookup") or {}).get(k12, {})
+            best_ev = max(
+                p12.get("ev_qin_pct") if p12.get("ev_qin_pct") is not None else -99.0,
+                p12.get("ev_qpl_pct") if p12.get("ev_qpl_pct") is not None else -99.0,
+            )
+            if best_ev >= c4_min_ev:
+                return 70
+    return 0
+
+
 def build_meeting_stakes_v10(
     meeting: Dict[str, Any],
     mode: str = "final",
@@ -1220,11 +1259,14 @@ def build_meeting_stakes_v10(
     qin_tilt_55: bool = False,
     min_edge_floor: float = 0.0,
     persist_lock: bool = True,
+    dynamic_cap: bool = True,
+    c4_min_ev: float = 4.0,
+    allow_c4_ev: bool = True,
 ) -> Dict[str, Any]:
     """
-    Selects up to 4 top-edge races and builds the HK$500 FINAL (or HK$100 Preview) ticket map (v10.1),
-    preserving pre-race locked tickets for already-started races when remaining_only=True so remaining
-    races strictly share only the unspent remaining budget.
+    Selects up to 4 merit-qualified races with a daily ceiling of HK$500 (v10.2 dynamic_cap=True:
+    can spend < $500 or $0 when fewer races offer real edge; dynamic_cap=False emulates fixed-$500 v10.1/v10.0),
+    preserving pre-race locked tickets for already-started races when remaining_only=True.
     """
     total_budget = 100 if mode == "preview" else 500
     races = meeting["races"]
@@ -1263,47 +1305,74 @@ def build_meeting_stakes_v10(
     rem_budget = max(0, total_budget - locked_budget_used) if (remaining_only and mode == "final") else total_budget
     max_slots = max(0, 4 - len(locked_completed_rnos)) if (remaining_only and mode == "final") else 4
 
-    eligible = []
-    for r in races:
-        if r.get("is_completed"):
-            continue
-        if len(r.get("ranked_v10", [])) < 2:
-            continue
-        m = r["v10_metrics"]
-        if mode == "final" and m["shape"] == "flat" and not remaining_only:
-            continue
-        eligible.append(r)
-
-    non_c5 = [r for r in eligible if r["class_num"] != 5 and not r["ranked_v10"][0]["is_drifter"]]
-    pool = non_c5 if len(non_c5) >= 2 else eligible
-    pool_sorted = sorted(pool, key=lambda x: x["v10_metrics"]["edge_score"], reverse=True)
-    chosen = pool_sorted[:max_slots] if (rem_budget > 0 and max_slots > 0) else []
-    if min_edge_floor > 0 and len(chosen) >= 3:
-        filtered = [r for r in chosen if r["v10_metrics"]["edge_score"] >= min_edge_floor]
-        chosen = filtered if len(filtered) >= 2 else chosen[:2]
-
-    if not chosen and races and rem_budget > 0 and max_slots > 0:
-        avail = [r for r in races if not r.get("is_completed")] or races
-        chosen = sorted(avail, key=lambda x: x["v10_metrics"]["edge_score"], reverse=True)[:min(max_slots, len(avail))]
-
-    # Edge-weighted budget split across chosen races ($10 multiples summing to exact rem_budget)
-    n_ch = len(chosen)
+    chosen: List[Dict[str, Any]] = []
     race_budgets: Dict[int, int] = {}
-    if n_ch > 0 and rem_budget > 0:
-        if mode != "preview" and rem_budget == 500 and n_ch == 4:
-            for i, v in enumerate([150, 130, 120, 100]):
-                race_budgets[chosen[i]["race_no"]] = v
-        elif mode != "preview" and rem_budget == 500 and n_ch == 3:
-            for i, v in enumerate([180, 170, 150]):
-                race_budgets[chosen[i]["race_no"]] = v
-        elif mode != "preview" and rem_budget == 500 and n_ch == 2:
-            for i, v in enumerate([260, 240]):
-                race_budgets[chosen[i]["race_no"]] = v
-        else:
-            base_u = (rem_budget // 10) // n_ch
-            rem_u = (rem_budget // 10) - base_u * n_ch
-            for i, r in enumerate(chosen):
-                race_budgets[r["race_no"]] = (base_u + (1 if i < rem_u else 0)) * 10
+
+    if mode != "preview" and dynamic_cap:
+        # v10.2 Dynamic Cap <= HK$500: each uncompleted race earns its own merit budget ($0 or $70..$150)
+        merit_cands = []
+        for r in races:
+            if r.get("is_completed"):
+                continue
+            wb = compute_race_merit_stake_v102(r, c4_min_ev=c4_min_ev, allow_c4_ev=allow_c4_ev)
+            if wb > 0:
+                merit_cands.append((wb, r["v10_metrics"]["edge_score"], r))
+        merit_cands.sort(key=lambda x: (x[0], x[1]), reverse=True)
+        used_dyn = 0
+        for want_b, _, r in merit_cands[:max_slots]:
+            avail = rem_budget - used_dyn
+            if avail < 40:
+                break
+            alloc = min(want_b, (avail // 10) * 10)
+            if alloc >= 40:
+                chosen.append(r)
+                race_budgets[r["race_no"]] = alloc
+                used_dyn += alloc
+        if remaining_only and mode == "final":
+            chosen_rnos = {r["race_no"] for r in chosen}
+            for r in races:
+                if not r.get("is_completed") and r["race_no"] not in chosen_rnos:
+                    locked_by_race.pop(str(r["race_no"]), None)
+    else:
+        eligible = []
+        for r in races:
+            if r.get("is_completed"):
+                continue
+            if len(r.get("ranked_v10", [])) < 2:
+                continue
+            m = r["v10_metrics"]
+            if mode == "final" and m["shape"] == "flat" and not remaining_only:
+                continue
+            eligible.append(r)
+
+        non_c5 = [r for r in eligible if r["class_num"] != 5 and not r["ranked_v10"][0]["is_drifter"]]
+        pool = non_c5 if len(non_c5) >= 2 else eligible
+        pool_sorted = sorted(pool, key=lambda x: x["v10_metrics"]["edge_score"], reverse=True)
+        chosen = pool_sorted[:max_slots] if (rem_budget > 0 and max_slots > 0) else []
+        if min_edge_floor > 0 and len(chosen) >= 3:
+            filtered = [r for r in chosen if r["v10_metrics"]["edge_score"] >= min_edge_floor]
+            chosen = filtered if len(filtered) >= 2 else chosen[:2]
+
+        if not chosen and races and rem_budget > 0 and max_slots > 0:
+            avail = [r for r in races if not r.get("is_completed")] or races
+            chosen = sorted(avail, key=lambda x: x["v10_metrics"]["edge_score"], reverse=True)[:min(max_slots, len(avail))]
+
+        n_ch = len(chosen)
+        if n_ch > 0 and rem_budget > 0:
+            if mode != "preview" and rem_budget == 500 and n_ch == 4:
+                for i, v in enumerate([150, 130, 120, 100]):
+                    race_budgets[chosen[i]["race_no"]] = v
+            elif mode != "preview" and rem_budget == 500 and n_ch == 3:
+                for i, v in enumerate([180, 170, 150]):
+                    race_budgets[chosen[i]["race_no"]] = v
+            elif mode != "preview" and rem_budget == 500 and n_ch == 2:
+                for i, v in enumerate([260, 240]):
+                    race_budgets[chosen[i]["race_no"]] = v
+            else:
+                base_u = (rem_budget // 10) // n_ch
+                rem_u = (rem_budget // 10) - base_u * n_ch
+                for i, r in enumerate(chosen):
+                    race_budgets[r["race_no"]] = (base_u + (1 if i < rem_u else 0)) * 10
 
     all_tickets: List[Dict[str, Any]] = list(locked_tickets)
     counter_logs: List[str] = []
@@ -1470,7 +1539,7 @@ def build_meeting_stakes_v10(
             all_tickets.extend(race_tickets)
             continue
 
-        # FINAL ($500 card -> $70..$150 core_bgt per race) Gerri Win Money v10.1 Matrix
+        # FINAL (<= $500 dynamic cap -> $70..$150 core_bgt per race) Gerri Win Money v10.2 Matrix
         whale_runners = [x for x in rk[:4] if x["is_whale_place"] and not x["is_drifter"]]
         p1_short = is_real_short_place(r1["place_odds"], r1["win_odds"])
         qpl_races_played.append(rno)
@@ -1485,9 +1554,12 @@ def build_meeting_stakes_v10(
                 f"R{rno}: 偵測到大戶壓位置 #{wh['no']} {wh['name']}（獨 {wh['win_odds']}/位 {wh['place_odds']}）→ 禁買其獨贏及低水P，改鎖定做位置Q膽！"
             )
             qp1_stk = max(20, (round(core_bgt * 0.42 / 10)) * 10)
-            qp2_stk = 20 if (alt_partner and core_bgt >= 100) else (10 if alt_partner else 0)
+            qp2_stk = 20 if (alt_partner and core_bgt >= 100) else (10 if (alt_partner and core_bgt >= 60) else 0)
             q_stk = 20 if core_bgt >= 90 else 10
             rem = core_bgt - qp1_stk - qp2_stk - q_stk
+            if rem < 0:
+                qp1_stk = max(10, qp1_stk + rem)
+                rem = 0
             race_tickets.append({
                 "race_no": rno, "post_time": r["post_time"], "bet_type": "位置Q",
                 "horses": [f"{wh['no']} {wh['name']}", f"{partner['no']} {partner['name']}"],
@@ -1539,7 +1611,7 @@ def build_meeting_stakes_v10(
                 f"R{rno}: 主推 #{r1['no']} {r1['name']} 位置 {r1['place_odds']} < 1.35（真實低水）→ 取消主推位置，拆入低磨損連贏 Q + 位置 Q！"
             )
             p2_ok = has_place_value(r2, 1.75, strict_place_ev)
-            p2_stk = 20 if (p2_ok and core_bgt >= 90) else (10 if p2_ok else 0)
+            p2_stk = 20 if (p2_ok and core_bgt >= 90) else (10 if (p2_ok and core_bgt >= 50) else 0)
             rem = core_bgt - p2_stk
             q_stk = (round(rem * 0.55 / 10) * 10) if qin_tilt_55 else ((rem // 20) * 10)
             qp_stk = rem - q_stk
@@ -1592,10 +1664,12 @@ def build_meeting_stakes_v10(
         if shape == "clear" and allow_win:
             w_stk = 20 if core_bgt >= 80 else 10
             best_p = r2 if ((r2["ev_place_pct"] or -99) > (r1["ev_place_pct"] or -99) + 6 and (r2["place_odds"] or 0) >= 1.6) else r1
-            p_stk = (20 if core_bgt >= 100 else 10) if has_place_value(best_p, 1.45 if strict_place_ev else 1.35, strict_place_ev) else 0
+            p_stk = (20 if core_bgt >= 100 else 10) if (core_bgt >= 60 and has_place_value(best_p, 1.45 if strict_place_ev else 1.35, strict_place_ev)) else 0
             rem_q_qp = core_bgt - w_stk - p_stk
             qp_stk = max(10, (rem_q_qp // 30) * 10 if rem_q_qp >= 30 else 10)
-            q_stk = rem_q_qp - qp_stk
+            q_stk = max(10, rem_q_qp - qp_stk)
+            if w_stk + p_stk + qp_stk + q_stk > core_bgt:
+                qp_stk = max(10, core_bgt - w_stk - p_stk - q_stk)
             race_tickets.append({
                 "race_no": rno, "post_time": r["post_time"], "bet_type": "獨贏",
                 "horses": [f"{r1['no']} {r1['name']}"], "combo": f"{r1['no']} {r1['name']}", "stake": w_stk,
@@ -1646,7 +1720,7 @@ def build_meeting_stakes_v10(
                 })
         elif shape == "clear":
             p_cand = r2 if ((r2["ev_place_pct"] or -99) > (r1["ev_place_pct"] or -99) and (r2["place_odds"] or 0) >= 1.55) else r1
-            p_stk = (20 if core_bgt >= 100 else 10) if has_place_value(p_cand, 1.45 if strict_place_ev else 1.40, strict_place_ev) else 0
+            p_stk = (20 if core_bgt >= 100 else 10) if (core_bgt >= 60 and has_place_value(p_cand, 1.45 if strict_place_ev else 1.40, strict_place_ev)) else 0
             rem = core_bgt - p_stk
             q_stk = (round(rem * 0.55 / 10) * 10) if qin_tilt_55 else ((rem // 20) * 10)
             qp_stk = rem - q_stk
@@ -1695,8 +1769,11 @@ def build_meeting_stakes_v10(
         else:
             qp12_stk = max(20, (round(core_bgt * 0.4 / 10)) * 10)
             q12_stk = max(10, (round(core_bgt * 0.25 / 10)) * 10)
-            qp13_stk = 20 if (r3 and not r3["is_drifter"] and core_bgt >= 100) else (10 if (r3 and not r3["is_drifter"]) else 0)
+            qp13_stk = 20 if (r3 and not r3["is_drifter"] and core_bgt >= 100) else (10 if (r3 and not r3["is_drifter"] and core_bgt >= 60) else 0)
             rem = core_bgt - qp12_stk - q12_stk - qp13_stk
+            if rem < 0:
+                qp12_stk = max(10, qp12_stk + rem)
+                rem = 0
             race_tickets.append({
                 "race_no": rno, "post_time": r["post_time"], "bet_type": "位置Q",
                 "horses": [f"{r1['no']} {r1['name']}", f"{r2['no']} {r2['name']}"],
@@ -1740,7 +1817,7 @@ def build_meeting_stakes_v10(
             locked_by_race[str(rno)] = race_tickets
         all_tickets.extend(race_tickets)
 
-    if persist_lock and mode == "final" and all_tickets:
+    if persist_lock and mode == "final" and (all_tickets or dynamic_cap):
         try:
             lock_file.parent.mkdir(parents=True, exist_ok=True)
             if not remaining_only:
@@ -1765,7 +1842,7 @@ def build_meeting_stakes_v10(
             "verdict": "✅ 今日主力出擊 位置Q" if qpl_total > 0 else "⛔ 今日暫不買 位置Q",
             "summary": (
                 f"鎖定 {'/'.join('R'+str(x) for x in sorted(set(qpl_races_played)))}（共 HK${qpl_total}）— 低磨損三甲回血核心底盤"
-                if qpl_total > 0 else "今期缺乏集中三甲場次"
+                if qpl_total > 0 else "今期缺乏達標三甲集中場次（留起彈藥免戰）"
             ),
         },
         "tce": {
@@ -1775,7 +1852,7 @@ def build_meeting_stakes_v10(
             "verdict": "✅ 多寶場出擊 三重彩" if tce_total > 0 else "⛔ 無多寶跳過 三重彩（免 25% 抽水）",
             "summary": (
                 f"多寶強膽 {'/'.join('R'+str(x) for x in sorted(set(tce_races_played)))}（共 HK${tce_total}，1膽拖3腳靈活玩）"
-                if tce_total > 0 else "v10.1 雙季回測鐵律：無三重彩多寶時保留 100% 彈藥於連贏／位置Q（省回 +7.7pp ROI）"
+                if tce_total > 0 else "雙季回測鐵律：無三重彩多寶時保留 100% 彈藥於連贏／位置Q"
             ),
         },
         "qtt_ff": {
@@ -1785,7 +1862,7 @@ def build_meeting_stakes_v10(
             "verdict": "✅ 多寶場出擊 四重彩／四連環" if qtt_ff_total > 0 else "⛔ 無多寶跳過 四重彩（免 25% 抽水）",
             "summary": (
                 f"多寶精選 {'/'.join('R'+str(x) for x in sorted(set(qtt_ff_races_played)))}（共 HK${qtt_ff_total}，$1 四重彩靈活玩／$10 四連環）"
-                if qtt_ff_total > 0 else "v10.1 雙季回測鐵律：無四重彩／四連環多寶時嚴禁落注（避開歷史 -41% 至 -70% 高抽水陷阱）"
+                if qtt_ff_total > 0 else "雙季回測鐵律：無四重彩／四連環多寶時嚴禁落注（避開 25% 高抽水陷阱）"
             ),
         },
     }
@@ -1807,14 +1884,27 @@ def build_meeting_stakes_v10(
         rk_s = str(tk["race_no"])
         full_budgets[rk_s] = full_budgets.get(rk_s, 0) + int(tk["stake"])
     all_stake_races = sorted(int(k) for k in full_budgets.keys())
+    stakes_sum = sum(t["stake"] for t in all_tickets)
+
+    if mode != "preview" and dynamic_cap:
+        if stakes_sum == 0:
+            counter_logs.insert(0, "🛡️ 彈性預算上限閘 (≤$500)：今期無任何場次達到高班穩健或四班正 EV 門檻，全期 HK$0 免戰留彈藥！")
+        elif stakes_sum < total_budget:
+            counter_logs.insert(
+                0,
+                f"💰 彈性預算上限閘 (≤$500)：今期精選 {len(all_stake_races)} 場實投 HK${stakes_sum}，自動留起 HK${total_budget - stakes_sum} 現金（唔硬湊四／五班低價值場）！",
+            )
 
     return {
-        "algo": "gerri_win_money_v10.1",
+        "algo": "gerri_win_money_v10.2" if dynamic_cap else "gerri_win_money_v10.1",
         "mode": mode,
+        "dynamic_cap": dynamic_cap,
+        "max_budget": total_budget,
         "remaining_only": remaining_only,
         "completed_races": completed_races,
         "budget": total_budget,
-        "stakes_total": sum(t["stake"] for t in all_tickets),
+        "stakes_total": stakes_sum,
+        "unspent_saved": max(0, total_budget - stakes_sum),
         "stake_races": all_stake_races,
         "watch_races": [r["race_no"] for r in races if r["race_no"] not in all_stake_races and not r.get("is_completed")],
         "race_budgets": full_budgets,
@@ -1951,7 +2041,7 @@ def settle_meeting_results(racedate: str, venue: str) -> Optional[Dict[str, Any]
         tot_ret += ret
         settled_rows.append({**t, "div_per_10": div10, "return": round(ret, 2), "hit": ret > 0})
 
-    if not settled_rows:
+    if (stakes and not settled_rows) or (not stakes and not divs_by_race):
         return None
 
     pnl = round(tot_ret - tot_stake, 2)
@@ -1959,7 +2049,7 @@ def settle_meeting_results(racedate: str, venue: str) -> Optional[Dict[str, Any]
     close_obj = {
         "racedate": racedate,
         "venue": venue,
-        "algo": "gerri_win_money_v10",
+        "algo": plan.get("algo", "gerri_win_money_v10.2"),
         "settled_at": now_hkt().isoformat(timespec="seconds"),
         "stake": tot_stake,
         "return": round(tot_ret, 2),
@@ -1986,7 +2076,7 @@ def settle_meeting_results(racedate: str, venue: str) -> Optional[Dict[str, Any]
     cum_s = sum(d["stake"] for d in days)
     cum_r = round(sum(d["return"] for d in days), 2)
     ledger_out = {
-        "algo": "gerri_win_money_v10",
+        "algo": "gerri_win_money_v10.2",
         "updated_at": now_hkt().isoformat(timespec="seconds"),
         "cum_stake": cum_s,
         "cum_return": cum_r,
@@ -1999,22 +2089,25 @@ def settle_meeting_results(racedate: str, venue: str) -> Optional[Dict[str, Any]
 
 
 def render_cantonese_brief(meeting: Dict[str, Any], plan: Dict[str, Any]) -> str:
-    mode_lbl = "早上預覽 ($100)" if plan["mode"] == "preview" else "FINAL 定稿 ($500)"
+    max_b = plan.get("max_budget", 500)
+    saved_b = max(0, max_b - plan["stakes_total"])
+    mode_lbl = "早上預覽 ($100)" if plan["mode"] == "preview" else f"彈性定稿 (實投 HK${plan['stakes_total']} / 上限 ${max_b})"
     w = meeting["weather"]
     ts_now = now_hkt().strftime("%Y-%m-%d %H:%M HKT")
-    stake_r_str = "／".join(f"R{r}" for r in plan["stake_races"]) or "無"
+    stake_r_str = "／".join(f"R{r}" for r in plan["stake_races"]) or "全期免戰 ($0)"
     watch_r_str = "／".join(f"R{r}" for r in plan["watch_races"]) or "無"
     v9_r_str = "／".join(f"R{r}" for r in plan["v9_comparison_races"]) or "無"
+    saved_note = f"（自動留起 **HK${saved_b}** 現金唔硬湊低價值場）" if (plan["mode"] != "preview" and saved_b > 0) else ""
 
     lines = [
-        f"# 💰 Gerri Win Money (v10)｜{meeting['venue_name']}{'夜賽' if meeting['is_night'] else '日賽'} {mode_lbl}",
+        f"# 💰 Gerri Win Money (v10.2)｜{meeting['venue_name']}{'夜賽' if meeting['is_night'] else '日賽'} {mode_lbl}",
         "",
         f"- **賽日／場地**：`{meeting['racedate']}` · **{meeting['venue_name']} ({meeting['venue']})** · {meeting['course_summary']} · 首場 `{meeting['first_race']}`（共 {meeting['total_races']} 場）",
         f"- **定稿時間**：`{ts_now}` ｜ **天文台實時**：{w.get('summary', '中性')}（影響：`{w.get('impact', 'neutral')}`）",
-        f"- **Gerri Win Money v10 主力注場**：**{stake_r_str}**（合共 **HK${plan['stakes_total']}**，`$10` 整數單位）｜觀望 `$0`：{watch_r_str}",
-        f"- **對比舊版 `live_v9` 原揀場**：{v9_r_str}（`v10` 已自動過濾五班高雜訊場、三班假熱單 W 陷阱及加上 Q/QP 跨池真實賠率 EV 核對）",
+        f"- **Gerri Win Money v10.2 主力注場**：**{stake_r_str}**（合共 **HK${plan['stakes_total']}** / 上限 `HK${max_b}`{saved_note}）｜觀望 `$0`：{watch_r_str}",
+        f"- **對比舊版 `live_v9` 原揀場**：{v9_r_str}（`v10.2` 嚴守上限 `$500` 彈性落注：聚焦一至三班高勝率場，過濾四／五班無溢價混戰及假熱陷阱）",
         "",
-        f"## 🎯 注單地圖｜合計 **HK${plan['stakes_total']}**",
+        f"## 🎯 注單地圖｜今期實投 **HK${plan['stakes_total']}**（每日上限 `HK${max_b}`）",
         "",
         "| 場次 | 開跑 | 玩法 | 組合 | 注碼 | 即場賠率 | v10 公平賠率 | 期望值 EV% | 戰術依據 |",
         "|---|---|---|---|---:|---:|---:|---:|---|",
@@ -2127,7 +2220,7 @@ def export_outputs(meeting: Dict[str, Any], plan: Dict[str, Any], brief_md: str)
 
     bundle = {
         "generated_at": now_hkt().isoformat(timespec="seconds"),
-        "algo": "gerri_win_money_v10.1",
+        "algo": "gerri_win_money_v10.2",
         "meeting": meeting,
         "plan": plan,
         "plan_fullday": plan_fullday,

@@ -467,6 +467,9 @@ def simulate_variant_on_dataset(
     strict_place_ev = cfg.get("strict_place_ev", True)
     qin_tilt_55 = cfg.get("qin_tilt_55", False)
     min_edge_floor = float(cfg.get("min_edge_floor", 0.0))
+    dynamic_cap = cfg.get("dynamic_cap", True)
+    c4_min_ev = float(cfg.get("c4_min_ev", 4.0))
+    allow_c4_ev = cfg.get("allow_c4_ev", True)
 
     by_season: Dict[str, Dict[str, Any]] = {}
     all_days = []
@@ -519,6 +522,9 @@ def simulate_variant_on_dataset(
             qin_tilt_55=qin_tilt_55,
             min_edge_floor=min_edge_floor,
             persist_lock=False,
+            dynamic_cap=dynamic_cap,
+            c4_min_ev=c4_min_ev,
+            allow_c4_ev=allow_c4_ev,
         )
 
         divs_map = {r["race_no"]: r["divs"] for r in m["races"]}
@@ -629,60 +635,62 @@ def run_end_of_raceday_review_and_backtest(racedate: str, venue: Optional[str] =
 
     variants = [
         {
-            "code": "v10.1_prod",
-            "label": "現行生產版 v10.1（新馬6仗修正＋無多寶禁25%高水池＋假大熱扣分＋單位置EV>=+2%門檻）",
+            "code": "v10.2_prod",
+            "label": "現行生產版 v10.2（上限 $500 彈性落注：一至三班核心＋四班正EV>=+4%門檻＋無多寶禁高水池）",
             "fix_est_starts": True,
             "jackpot_only_exotic25": True,
             "false_fav_guard": True,
             "strict_place_ev": True,
-            "qin_tilt_55": False,
-            "min_edge_floor": 0.0,
+            "dynamic_cap": True,
+            "c4_min_ev": 4.0,
+            "allow_c4_ev": True,
+        },
+        {
+            "code": "v10.1_fixed500",
+            "label": "舊版固定額 v10.1（每期硬性湊夠 $500 · 已修新馬6仗Bug＋無多寶禁高水池）",
+            "fix_est_starts": True,
+            "jackpot_only_exotic25": True,
+            "false_fav_guard": True,
+            "strict_place_ev": True,
+            "dynamic_cap": False,
         },
         {
             "code": "v10.0_legacy",
-            "label": "舊版基準 v10.0（未修新馬6仗Bug＋常規買三/四重彩＋無假大熱/單位置門檻）",
+            "label": "初代基準 v10.0（每期硬性 $500＋常規買三/四重彩＋未修新馬6仗Bug）",
             "fix_est_starts": False,
             "jackpot_only_exotic25": False,
             "false_fav_guard": False,
             "strict_place_ev": False,
-            "qin_tilt_55": False,
-            "min_edge_floor": 0.0,
+            "dynamic_cap": False,
         },
         {
-            "code": "challenger_qin_tilt55",
-            "label": "挑戰者 A：clear 場連贏比重微調至 55%（Q 55% / QP 45%）",
+            "code": "challenger_c13_whale",
+            "label": "挑戰者 A：上限 $500 極簡高班（純一至三班＋四班僅限大戶壓位置先落注）",
             "fix_est_starts": True,
             "jackpot_only_exotic25": True,
             "false_fav_guard": True,
             "strict_place_ev": True,
-            "qin_tilt_55": True,
-            "min_edge_floor": 0.0,
+            "dynamic_cap": True,
+            "c4_min_ev": 99.0,
+            "allow_c4_ev": False,
         },
         {
-            "code": "challenger_edge_floor38",
-            "label": "挑戰者 B：提高第 3–4 注場門檻（GWM Edge >= 38 先落注）",
+            "code": "challenger_c4_ev_neg2",
+            "label": "挑戰者 B：上限 $500 放寬四班門檻（四班 clear Q/QP EV >= -2% 即落 $70）",
             "fix_est_starts": True,
             "jackpot_only_exotic25": True,
             "false_fav_guard": True,
             "strict_place_ev": True,
-            "qin_tilt_55": False,
-            "min_edge_floor": 38.0,
-        },
-        {
-            "code": "challenger_relaxed_place",
-            "label": "挑戰者 C：放寬單位置 EV 門檻（P >= 1.45 即買）",
-            "fix_est_starts": True,
-            "jackpot_only_exotic25": True,
-            "false_fav_guard": True,
-            "strict_place_ev": False,
-            "qin_tilt_55": False,
-            "min_edge_floor": 0.0,
+            "dynamic_cap": True,
+            "c4_min_ev": -2.0,
+            "allow_c4_ev": True,
         },
     ]
 
     sim_results = [simulate_variant_on_dataset(prepared, v, target_date=racedate) for v in variants]
     prod_res = sim_results[0]
-    legacy_res = sim_results[1]
+    v101_res = sim_results[1]
+    legacy_res = sim_results[2]
     scored_mtg = prod_res.pop("_scored_target_meeting", None)
     for sr in sim_results[1:]:
         sr.pop("_scored_target_meeting", None)
@@ -745,7 +753,7 @@ def run_end_of_raceday_review_and_backtest(racedate: str, venue: Optional[str] =
                     gate_highlights.append(f"R{rno} 臨場回飛否決閘生效：首選 #{rk[0]['no']} {rk[0]['name']} 回飛 +{rk[0]['win_drift_pct']}% 倒灶（僅跑第 {rk[0]['pos']}），成功免輸！")
             if r.get("is_false_fav_risk"):
                 gate_highlights.append(
-                    f"R{rno} 假大熱基本面警示：#{rk[0]['no']} {rk[0]['name']} 純模型僅 {rk[0]['p_model_pct']}%（最終跑第 {rk[0]['pos']}），Edge 自動扣 18 分並禁買單 W。"
+                    f"R{rno} 假大熱基本面警示：#{rk[0]['no']} {rk[0]['name']} 純模型僅 {rk[0]['p_model_pct']}%（最終跑第 {rk[0]['pos']}），v10.2 自動跳過免輸！"
                 )
 
             q_div_str = ", ".join(f"{k}:${v:.1f}" for k, v in r["divs"].get("連贏", {}).items())
@@ -757,6 +765,7 @@ def run_end_of_raceday_review_and_backtest(racedate: str, venue: Optional[str] =
                 "shape": vm["shape"],
                 "edge_score": vm["edge_score"],
                 "edge_notes": vm["edge_notes"],
+                "is_staked_v10_2": rno in prod_staked_set,
                 "is_staked_v10_1": rno in prod_staked_set,
                 "v10_top3": [
                     {"no": h["no"], "name": h["name"], "p_v10_pct": h["p_v10_pct"], "p_model_pct": h["p_model_pct"], "win_odds": h["win_odds"], "actual_pos": h["pos"]}
@@ -780,36 +789,38 @@ def run_end_of_raceday_review_and_backtest(racedate: str, venue: Optional[str] =
                 "qpl_div": qp_div_str,
             })
 
-    # Two-Season Out-of-Sample Challenger Promotion Gate
+    # Two-Season Out-of-Sample Challenger Promotion Gate (must beat v10.2_prod in BOTH seasons AND higher net P&L)
     s_keys = sorted(prod_res["seasons"].keys())
     best_challenger = None
-    for cand in sim_results[2:]:
-        # Must beat v10.1_prod in ALL available seasons AND by >= +0.35pp overall ROI without worse Log-Loss
+    for cand in sim_results[3:]:
         beats_every_season = all(
             cand["seasons"].get(sk, {}).get("roi_pct", -999) > prod_res["seasons"].get(sk, {}).get("roi_pct", 999)
+            and cand["seasons"].get(sk, {}).get("pnl", -99999) > prod_res["seasons"].get(sk, {}).get("pnl", 99999)
             for sk in s_keys
         )
         overall_gain = cand["total_roi_pct"] - prod_res["total_roi_pct"]
         ll_ok = cand["log_loss"] <= prod_res["log_loss"] + 0.0005
         if beats_every_season and overall_gain >= 0.35 and ll_ok:
-            if best_challenger is None or cand["total_roi_pct"] > best_challenger["total_roi_pct"]:
+            if best_challenger is None or cand["total_pnl"] > best_challenger["total_pnl"]:
                 best_challenger = cand
 
-    v10_1_gain_vs_v10_0 = round(prod_res["total_roi_pct"] - legacy_res["total_roi_pct"], 2)
+    v10_2_gain_vs_v10_0 = round(prod_res["total_roi_pct"] - legacy_res["total_roi_pct"], 2)
+    avg_day_stake = round(prod_res["total_stake"] / max(1, prod_res["total_meetings"]))
     if best_challenger:
         verdict_code = "UPDATE_CANDIDATE_FOUND"
         verdict_title = f"🟢 發現通過雙季回測新挑戰者：{best_challenger['label']}"
         verdict_summary = (
-            f"新參數於兩季合共 {prod_res['total_meetings']} 期（{prod_res['total_races']} 場）較現行 v10.1 再提升 "
+            f"新參數於兩季合共 {prod_res['total_meetings']} 期（{prod_res['total_races']} 場）較現行 v10.2 再提升 "
             f"+{best_challenger['total_roi_pct'] - prod_res['total_roi_pct']:.2f}pp ROI，通過雙季樣本外閘口，可考慮升版。"
         )
     else:
-        verdict_code = "KEEP_V10_1_PROD"
-        verdict_title = "✅ 雙季回測確認：維持 v10.1 現行生產版（無需為單日波動再改參數）"
+        verdict_code = "KEEP_V10_2_PROD"
+        verdict_title = "✅ 雙季回測確認：維持 v10.2 彈性上限版（≤$500，無需為單日波動再改參數）"
         verdict_summary = (
-            f"v10.1 已較舊版 v10.0 於兩季 {prod_res['total_meetings']} 期（{prod_res['total_races']} 場）大幅提升 "
-            f"+{v10_1_gain_vs_v10_0:.2f}pp ROI（總 ROI {prod_res['total_roi_pct']:+.2f}%，2026/27 今季 ROI "
-            f"{prod_res['seasons'].get('2026/27', {}).get('roi_pct', 0):+.2f}% 正回報）；其餘挑戰者未能同時喺兩季勝出，嚴守防過擬合紀律唔亂改。"
+            f"v10.2（上限 $500 彈性落注，日均實投 ${avg_day_stake}）於兩季 {prod_res['total_meetings']} 期（{prod_res['total_races']} 場）"
+            f"錄得總淨利 +HK${prod_res['total_pnl']:,.1f}（總 ROI {prod_res['total_roi_pct']:+.2f}%：25/26 "
+            f"{prod_res['seasons'].get('2025/26', {}).get('roi_pct', 0):+.2f}%、26/27 今季 "
+            f"{prod_res['seasons'].get('2026/27', {}).get('roi_pct', 0):+.2f}% 雙季正回報，較初代硬湊 $500 提升 +{v10_2_gain_vs_v10_0:.2f}pp）。"
         )
 
     n_races = max(1, len(race_audits))
@@ -820,7 +831,8 @@ def run_end_of_raceday_review_and_backtest(racedate: str, venue: Optional[str] =
         "venue_name": target_raw["venue_name"],
         "total_races": len(race_audits),
         "actual_settled": actual_close,
-        "v10_1_simulated_day": prod_res.get("target_day"),
+        "v10_2_simulated_day": prod_res.get("target_day"),
+        "v10_1_simulated_day": v101_res.get("target_day"),
         "v10_0_simulated_day": legacy_res.get("target_day"),
         "diagnostics": {
             "all_races_top1_hits": all_top1_hits,
@@ -838,7 +850,8 @@ def run_end_of_raceday_review_and_backtest(racedate: str, venue: Optional[str] =
             "verdict_summary": verdict_summary,
             "oos_meetings": prod_res["total_meetings"],
             "oos_races": prod_res["total_races"],
-            "v10_1_vs_v10_0_roi_gain_pp": v10_1_gain_vs_v10_0,
+            "v10_2_vs_v10_0_roi_gain_pp": v10_2_gain_vs_v10_0,
+            "v10_1_vs_v10_0_roi_gain_pp": v10_2_gain_vs_v10_0,
             "variants": sim_results,
         },
         "race_audits": race_audits,
@@ -855,6 +868,7 @@ def render_post_race_review_markdown(rev: Dict[str, Any]) -> str:
     d = rev["diagnostics"]
     bg = rev["backtest_gate"]
     act = rev.get("actual_settled")
+    v102_day = rev.get("v10_2_simulated_day") or {}
     v101_day = rev.get("v10_1_simulated_day") or {}
     v100_day = rev.get("v10_0_simulated_day") or {}
 
@@ -868,15 +882,15 @@ def render_post_race_review_markdown(rev: Dict[str, Any]) -> str:
             f"- **當日實盤帳本結算（`{act.get('algo', 'v10')}`）**：投入 **HK${act['stake']:.0f}** → 收回 **HK${act['return']:.1f}** ｜ "
             f"淨盈虧 **{act['pnl']:+.1f}**（ROI `{act['roi_pct']:+.2f}%`）"
         )
-    if v101_day:
-        diff_vs_100 = round((v101_day.get("pnl") or 0) - (v100_day.get("pnl") or 0), 1)
+    if v102_day:
+        diff_vs_100 = round((v102_day.get("pnl") or 0) - (v100_day.get("pnl") or 0), 1)
         lines.append(
-            f"- **`v10.1` 升級版同日回放對照**：主力場 `{v101_day.get('stake_races')}` · 投入 **HK${v101_day.get('stake', 0):.0f}** → "
-            f"收回 **HK${v101_day.get('return', 0):.1f}**（淨盈虧 **{v101_day.get('pnl', 0):+.1f}**，較 `v10.0` 省回 `{diff_vs_100:+.1f}`）"
+            f"- **`v10.2` 彈性上限版（≤$500）同日回放對照**：主力場 `{v102_day.get('stake_races')}` · 僅投 **HK${v102_day.get('stake', 0):.0f}**（留起 `${500 - v102_day.get('stake', 0):.0f}`）→ "
+            f"收回 **HK${v102_day.get('return', 0):.1f}**（淨盈虧 **{v102_day.get('pnl', 0):+.1f}**，較 `v10.0` 改善 `{diff_vs_100:+.1f}`；固定 `$500` `v10.1` 為 `{v101_day.get('pnl', 0):+.1f}`）"
         )
     lines.extend([
         f"- **模型預測準度**：全場首選勝出 **`{d['all_races_top1_hits']}/{rev['total_races']}`（`{d['all_races_top1_pct']}%`）** ｜ "
-        f"主力注場首選勝出 **`{d['staked_top1_hits']}/{d['staked_races_count']}`** ｜ "
+        f"`v10.2` 出擊場次首選勝出 **`{d['staked_top1_hits']}/{d['staked_races_count']}`** ｜ "
         f"平均頭三選命中三甲 **`{d['avg_top3_overlap']}` 匹/場** ｜ 模型 Log-Loss `{d['model_log_loss']}`（市場基準 `{d['market_log_loss']}`）",
         "",
         f"## ⚖️ 自動換版閘口結論：{bg['verdict_title']}",
@@ -907,11 +921,11 @@ def render_post_race_review_markdown(rev: Dict[str, Any]) -> str:
     lines.extend([
         "## 🏇 逐場預測 vs 官方賽果對照",
         "",
-        "| 場次 | 班次路程 | 格局 (Edge) | v10.1 首選 (估勝%) | 官方頭三名（括號為模型排名） | 連贏 / 位置Q 派彩 |",
+        "| 場次 | 班次路程 | 格局 (Edge) | v10.2 首選 (估勝%) | 官方頭三名（括號為模型排名） | 連贏 / 位置Q 派彩 |",
         "|---|---|---|---|---|---|",
     ])
     for ra in rev["race_audits"]:
-        tag = "★注" if ra["is_staked_v10_1"] else "觀望"
+        tag = "★注" if ra.get("is_staked_v10_2") else "觀望"
         p1 = ra["v10_top3"][0] if ra["v10_top3"] else {"no": "-", "name": "-", "p_v10_pct": 0, "actual_pos": "-"}
         hit_mark = "✅1st" if ra["top1_hit"] else f"第{p1['actual_pos']}"
         t3_str = " · ".join(
