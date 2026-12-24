@@ -1,0 +1,558 @@
+{
+  "ts": "2026-12-25T04:38:42.559548+08:00",
+  "tag": "preview",
+  "races": {
+    "1": {
+      "1": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "2": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "3": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "4": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "5": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "6": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "7": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "8": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "9": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "10": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "11": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "12": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "13": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "14": {
+        "win_odds": null,
+        "place_odds": null
+      }
+    },
+    "2": {
+      "1": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "2": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "3": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "4": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "5": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "6": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "7": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "8": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "9": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "10": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "11": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "12": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "13": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "14": {
+        "win_odds": null,
+        "place_odds": null
+      }
+    },
+    "3": {
+      "1": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "2": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "3": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "4": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "5": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "6": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "7": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "8": {
+        "win_odds": null,
+        "place_odds": null
+      }
+    },
+    "4": {
+      "1": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "2": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "3": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "4": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "5": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "6": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "7": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "8": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "9": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "10": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "11": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "12": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "13": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "14": {
+        "win_odds": null,
+        "place_odds": null
+      }
+    },
+    "5": {
+      "1": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "2": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "3": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "4": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "5": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "6": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "7": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "8": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "9": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "10": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "11": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "12": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "13": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "14": {
+        "win_odds": null,
+        "place_odds": null
+      }
+    },
+    "6": {
+      "1": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "2": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "3": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "4": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "5": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "6": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "7": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "8": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "9": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "10": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "11": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "12": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "13": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "14": {
+        "win_odds": null,
+        "place_odds": null
+      }
+    },
+    "7": {
+      "1": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "2": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "3": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "4": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "5": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "6": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "7": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "8": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "9": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "10": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "11": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "12": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "13": {
+        "win_odds": null,
+        "place_odds": null
+      }
+    },
+    "8": {
+      "1": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "2": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "3": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "4": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "5": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "6": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "7": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "8": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "9": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "10": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "11": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "12": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "13": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "14": {
+        "win_odds": null,
+        "place_odds": null
+      }
+    },
+    "9": {
+      "1": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "2": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "3": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "4": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "5": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "6": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "7": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "8": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "9": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "10": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "11": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "12": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "13": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "14": {
+        "win_odds": null,
+        "place_odds": null
+      }
+    },
+    "10": {
+      "1": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "2": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "3": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "4": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "5": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "6": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "7": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "8": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "9": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "10": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "11": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "12": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "13": {
+        "win_odds": null,
+        "place_odds": null
+      },
+      "14": {
+        "win_odds": null,
+        "place_odds": null
+      }
+    }
+  }
+}
