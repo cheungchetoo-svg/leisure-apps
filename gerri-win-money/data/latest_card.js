@@ -1,5 +1,5 @@
 window.GWM_LATEST_BUNDLE = {
-  "generated_at": "2026-12-25T01:24:57+08:00",
+  "generated_at": "2026-12-25T01:40:11+08:00",
   "algo": "gerri_win_money_v10.1",
   "meeting": {
     "racedate": "2026-12-26",
@@ -12,7 +12,7 @@ window.GWM_LATEST_BUNDLE = {
     "going_summary": "好地",
     "weather": {
       "source": "HKO rhrread Open Data API",
-      "fetched_at": "2026-12-25T01:24:56+08:00",
+      "fetched_at": "2026-12-25T01:40:10+08:00",
       "venue_temp_c": 21,
       "hko_temp_c": 22,
       "rh_pct": 83,
