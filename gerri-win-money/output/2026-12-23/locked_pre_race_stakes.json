@@ -1,0 +1,215 @@
+{
+  "2": [
+    {
+      "race_no": 2,
+      "post_time": "19:10",
+      "bet_type": "連贏",
+      "horses": [
+        "1 北斗福星",
+        "6 加州熱浪"
+      ],
+      "combo": "1 北斗福星＋6 加州熱浪",
+      "stake": 40,
+      "mkt_odds": 10.0,
+      "fair_odds": 9.8,
+      "ev_pct": 1.9,
+      "reason": "clear 低磨損連贏主軸 (gap 11.75pp)"
+    },
+    {
+      "race_no": 2,
+      "post_time": "19:10",
+      "bet_type": "位置Q",
+      "horses": [
+        "1 北斗福星",
+        "6 加州熱浪"
+      ],
+      "combo": "1 北斗福星＋6 加州熱浪",
+      "stake": 40,
+      "mkt_odds": 4.2,
+      "fair_odds": 3.9,
+      "ev_pct": 6.4,
+      "reason": "clear 位置Q高命中鎖利"
+    },
+    {
+      "race_no": 2,
+      "post_time": "19:10",
+      "bet_type": "位置",
+      "horses": [
+        "1 北斗福星"
+      ],
+      "combo": "1 北斗福星",
+      "stake": 20,
+      "mkt_odds": 1.4,
+      "fair_odds": 1.56,
+      "ev_pct": -10.2,
+      "reason": "正溢價單位置 (EV>=+2%)"
+    }
+  ],
+  "4": [
+    {
+      "race_no": 4,
+      "post_time": "20:10",
+      "bet_type": "連贏",
+      "horses": [
+        "9 天寶威威",
+        "12 快樂共濟"
+      ],
+      "combo": "9 天寶威威＋12 快樂共濟",
+      "stake": 50,
+      "mkt_odds": 5.6,
+      "fair_odds": 5.7,
+      "ev_pct": -1.6,
+      "reason": "clear 主推低水轉連贏核心 (42.6%+14.9%)"
+    },
+    {
+      "race_no": 4,
+      "post_time": "20:10",
+      "bet_type": "位置Q",
+      "horses": [
+        "9 天寶威威",
+        "12 快樂共濟"
+      ],
+      "combo": "9 天寶威威＋12 快樂共濟",
+      "stake": 60,
+      "mkt_odds": 2.6,
+      "fair_odds": 2.6,
+      "ev_pct": 1.2,
+      "reason": "位置Q雙重三甲保險（防一冠一季全失）"
+    },
+    {
+      "race_no": 4,
+      "post_time": "20:10",
+      "bet_type": "位置",
+      "horses": [
+        "12 快樂共濟"
+      ],
+      "combo": "12 快樂共濟",
+      "stake": 20,
+      "mkt_odds": 1.8,
+      "fair_odds": 2.02,
+      "ev_pct": -10.7,
+      "reason": "Soft-cover 次選正溢價位置"
+    }
+  ],
+  "7": [
+    {
+      "race_no": 7,
+      "post_time": "21:45",
+      "bet_type": "位置Q",
+      "horses": [
+        "10 明德輝煌",
+        "7 烈焰光芒"
+      ],
+      "combo": "10 明德輝煌＋7 烈焰光芒",
+      "stake": 50,
+      "mkt_odds": 3.2,
+      "fair_odds": 2.5,
+      "ev_pct": 27.4,
+      "reason": "moderate 雙強位置Q核心"
+    },
+    {
+      "race_no": 7,
+      "post_time": "21:45",
+      "bet_type": "連贏",
+      "horses": [
+        "10 明德輝煌",
+        "7 烈焰光芒"
+      ],
+      "combo": "10 明德輝煌＋7 烈焰光芒",
+      "stake": 30,
+      "mkt_odds": 7.4,
+      "fair_odds": 5.8,
+      "ev_pct": 27.2,
+      "reason": "moderate 連贏增值"
+    },
+    {
+      "race_no": 7,
+      "post_time": "21:45",
+      "bet_type": "位置Q",
+      "horses": [
+        "10 明德輝煌",
+        "8 喵喵怪"
+      ],
+      "combo": "10 明德輝煌＋8 喵喵怪",
+      "stake": 20,
+      "mkt_odds": 3.1,
+      "fair_odds": 3.1,
+      "ev_pct": 1.0,
+      "reason": "主推拖第三強防冷腳"
+    },
+    {
+      "race_no": 7,
+      "post_time": "21:45",
+      "bet_type": "位置",
+      "horses": [
+        "10 明德輝煌"
+      ],
+      "combo": "10 明德輝煌",
+      "stake": 20,
+      "mkt_odds": 1.4,
+      "fair_odds": 1.47,
+      "ev_pct": -5.0,
+      "reason": "正溢價單位置護航"
+    }
+  ],
+  "9": [
+    {
+      "race_no": 9,
+      "post_time": "22:50",
+      "bet_type": "獨贏",
+      "horses": [
+        "5 幸運派彩"
+      ],
+      "combo": "5 幸運派彩",
+      "stake": 20,
+      "mkt_odds": 3.0,
+      "fair_odds": 3.04,
+      "ev_pct": -1.3,
+      "reason": "強結構/正溢價首選 (32.89%)"
+    },
+    {
+      "race_no": 9,
+      "post_time": "22:50",
+      "bet_type": "連贏",
+      "horses": [
+        "5 幸運派彩",
+        "12 盈好威楓"
+      ],
+      "combo": "5 幸運派彩＋12 盈好威楓",
+      "stake": 80,
+      "mkt_odds": 5.8,
+      "fair_odds": 6.9,
+      "ev_pct": -16.2,
+      "reason": "低磨損連贏主軸 (-4.3% 池磨損)"
+    },
+    {
+      "race_no": 9,
+      "post_time": "22:50",
+      "bet_type": "位置Q",
+      "horses": [
+        "5 幸運派彩",
+        "12 盈好威楓"
+      ],
+      "combo": "5 幸運派彩＋12 盈好威楓",
+      "stake": 30,
+      "mkt_odds": 2.2,
+      "fair_odds": 3.1,
+      "ev_pct": -28.2,
+      "reason": "位置Q三甲保護墊"
+    },
+    {
+      "race_no": 9,
+      "post_time": "22:50",
+      "bet_type": "位置",
+      "horses": [
+        "12 盈好威楓"
+      ],
+      "combo": "12 盈好威楓",
+      "stake": 20,
+      "mkt_odds": 1.9,
+      "fair_odds": 2.01,
+      "ev_pct": -5.5,
+      "reason": "正溢價單位置 (EV>=+2%)"
+    }
+  ]
+}

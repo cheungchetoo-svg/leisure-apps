@@ -161,20 +161,14 @@ html, body {
   height: 11px;
   border-radius: 50%;
   background: var(--buzz-green);
-  box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.28);
-  animation: pulseLive 1.6s infinite ease-in-out;
+  box-shadow: 0 0 0 3px rgba(46, 204, 113, 0.24);
   flex-shrink: 0;
 }
 
 .live-dot.fetching { background: var(--sheriff-amber); }
-.live-dot.offline { background: var(--coral-no); animation: none; }
-.live-dot.paused { background: var(--sheriff-gold); box-shadow: 0 0 0 3px rgba(255, 212, 59, 0.3); animation: none; }
-.live-dot.ended { background: #868e96; box-shadow: none; animation: none; }
-
-@keyframes pulseLive {
-  0%, 100% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.45; transform: scale(0.85); }
-}
+.live-dot.offline { background: var(--coral-no); }
+.live-dot.paused { background: var(--sheriff-gold); box-shadow: 0 0 0 3px rgba(255, 212, 59, 0.3); }
+.live-dot.ended { background: #868e96; box-shadow: none; }
 
 .live-status-text {
   font-size: 12.5px;
@@ -701,7 +695,7 @@ html, body {
   padding: 14px 20px;
   box-shadow: 0 10px 0 var(--outline-bold), 0 18px 40px rgba(0, 0, 0, 0.28);
   max-width: min(92vw, 560px);
-  animation: popToast 0.4s cubic-bezier(0.2, 1.3, 0.4, 1);
+  animation: popToast 0.36s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 @keyframes popToast {
@@ -726,9 +720,31 @@ html, body {
   border: 2px solid rgba(71, 37, 14, 0.2);
 }
 
+.review-verdict-banner {
+  background: linear-gradient(135deg, #ebfbee 0%, #fff9db 60%, #eef9ff 100%);
+}
+
+.review-kpi-grid {
+  margin-top: 0;
+  margin-bottom: 16px;
+}
+
+.bt-row-prod {
+  background: rgba(46, 204, 113, 0.13);
+}
+
 @media (max-width: 960px) {
   .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .exotic-cards-grid, .race-ticket-cards, .two-col-grid, .two-col-grid.wide-left { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 680px) {
+  .cartoon-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .tab-btn { font-size: 13px; padding: 10px 8px; }
 }
 
 @media (max-width: 560px) {
@@ -739,7 +755,5 @@ html, body {
   .topbar-right { flex-direction: column; align-items: stretch; }
   .live-sync-bar, .countdown-box { justify-content: space-between; display: flex; align-items: center; }
   .kpi-value { font-size: 20px; }
-  .cartoon-tabs { gap: 6px; }
-  .tab-btn { font-size: 12px; padding: 9px 5px; }
   .exotic-title-wrap { flex-direction: column; align-items: flex-start; }
 }

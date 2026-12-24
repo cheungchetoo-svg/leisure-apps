@@ -1,0 +1,2819 @@
+{
+  "reviewed_at": "2026-12-24T11:45:29+08:00",
+  "racedate": "2026-12-23",
+  "venue": "HV",
+  "venue_name": "跑馬地",
+  "total_races": 9,
+  "actual_settled": {
+    "racedate": "2026-12-23",
+    "venue": "HV",
+    "algo": "gerri_win_money_v10",
+    "settled_at": "2026-12-24T11:45:13+08:00",
+    "stake": 500.0,
+    "return": 278.0,
+    "pnl": -222.0,
+    "roi_pct": -44.4,
+    "tickets": [
+      {
+        "race_no": 2,
+        "post_time": "19:10",
+        "bet_type": "連贏",
+        "horses": [
+          "1 北斗福星",
+          "6 加州熱浪"
+        ],
+        "combo": "1 北斗福星＋6 加州熱浪",
+        "stake": 50,
+        "mkt_odds": 10.0,
+        "fair_odds": 9.6,
+        "ev_pct": 3.9,
+        "reason": "clear 低磨損連贏主軸 (gap 10.68pp)",
+        "div_per_10": 0.0,
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 2,
+        "post_time": "19:10",
+        "bet_type": "位置Q",
+        "horses": [
+          "1 北斗福星",
+          "6 加州熱浪"
+        ],
+        "combo": "1 北斗福星＋6 加州熱浪",
+        "stake": 50,
+        "mkt_odds": 4.2,
+        "fair_odds": 3.9,
+        "ev_pct": 8.0,
+        "reason": "clear 位置Q高命中鎖利",
+        "div_per_10": 0.0,
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 2,
+        "post_time": "19:10",
+        "bet_type": "位置",
+        "horses": [
+          "6 加州熱浪"
+        ],
+        "combo": "6 加州熱浪",
+        "stake": 20,
+        "mkt_odds": 2.0,
+        "fair_odds": 2.17,
+        "ev_pct": -8.0,
+        "reason": "優選值博位置",
+        "div_per_10": 0.0,
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 4,
+        "post_time": "20:10",
+        "bet_type": "連贏",
+        "horses": [
+          "9 天寶威威",
+          "12 快樂共濟"
+        ],
+        "combo": "9 天寶威威＋12 快樂共濟",
+        "stake": 30,
+        "mkt_odds": 5.6,
+        "fair_odds": 6.3,
+        "ev_pct": -11.0,
+        "reason": "clear 主推低水轉連贏核心 (39.08%+15.17%)",
+        "div_per_10": 0.0,
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 4,
+        "post_time": "20:10",
+        "bet_type": "位置Q",
+        "horses": [
+          "9 天寶威威",
+          "12 快樂共濟"
+        ],
+        "combo": "9 天寶威威＋12 快樂共濟",
+        "stake": 30,
+        "mkt_odds": 2.6,
+        "fair_odds": 2.8,
+        "ev_pct": -5.8,
+        "reason": "位置Q雙重三甲保險（防一冠一季全失）",
+        "div_per_10": 0.0,
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 4,
+        "post_time": "20:10",
+        "bet_type": "位置",
+        "horses": [
+          "12 快樂共濟"
+        ],
+        "combo": "12 快樂共濟",
+        "stake": 10,
+        "mkt_odds": 1.8,
+        "fair_odds": 2.05,
+        "ev_pct": -12.3,
+        "reason": "Soft-cover 次選高水位置封頂",
+        "div_per_10": 0.0,
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 4,
+        "post_time": "20:10",
+        "bet_type": "三重彩",
+        "horses": [
+          "9 天寶威威",
+          "12 快樂共濟",
+          "11 朗日雪峰",
+          "6 醒先生"
+        ],
+        "combo": "膽 9 天寶威威 拖 12,11,6（6注×$6）",
+        "stake": 36,
+        "unit_stake": 6,
+        "banker_no": 9,
+        "leg_nos": [
+          12,
+          11,
+          6
+        ],
+        "mkt_odds": null,
+        "fair_odds": null,
+        "ev_pct": null,
+        "reason": "🔥 超強單膽 (39.08%) 1膽拖3腳靈活玩",
+        "div_per_10": 0.0,
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 4,
+        "post_time": "20:10",
+        "bet_type": "四重彩",
+        "horses": [
+          "9 天寶威威",
+          "12 快樂共濟",
+          "11 朗日雪峰",
+          "6 醒先生",
+          "1 首飾悟空"
+        ],
+        "combo": "膽 9 天寶威威 拖 12,11,6,1（24注×$1）",
+        "stake": 24,
+        "unit_stake": 1,
+        "banker_no": 9,
+        "leg_nos": [
+          12,
+          11,
+          6,
+          1
+        ],
+        "mkt_odds": null,
+        "fair_odds": null,
+        "ev_pct": null,
+        "reason": "🎰 滿 $24 啟用馬會 $1 四重彩刀仔鋸大樹",
+        "div_per_10": 0.0,
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 7,
+        "post_time": "21:45",
+        "bet_type": "位置Q",
+        "horses": [
+          "10 明德輝煌",
+          "7 烈焰光芒"
+        ],
+        "combo": "10 明德輝煌＋7 烈焰光芒",
+        "stake": 40,
+        "mkt_odds": 3.2,
+        "fair_odds": 2.6,
+        "ev_pct": 23.0,
+        "reason": "moderate 雙強位置Q核心",
+        "div_per_10": 32.5,
+        "return": 130.0,
+        "hit": true
+      },
+      {
+        "race_no": 7,
+        "post_time": "21:45",
+        "bet_type": "連贏",
+        "horses": [
+          "10 明德輝煌",
+          "7 烈焰光芒"
+        ],
+        "combo": "10 明德輝煌＋7 烈焰光芒",
+        "stake": 20,
+        "mkt_odds": 7.4,
+        "fair_odds": 6.1,
+        "ev_pct": 21.3,
+        "reason": "moderate 連贏增值",
+        "div_per_10": 0.0,
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 7,
+        "post_time": "21:45",
+        "bet_type": "位置Q",
+        "horses": [
+          "10 明德輝煌",
+          "8 喵喵怪"
+        ],
+        "combo": "10 明德輝煌＋8 喵喵怪",
+        "stake": 20,
+        "mkt_odds": 3.1,
+        "fair_odds": 3.1,
+        "ev_pct": 0.3,
+        "reason": "主推拖第三強防冷腳",
+        "div_per_10": 31.5,
+        "return": 63.0,
+        "hit": true
+      },
+      {
+        "race_no": 7,
+        "post_time": "21:45",
+        "bet_type": "位置",
+        "horses": [
+          "10 明德輝煌"
+        ],
+        "combo": "10 明德輝煌",
+        "stake": 20,
+        "mkt_odds": 1.4,
+        "fair_odds": 1.49,
+        "ev_pct": -6.3,
+        "reason": "穩健單位置護航",
+        "div_per_10": 14.5,
+        "return": 29.0,
+        "hit": true
+      },
+      {
+        "race_no": 9,
+        "post_time": "22:50",
+        "bet_type": "獨贏",
+        "horses": [
+          "5 幸運派彩"
+        ],
+        "combo": "5 幸運派彩",
+        "stake": 20,
+        "mkt_odds": 3.0,
+        "fair_odds": 3.03,
+        "ev_pct": -0.8,
+        "reason": "強結構/正溢價首選 (33.05%)",
+        "div_per_10": 28.0,
+        "return": 56.0,
+        "hit": true
+      },
+      {
+        "race_no": 9,
+        "post_time": "22:50",
+        "bet_type": "連贏",
+        "horses": [
+          "5 幸運派彩",
+          "12 盈好威楓"
+        ],
+        "combo": "5 幸運派彩＋12 盈好威楓",
+        "stake": 40,
+        "mkt_odds": 5.8,
+        "fair_odds": 6.8,
+        "ev_pct": -15.3,
+        "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
+        "div_per_10": 0.0,
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 9,
+        "post_time": "22:50",
+        "bet_type": "位置Q",
+        "horses": [
+          "5 幸運派彩",
+          "12 盈好威楓"
+        ],
+        "combo": "5 幸運派彩＋12 盈好威楓",
+        "stake": 20,
+        "mkt_odds": 2.2,
+        "fair_odds": 3.0,
+        "ev_pct": -27.5,
+        "reason": "位置Q三甲保護墊",
+        "div_per_10": 0.0,
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 9,
+        "post_time": "22:50",
+        "bet_type": "位置",
+        "horses": [
+          "12 盈好威楓"
+        ],
+        "combo": "12 盈好威楓",
+        "stake": 10,
+        "mkt_odds": 1.9,
+        "fair_odds": 2.0,
+        "ev_pct": -5.0,
+        "reason": "最高值博單位置",
+        "div_per_10": 0.0,
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 9,
+        "post_time": "22:50",
+        "bet_type": "三重彩",
+        "horses": [
+          "5 幸運派彩",
+          "12 盈好威楓",
+          "4 極光之子",
+          "2 包裝福星"
+        ],
+        "combo": "膽 5 幸運派彩 拖 12,4,2（6注×$6）",
+        "stake": 36,
+        "unit_stake": 6,
+        "banker_no": 5,
+        "leg_nos": [
+          12,
+          4,
+          2
+        ],
+        "mkt_odds": null,
+        "fair_odds": null,
+        "ev_pct": null,
+        "reason": "🔥 超強單膽 (33.05%) 1膽拖3腳靈活玩",
+        "div_per_10": 0.0,
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 9,
+        "post_time": "22:50",
+        "bet_type": "四重彩",
+        "horses": [
+          "5 幸運派彩",
+          "12 盈好威楓",
+          "4 極光之子",
+          "2 包裝福星",
+          "6 時時勇進"
+        ],
+        "combo": "膽 5 幸運派彩 拖 12,4,2,6（24注×$1）",
+        "stake": 24,
+        "unit_stake": 1,
+        "banker_no": 5,
+        "leg_nos": [
+          12,
+          4,
+          2,
+          6
+        ],
+        "mkt_odds": null,
+        "fair_odds": null,
+        "ev_pct": null,
+        "reason": "🎰 滿 $24 啟用馬會 $1 四重彩刀仔鋸大樹",
+        "div_per_10": 0.0,
+        "return": 0.0,
+        "hit": false
+      }
+    ]
+  },
+  "v10_1_simulated_day": {
+    "racedate": "2026-12-23",
+    "season": "2026/27",
+    "stake": 500.0,
+    "return": 346.5,
+    "pnl": -153.5,
+    "roi_pct": -30.7,
+    "stake_races": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "tickets": [
+      {
+        "race_no": 2,
+        "post_time": "19:10",
+        "bet_type": "連贏",
+        "horses": [
+          "1 北斗福星",
+          "6 加州熱浪"
+        ],
+        "combo": "1 北斗福星＋6 加州熱浪",
+        "stake": 50,
+        "mkt_odds": 10.0,
+        "fair_odds": 9.8,
+        "ev_pct": 1.9,
+        "reason": "clear 低磨損連贏主軸 (gap 11.75pp)",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 2,
+        "post_time": "19:10",
+        "bet_type": "位置Q",
+        "horses": [
+          "1 北斗福星",
+          "6 加州熱浪"
+        ],
+        "combo": "1 北斗福星＋6 加州熱浪",
+        "stake": 50,
+        "mkt_odds": 4.2,
+        "fair_odds": 3.9,
+        "ev_pct": 6.4,
+        "reason": "clear 位置Q高命中鎖利",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 4,
+        "post_time": "20:10",
+        "bet_type": "連贏",
+        "horses": [
+          "9 天寶威威",
+          "12 快樂共濟"
+        ],
+        "combo": "9 天寶威威＋12 快樂共濟",
+        "stake": 60,
+        "mkt_odds": 5.6,
+        "fair_odds": 5.7,
+        "ev_pct": -1.6,
+        "reason": "clear 主推低水轉連贏核心 (42.6%+14.9%)",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 4,
+        "post_time": "20:10",
+        "bet_type": "位置Q",
+        "horses": [
+          "9 天寶威威",
+          "12 快樂共濟"
+        ],
+        "combo": "9 天寶威威＋12 快樂共濟",
+        "stake": 70,
+        "mkt_odds": 2.6,
+        "fair_odds": 2.6,
+        "ev_pct": 1.2,
+        "reason": "位置Q雙重三甲保險（防一冠一季全失）",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 7,
+        "post_time": "21:45",
+        "bet_type": "位置Q",
+        "horses": [
+          "10 明德輝煌",
+          "7 烈焰光芒"
+        ],
+        "combo": "10 明德輝煌＋7 烈焰光芒",
+        "stake": 70,
+        "mkt_odds": 3.2,
+        "fair_odds": 2.5,
+        "ev_pct": 27.4,
+        "reason": "moderate 雙強位置Q核心",
+        "return": 227.5,
+        "hit": true
+      },
+      {
+        "race_no": 7,
+        "post_time": "21:45",
+        "bet_type": "連贏",
+        "horses": [
+          "10 明德輝煌",
+          "7 烈焰光芒"
+        ],
+        "combo": "10 明德輝煌＋7 烈焰光芒",
+        "stake": 30,
+        "mkt_odds": 7.4,
+        "fair_odds": 5.8,
+        "ev_pct": 27.2,
+        "reason": "moderate 連贏增值",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 7,
+        "post_time": "21:45",
+        "bet_type": "位置Q",
+        "horses": [
+          "10 明德輝煌",
+          "8 喵喵怪"
+        ],
+        "combo": "10 明德輝煌＋8 喵喵怪",
+        "stake": 20,
+        "mkt_odds": 3.1,
+        "fair_odds": 3.1,
+        "ev_pct": 1.0,
+        "reason": "主推拖第三強防冷腳",
+        "return": 63.0,
+        "hit": true
+      },
+      {
+        "race_no": 9,
+        "post_time": "22:50",
+        "bet_type": "獨贏",
+        "horses": [
+          "5 幸運派彩"
+        ],
+        "combo": "5 幸運派彩",
+        "stake": 20,
+        "mkt_odds": 3.0,
+        "fair_odds": 3.04,
+        "ev_pct": -1.3,
+        "reason": "強結構/正溢價首選 (32.89%)",
+        "return": 56.0,
+        "hit": true
+      },
+      {
+        "race_no": 9,
+        "post_time": "22:50",
+        "bet_type": "連贏",
+        "horses": [
+          "5 幸運派彩",
+          "12 盈好威楓"
+        ],
+        "combo": "5 幸運派彩＋12 盈好威楓",
+        "stake": 90,
+        "mkt_odds": 5.8,
+        "fair_odds": 6.9,
+        "ev_pct": -16.2,
+        "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 9,
+        "post_time": "22:50",
+        "bet_type": "位置Q",
+        "horses": [
+          "5 幸運派彩",
+          "12 盈好威楓"
+        ],
+        "combo": "5 幸運派彩＋12 盈好威楓",
+        "stake": 40,
+        "mkt_odds": 2.2,
+        "fair_odds": 3.1,
+        "ev_pct": -28.2,
+        "reason": "位置Q三甲保護墊",
+        "return": 0.0,
+        "hit": false
+      }
+    ]
+  },
+  "v10_0_simulated_day": {
+    "racedate": "2026-12-23",
+    "season": "2026/27",
+    "stake": 500.0,
+    "return": 278.0,
+    "pnl": -222.0,
+    "roi_pct": -44.4,
+    "stake_races": [
+      2,
+      4,
+      7,
+      9
+    ],
+    "tickets": [
+      {
+        "race_no": 2,
+        "post_time": "19:10",
+        "bet_type": "連贏",
+        "horses": [
+          "1 北斗福星",
+          "6 加州熱浪"
+        ],
+        "combo": "1 北斗福星＋6 加州熱浪",
+        "stake": 50,
+        "mkt_odds": 10.0,
+        "fair_odds": 9.6,
+        "ev_pct": 3.9,
+        "reason": "clear 低磨損連贏主軸 (gap 10.68pp)",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 2,
+        "post_time": "19:10",
+        "bet_type": "位置Q",
+        "horses": [
+          "1 北斗福星",
+          "6 加州熱浪"
+        ],
+        "combo": "1 北斗福星＋6 加州熱浪",
+        "stake": 50,
+        "mkt_odds": 4.2,
+        "fair_odds": 3.9,
+        "ev_pct": 8.0,
+        "reason": "clear 位置Q高命中鎖利",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 2,
+        "post_time": "19:10",
+        "bet_type": "位置",
+        "horses": [
+          "6 加州熱浪"
+        ],
+        "combo": "6 加州熱浪",
+        "stake": 20,
+        "mkt_odds": 2.0,
+        "fair_odds": 2.17,
+        "ev_pct": -8.0,
+        "reason": "正溢價單位置 (EV>=+2%)",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 4,
+        "post_time": "20:10",
+        "bet_type": "連贏",
+        "horses": [
+          "9 天寶威威",
+          "12 快樂共濟"
+        ],
+        "combo": "9 天寶威威＋12 快樂共濟",
+        "stake": 30,
+        "mkt_odds": 5.6,
+        "fair_odds": 6.2,
+        "ev_pct": -10.4,
+        "reason": "clear 主推低水轉連贏核心 (39.24%+15.2%)",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 4,
+        "post_time": "20:10",
+        "bet_type": "位置Q",
+        "horses": [
+          "9 天寶威威",
+          "12 快樂共濟"
+        ],
+        "combo": "9 天寶威威＋12 快樂共濟",
+        "stake": 30,
+        "mkt_odds": 2.6,
+        "fair_odds": 2.7,
+        "ev_pct": -5.2,
+        "reason": "位置Q雙重三甲保險（防一冠一季全失）",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 4,
+        "post_time": "20:10",
+        "bet_type": "位置",
+        "horses": [
+          "12 快樂共濟"
+        ],
+        "combo": "12 快樂共濟",
+        "stake": 10,
+        "mkt_odds": 1.8,
+        "fair_odds": 2.05,
+        "ev_pct": -12.0,
+        "reason": "Soft-cover 次選正溢價位置",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 4,
+        "post_time": "20:10",
+        "bet_type": "三重彩",
+        "horses": [
+          "9 天寶威威",
+          "12 快樂共濟",
+          "11 朗日雪峰",
+          "6 醒先生"
+        ],
+        "combo": "膽 9 天寶威威 拖 12,11,6（6注×$6）",
+        "stake": 36,
+        "unit_stake": 6,
+        "banker_no": 9,
+        "leg_nos": [
+          12,
+          11,
+          6
+        ],
+        "mkt_odds": null,
+        "fair_odds": null,
+        "ev_pct": null,
+        "reason": "🔥 多寶強膽 (39.24%) 1膽拖3腳靈活玩",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 4,
+        "post_time": "20:10",
+        "bet_type": "四重彩",
+        "horses": [
+          "9 天寶威威",
+          "12 快樂共濟",
+          "11 朗日雪峰",
+          "6 醒先生",
+          "1 首飾悟空"
+        ],
+        "combo": "膽 9 天寶威威 拖 12,11,6,1（24注×$1）",
+        "stake": 24,
+        "unit_stake": 1,
+        "banker_no": 9,
+        "leg_nos": [
+          12,
+          11,
+          6,
+          1
+        ],
+        "mkt_odds": null,
+        "fair_odds": null,
+        "ev_pct": null,
+        "reason": "🎰 多寶場啟用馬會 $1 四重彩刀仔鋸大樹",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 7,
+        "post_time": "21:45",
+        "bet_type": "位置Q",
+        "horses": [
+          "10 明德輝煌",
+          "7 烈焰光芒"
+        ],
+        "combo": "10 明德輝煌＋7 烈焰光芒",
+        "stake": 40,
+        "mkt_odds": 3.2,
+        "fair_odds": 2.6,
+        "ev_pct": 23.1,
+        "reason": "moderate 雙強位置Q核心",
+        "return": 130.0,
+        "hit": true
+      },
+      {
+        "race_no": 7,
+        "post_time": "21:45",
+        "bet_type": "連贏",
+        "horses": [
+          "10 明德輝煌",
+          "7 烈焰光芒"
+        ],
+        "combo": "10 明德輝煌＋7 烈焰光芒",
+        "stake": 20,
+        "mkt_odds": 7.4,
+        "fair_odds": 6.1,
+        "ev_pct": 21.4,
+        "reason": "moderate 連贏增值",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 7,
+        "post_time": "21:45",
+        "bet_type": "位置Q",
+        "horses": [
+          "10 明德輝煌",
+          "8 喵喵怪"
+        ],
+        "combo": "10 明德輝煌＋8 喵喵怪",
+        "stake": 20,
+        "mkt_odds": 3.1,
+        "fair_odds": 3.1,
+        "ev_pct": 0.4,
+        "reason": "主推拖第三強防冷腳",
+        "return": 63.0,
+        "hit": true
+      },
+      {
+        "race_no": 7,
+        "post_time": "21:45",
+        "bet_type": "位置",
+        "horses": [
+          "10 明德輝煌"
+        ],
+        "combo": "10 明德輝煌",
+        "stake": 20,
+        "mkt_odds": 1.4,
+        "fair_odds": 1.49,
+        "ev_pct": -6.3,
+        "reason": "正溢價單位置護航",
+        "return": 29.0,
+        "hit": true
+      },
+      {
+        "race_no": 9,
+        "post_time": "22:50",
+        "bet_type": "獨贏",
+        "horses": [
+          "5 幸運派彩"
+        ],
+        "combo": "5 幸運派彩",
+        "stake": 20,
+        "mkt_odds": 3.0,
+        "fair_odds": 3.03,
+        "ev_pct": -1.0,
+        "reason": "強結構/正溢價首選 (32.99%)",
+        "return": 56.0,
+        "hit": true
+      },
+      {
+        "race_no": 9,
+        "post_time": "22:50",
+        "bet_type": "連贏",
+        "horses": [
+          "5 幸運派彩",
+          "12 盈好威楓"
+        ],
+        "combo": "5 幸運派彩＋12 盈好威楓",
+        "stake": 50,
+        "mkt_odds": 5.8,
+        "fair_odds": 6.9,
+        "ev_pct": -15.6,
+        "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 9,
+        "post_time": "22:50",
+        "bet_type": "位置Q",
+        "horses": [
+          "5 幸運派彩",
+          "12 盈好威楓"
+        ],
+        "combo": "5 幸運派彩＋12 盈好威楓",
+        "stake": 20,
+        "mkt_odds": 2.2,
+        "fair_odds": 3.0,
+        "ev_pct": -27.8,
+        "reason": "位置Q三甲保護墊",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 9,
+        "post_time": "22:50",
+        "bet_type": "位置",
+        "horses": [
+          "12 盈好威楓"
+        ],
+        "combo": "12 盈好威楓",
+        "stake": 20,
+        "mkt_odds": 1.9,
+        "fair_odds": 2.0,
+        "ev_pct": -5.2,
+        "reason": "正溢價單位置 (EV>=+2%)",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 9,
+        "post_time": "22:50",
+        "bet_type": "三重彩",
+        "horses": [
+          "5 幸運派彩",
+          "12 盈好威楓",
+          "4 極光之子",
+          "2 包裝福星"
+        ],
+        "combo": "膽 5 幸運派彩 拖 12,4,2（6注×$5）",
+        "stake": 30,
+        "unit_stake": 5,
+        "banker_no": 5,
+        "leg_nos": [
+          12,
+          4,
+          2
+        ],
+        "mkt_odds": null,
+        "fair_odds": null,
+        "ev_pct": null,
+        "reason": "🔥 多寶強膽 (32.99%) 1膽拖3腳靈活玩",
+        "return": 0.0,
+        "hit": false
+      },
+      {
+        "race_no": 9,
+        "post_time": "22:50",
+        "bet_type": "四連環",
+        "horses": [
+          "5 幸運派彩",
+          "12 盈好威楓",
+          "4 極光之子",
+          "2 包裝福星"
+        ],
+        "combo": "5,12,4,2 四匹複式單注",
+        "stake": 10,
+        "unit_stake": 10,
+        "box_nos": [
+          2,
+          4,
+          5,
+          12
+        ],
+        "mkt_odds": null,
+        "fair_odds": null,
+        "ev_pct": null,
+        "reason": "🎯 多寶四強佔 67.4% 勝率，$10 四連環",
+        "return": 0.0,
+        "hit": false
+      }
+    ]
+  },
+  "diagnostics": {
+    "all_races_top1_hits": 3,
+    "all_races_top1_pct": 33.3,
+    "staked_races_count": 4,
+    "staked_top1_hits": 3,
+    "avg_top3_overlap": 1.56,
+    "model_log_loss": 1.9684,
+    "market_log_loss": 2.004,
+    "gate_highlights": [
+      "R1 五班過濾閘生效：成功避開五班冷門賽果（頭馬 #11 精算特殊 12.0倍）。",
+      "R2 假大熱基本面警示：#1 北斗福星 純模型僅 9.28%（最終跑第 3），Edge 自動扣 18 分並禁買單 W。",
+      "R6 臨場回飛否決閘生效：首選 #3 莊家班 回飛 +25.8% 倒灶（僅跑第 3），成功免輸！"
+    ]
+  },
+  "backtest_gate": {
+    "verdict_code": "KEEP_V10_1_PROD",
+    "verdict_title": "✅ 雙季回測確認：維持 v10.1 現行生產版（無需為單日波動再改參數）",
+    "verdict_summary": "v10.1 已較舊版 v10.0 於兩季 107 期（1002 場）大幅提升 +9.28pp ROI（總 ROI -2.33%，2026/27 今季 ROI +6.29% 正回報）；其餘挑戰者未能同時喺兩季勝出，嚴守防過擬合紀律唔亂改。",
+    "oos_meetings": 107,
+    "oos_races": 1002,
+    "v10_1_vs_v10_0_roi_gain_pp": 9.28,
+    "variants": [
+      {
+        "label": "現行生產版 v10.1（新馬6仗修正＋無多寶禁25%高水池＋假大熱扣分＋單位置EV>=+2%門檻）",
+        "code": "v10.1_prod",
+        "total_meetings": 107,
+        "total_races": 1002,
+        "total_stake": 53500.0,
+        "total_return": 52252.5,
+        "total_pnl": -1247.5,
+        "total_roi_pct": -2.33,
+        "win_day_pct": 39.3,
+        "log_loss": 2.0964,
+        "seasons": {
+          "2025/26": {
+            "meetings": 76,
+            "races": 721,
+            "stake": 38000.0,
+            "return": 35778.0,
+            "pnl": -2222.0,
+            "roi_pct": -5.85,
+            "win_day_pct": 36.8,
+            "log_loss": 2.0805,
+            "top1_hit_pct": 28.15
+          },
+          "2026/27": {
+            "meetings": 31,
+            "races": 291,
+            "stake": 15500.0,
+            "return": 16474.5,
+            "pnl": 974.5,
+            "roi_pct": 6.29,
+            "win_day_pct": 45.2,
+            "log_loss": 2.1358,
+            "top1_hit_pct": 27.08
+          }
+        },
+        "target_day": {
+          "racedate": "2026-12-23",
+          "season": "2026/27",
+          "stake": 500.0,
+          "return": 346.5,
+          "pnl": -153.5,
+          "roi_pct": -30.7,
+          "stake_races": [
+            2,
+            4,
+            7,
+            9
+          ],
+          "tickets": [
+            {
+              "race_no": 2,
+              "post_time": "19:10",
+              "bet_type": "連贏",
+              "horses": [
+                "1 北斗福星",
+                "6 加州熱浪"
+              ],
+              "combo": "1 北斗福星＋6 加州熱浪",
+              "stake": 50,
+              "mkt_odds": 10.0,
+              "fair_odds": 9.8,
+              "ev_pct": 1.9,
+              "reason": "clear 低磨損連贏主軸 (gap 11.75pp)",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 2,
+              "post_time": "19:10",
+              "bet_type": "位置Q",
+              "horses": [
+                "1 北斗福星",
+                "6 加州熱浪"
+              ],
+              "combo": "1 北斗福星＋6 加州熱浪",
+              "stake": 50,
+              "mkt_odds": 4.2,
+              "fair_odds": 3.9,
+              "ev_pct": 6.4,
+              "reason": "clear 位置Q高命中鎖利",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 4,
+              "post_time": "20:10",
+              "bet_type": "連贏",
+              "horses": [
+                "9 天寶威威",
+                "12 快樂共濟"
+              ],
+              "combo": "9 天寶威威＋12 快樂共濟",
+              "stake": 60,
+              "mkt_odds": 5.6,
+              "fair_odds": 5.7,
+              "ev_pct": -1.6,
+              "reason": "clear 主推低水轉連贏核心 (42.6%+14.9%)",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 4,
+              "post_time": "20:10",
+              "bet_type": "位置Q",
+              "horses": [
+                "9 天寶威威",
+                "12 快樂共濟"
+              ],
+              "combo": "9 天寶威威＋12 快樂共濟",
+              "stake": 70,
+              "mkt_odds": 2.6,
+              "fair_odds": 2.6,
+              "ev_pct": 1.2,
+              "reason": "位置Q雙重三甲保險（防一冠一季全失）",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 7,
+              "post_time": "21:45",
+              "bet_type": "位置Q",
+              "horses": [
+                "10 明德輝煌",
+                "7 烈焰光芒"
+              ],
+              "combo": "10 明德輝煌＋7 烈焰光芒",
+              "stake": 70,
+              "mkt_odds": 3.2,
+              "fair_odds": 2.5,
+              "ev_pct": 27.4,
+              "reason": "moderate 雙強位置Q核心",
+              "return": 227.5,
+              "hit": true
+            },
+            {
+              "race_no": 7,
+              "post_time": "21:45",
+              "bet_type": "連贏",
+              "horses": [
+                "10 明德輝煌",
+                "7 烈焰光芒"
+              ],
+              "combo": "10 明德輝煌＋7 烈焰光芒",
+              "stake": 30,
+              "mkt_odds": 7.4,
+              "fair_odds": 5.8,
+              "ev_pct": 27.2,
+              "reason": "moderate 連贏增值",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 7,
+              "post_time": "21:45",
+              "bet_type": "位置Q",
+              "horses": [
+                "10 明德輝煌",
+                "8 喵喵怪"
+              ],
+              "combo": "10 明德輝煌＋8 喵喵怪",
+              "stake": 20,
+              "mkt_odds": 3.1,
+              "fair_odds": 3.1,
+              "ev_pct": 1.0,
+              "reason": "主推拖第三強防冷腳",
+              "return": 63.0,
+              "hit": true
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "獨贏",
+              "horses": [
+                "5 幸運派彩"
+              ],
+              "combo": "5 幸運派彩",
+              "stake": 20,
+              "mkt_odds": 3.0,
+              "fair_odds": 3.04,
+              "ev_pct": -1.3,
+              "reason": "強結構/正溢價首選 (32.89%)",
+              "return": 56.0,
+              "hit": true
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "連贏",
+              "horses": [
+                "5 幸運派彩",
+                "12 盈好威楓"
+              ],
+              "combo": "5 幸運派彩＋12 盈好威楓",
+              "stake": 90,
+              "mkt_odds": 5.8,
+              "fair_odds": 6.9,
+              "ev_pct": -16.2,
+              "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "位置Q",
+              "horses": [
+                "5 幸運派彩",
+                "12 盈好威楓"
+              ],
+              "combo": "5 幸運派彩＋12 盈好威楓",
+              "stake": 40,
+              "mkt_odds": 2.2,
+              "fair_odds": 3.1,
+              "ev_pct": -28.2,
+              "reason": "位置Q三甲保護墊",
+              "return": 0.0,
+              "hit": false
+            }
+          ]
+        }
+      },
+      {
+        "label": "舊版基準 v10.0（未修新馬6仗Bug＋常規買三/四重彩＋無假大熱/單位置門檻）",
+        "code": "v10.0_legacy",
+        "total_meetings": 107,
+        "total_races": 1002,
+        "total_stake": 53500.0,
+        "total_return": 47290.5,
+        "total_pnl": -6209.5,
+        "total_roi_pct": -11.61,
+        "win_day_pct": 35.5,
+        "log_loss": 2.0969,
+        "seasons": {
+          "2025/26": {
+            "meetings": 76,
+            "races": 721,
+            "stake": 38000.0,
+            "return": 33226.9,
+            "pnl": -4773.1,
+            "roi_pct": -12.56,
+            "win_day_pct": 31.6,
+            "log_loss": 2.0811,
+            "top1_hit_pct": 28.15
+          },
+          "2026/27": {
+            "meetings": 31,
+            "races": 291,
+            "stake": 15500.0,
+            "return": 14063.6,
+            "pnl": -1436.4,
+            "roi_pct": -9.27,
+            "win_day_pct": 45.2,
+            "log_loss": 2.1362,
+            "top1_hit_pct": 26.74
+          }
+        },
+        "target_day": {
+          "racedate": "2026-12-23",
+          "season": "2026/27",
+          "stake": 500.0,
+          "return": 278.0,
+          "pnl": -222.0,
+          "roi_pct": -44.4,
+          "stake_races": [
+            2,
+            4,
+            7,
+            9
+          ],
+          "tickets": [
+            {
+              "race_no": 2,
+              "post_time": "19:10",
+              "bet_type": "連贏",
+              "horses": [
+                "1 北斗福星",
+                "6 加州熱浪"
+              ],
+              "combo": "1 北斗福星＋6 加州熱浪",
+              "stake": 50,
+              "mkt_odds": 10.0,
+              "fair_odds": 9.6,
+              "ev_pct": 3.9,
+              "reason": "clear 低磨損連贏主軸 (gap 10.68pp)",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 2,
+              "post_time": "19:10",
+              "bet_type": "位置Q",
+              "horses": [
+                "1 北斗福星",
+                "6 加州熱浪"
+              ],
+              "combo": "1 北斗福星＋6 加州熱浪",
+              "stake": 50,
+              "mkt_odds": 4.2,
+              "fair_odds": 3.9,
+              "ev_pct": 8.0,
+              "reason": "clear 位置Q高命中鎖利",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 2,
+              "post_time": "19:10",
+              "bet_type": "位置",
+              "horses": [
+                "6 加州熱浪"
+              ],
+              "combo": "6 加州熱浪",
+              "stake": 20,
+              "mkt_odds": 2.0,
+              "fair_odds": 2.17,
+              "ev_pct": -8.0,
+              "reason": "正溢價單位置 (EV>=+2%)",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 4,
+              "post_time": "20:10",
+              "bet_type": "連贏",
+              "horses": [
+                "9 天寶威威",
+                "12 快樂共濟"
+              ],
+              "combo": "9 天寶威威＋12 快樂共濟",
+              "stake": 30,
+              "mkt_odds": 5.6,
+              "fair_odds": 6.2,
+              "ev_pct": -10.4,
+              "reason": "clear 主推低水轉連贏核心 (39.24%+15.2%)",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 4,
+              "post_time": "20:10",
+              "bet_type": "位置Q",
+              "horses": [
+                "9 天寶威威",
+                "12 快樂共濟"
+              ],
+              "combo": "9 天寶威威＋12 快樂共濟",
+              "stake": 30,
+              "mkt_odds": 2.6,
+              "fair_odds": 2.7,
+              "ev_pct": -5.2,
+              "reason": "位置Q雙重三甲保險（防一冠一季全失）",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 4,
+              "post_time": "20:10",
+              "bet_type": "位置",
+              "horses": [
+                "12 快樂共濟"
+              ],
+              "combo": "12 快樂共濟",
+              "stake": 10,
+              "mkt_odds": 1.8,
+              "fair_odds": 2.05,
+              "ev_pct": -12.0,
+              "reason": "Soft-cover 次選正溢價位置",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 4,
+              "post_time": "20:10",
+              "bet_type": "三重彩",
+              "horses": [
+                "9 天寶威威",
+                "12 快樂共濟",
+                "11 朗日雪峰",
+                "6 醒先生"
+              ],
+              "combo": "膽 9 天寶威威 拖 12,11,6（6注×$6）",
+              "stake": 36,
+              "unit_stake": 6,
+              "banker_no": 9,
+              "leg_nos": [
+                12,
+                11,
+                6
+              ],
+              "mkt_odds": null,
+              "fair_odds": null,
+              "ev_pct": null,
+              "reason": "🔥 多寶強膽 (39.24%) 1膽拖3腳靈活玩",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 4,
+              "post_time": "20:10",
+              "bet_type": "四重彩",
+              "horses": [
+                "9 天寶威威",
+                "12 快樂共濟",
+                "11 朗日雪峰",
+                "6 醒先生",
+                "1 首飾悟空"
+              ],
+              "combo": "膽 9 天寶威威 拖 12,11,6,1（24注×$1）",
+              "stake": 24,
+              "unit_stake": 1,
+              "banker_no": 9,
+              "leg_nos": [
+                12,
+                11,
+                6,
+                1
+              ],
+              "mkt_odds": null,
+              "fair_odds": null,
+              "ev_pct": null,
+              "reason": "🎰 多寶場啟用馬會 $1 四重彩刀仔鋸大樹",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 7,
+              "post_time": "21:45",
+              "bet_type": "位置Q",
+              "horses": [
+                "10 明德輝煌",
+                "7 烈焰光芒"
+              ],
+              "combo": "10 明德輝煌＋7 烈焰光芒",
+              "stake": 40,
+              "mkt_odds": 3.2,
+              "fair_odds": 2.6,
+              "ev_pct": 23.1,
+              "reason": "moderate 雙強位置Q核心",
+              "return": 130.0,
+              "hit": true
+            },
+            {
+              "race_no": 7,
+              "post_time": "21:45",
+              "bet_type": "連贏",
+              "horses": [
+                "10 明德輝煌",
+                "7 烈焰光芒"
+              ],
+              "combo": "10 明德輝煌＋7 烈焰光芒",
+              "stake": 20,
+              "mkt_odds": 7.4,
+              "fair_odds": 6.1,
+              "ev_pct": 21.4,
+              "reason": "moderate 連贏增值",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 7,
+              "post_time": "21:45",
+              "bet_type": "位置Q",
+              "horses": [
+                "10 明德輝煌",
+                "8 喵喵怪"
+              ],
+              "combo": "10 明德輝煌＋8 喵喵怪",
+              "stake": 20,
+              "mkt_odds": 3.1,
+              "fair_odds": 3.1,
+              "ev_pct": 0.4,
+              "reason": "主推拖第三強防冷腳",
+              "return": 63.0,
+              "hit": true
+            },
+            {
+              "race_no": 7,
+              "post_time": "21:45",
+              "bet_type": "位置",
+              "horses": [
+                "10 明德輝煌"
+              ],
+              "combo": "10 明德輝煌",
+              "stake": 20,
+              "mkt_odds": 1.4,
+              "fair_odds": 1.49,
+              "ev_pct": -6.3,
+              "reason": "正溢價單位置護航",
+              "return": 29.0,
+              "hit": true
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "獨贏",
+              "horses": [
+                "5 幸運派彩"
+              ],
+              "combo": "5 幸運派彩",
+              "stake": 20,
+              "mkt_odds": 3.0,
+              "fair_odds": 3.03,
+              "ev_pct": -1.0,
+              "reason": "強結構/正溢價首選 (32.99%)",
+              "return": 56.0,
+              "hit": true
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "連贏",
+              "horses": [
+                "5 幸運派彩",
+                "12 盈好威楓"
+              ],
+              "combo": "5 幸運派彩＋12 盈好威楓",
+              "stake": 50,
+              "mkt_odds": 5.8,
+              "fair_odds": 6.9,
+              "ev_pct": -15.6,
+              "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "位置Q",
+              "horses": [
+                "5 幸運派彩",
+                "12 盈好威楓"
+              ],
+              "combo": "5 幸運派彩＋12 盈好威楓",
+              "stake": 20,
+              "mkt_odds": 2.2,
+              "fair_odds": 3.0,
+              "ev_pct": -27.8,
+              "reason": "位置Q三甲保護墊",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "位置",
+              "horses": [
+                "12 盈好威楓"
+              ],
+              "combo": "12 盈好威楓",
+              "stake": 20,
+              "mkt_odds": 1.9,
+              "fair_odds": 2.0,
+              "ev_pct": -5.2,
+              "reason": "正溢價單位置 (EV>=+2%)",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "三重彩",
+              "horses": [
+                "5 幸運派彩",
+                "12 盈好威楓",
+                "4 極光之子",
+                "2 包裝福星"
+              ],
+              "combo": "膽 5 幸運派彩 拖 12,4,2（6注×$5）",
+              "stake": 30,
+              "unit_stake": 5,
+              "banker_no": 5,
+              "leg_nos": [
+                12,
+                4,
+                2
+              ],
+              "mkt_odds": null,
+              "fair_odds": null,
+              "ev_pct": null,
+              "reason": "🔥 多寶強膽 (32.99%) 1膽拖3腳靈活玩",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "四連環",
+              "horses": [
+                "5 幸運派彩",
+                "12 盈好威楓",
+                "4 極光之子",
+                "2 包裝福星"
+              ],
+              "combo": "5,12,4,2 四匹複式單注",
+              "stake": 10,
+              "unit_stake": 10,
+              "box_nos": [
+                2,
+                4,
+                5,
+                12
+              ],
+              "mkt_odds": null,
+              "fair_odds": null,
+              "ev_pct": null,
+              "reason": "🎯 多寶四強佔 67.4% 勝率，$10 四連環",
+              "return": 0.0,
+              "hit": false
+            }
+          ]
+        }
+      },
+      {
+        "label": "挑戰者 A：clear 場連贏比重微調至 55%（Q 55% / QP 45%）",
+        "code": "challenger_qin_tilt55",
+        "total_meetings": 107,
+        "total_races": 1002,
+        "total_stake": 53500.0,
+        "total_return": 52444.5,
+        "total_pnl": -1055.5,
+        "total_roi_pct": -1.97,
+        "win_day_pct": 40.2,
+        "log_loss": 2.0964,
+        "seasons": {
+          "2025/26": {
+            "meetings": 76,
+            "races": 721,
+            "stake": 38000.0,
+            "return": 35760.5,
+            "pnl": -2239.5,
+            "roi_pct": -5.89,
+            "win_day_pct": 38.2,
+            "log_loss": 2.0805,
+            "top1_hit_pct": 28.15
+          },
+          "2026/27": {
+            "meetings": 31,
+            "races": 291,
+            "stake": 15500.0,
+            "return": 16684.0,
+            "pnl": 1184.0,
+            "roi_pct": 7.64,
+            "win_day_pct": 45.2,
+            "log_loss": 2.1358,
+            "top1_hit_pct": 27.08
+          }
+        },
+        "target_day": {
+          "racedate": "2026-12-23",
+          "season": "2026/27",
+          "stake": 500.0,
+          "return": 346.5,
+          "pnl": -153.5,
+          "roi_pct": -30.7,
+          "stake_races": [
+            2,
+            4,
+            7,
+            9
+          ],
+          "tickets": [
+            {
+              "race_no": 2,
+              "post_time": "19:10",
+              "bet_type": "連贏",
+              "horses": [
+                "1 北斗福星",
+                "6 加州熱浪"
+              ],
+              "combo": "1 北斗福星＋6 加州熱浪",
+              "stake": 60,
+              "mkt_odds": 10.0,
+              "fair_odds": 9.8,
+              "ev_pct": 1.9,
+              "reason": "clear 低磨損連贏主軸 (gap 11.75pp)",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 2,
+              "post_time": "19:10",
+              "bet_type": "位置Q",
+              "horses": [
+                "1 北斗福星",
+                "6 加州熱浪"
+              ],
+              "combo": "1 北斗福星＋6 加州熱浪",
+              "stake": 40,
+              "mkt_odds": 4.2,
+              "fair_odds": 3.9,
+              "ev_pct": 6.4,
+              "reason": "clear 位置Q高命中鎖利",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 4,
+              "post_time": "20:10",
+              "bet_type": "連贏",
+              "horses": [
+                "9 天寶威威",
+                "12 快樂共濟"
+              ],
+              "combo": "9 天寶威威＋12 快樂共濟",
+              "stake": 70,
+              "mkt_odds": 5.6,
+              "fair_odds": 5.7,
+              "ev_pct": -1.6,
+              "reason": "clear 主推低水轉連贏核心 (42.6%+14.9%)",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 4,
+              "post_time": "20:10",
+              "bet_type": "位置Q",
+              "horses": [
+                "9 天寶威威",
+                "12 快樂共濟"
+              ],
+              "combo": "9 天寶威威＋12 快樂共濟",
+              "stake": 60,
+              "mkt_odds": 2.6,
+              "fair_odds": 2.6,
+              "ev_pct": 1.2,
+              "reason": "位置Q雙重三甲保險（防一冠一季全失）",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 7,
+              "post_time": "21:45",
+              "bet_type": "位置Q",
+              "horses": [
+                "10 明德輝煌",
+                "7 烈焰光芒"
+              ],
+              "combo": "10 明德輝煌＋7 烈焰光芒",
+              "stake": 70,
+              "mkt_odds": 3.2,
+              "fair_odds": 2.5,
+              "ev_pct": 27.4,
+              "reason": "moderate 雙強位置Q核心",
+              "return": 227.5,
+              "hit": true
+            },
+            {
+              "race_no": 7,
+              "post_time": "21:45",
+              "bet_type": "連贏",
+              "horses": [
+                "10 明德輝煌",
+                "7 烈焰光芒"
+              ],
+              "combo": "10 明德輝煌＋7 烈焰光芒",
+              "stake": 30,
+              "mkt_odds": 7.4,
+              "fair_odds": 5.8,
+              "ev_pct": 27.2,
+              "reason": "moderate 連贏增值",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 7,
+              "post_time": "21:45",
+              "bet_type": "位置Q",
+              "horses": [
+                "10 明德輝煌",
+                "8 喵喵怪"
+              ],
+              "combo": "10 明德輝煌＋8 喵喵怪",
+              "stake": 20,
+              "mkt_odds": 3.1,
+              "fair_odds": 3.1,
+              "ev_pct": 1.0,
+              "reason": "主推拖第三強防冷腳",
+              "return": 63.0,
+              "hit": true
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "獨贏",
+              "horses": [
+                "5 幸運派彩"
+              ],
+              "combo": "5 幸運派彩",
+              "stake": 20,
+              "mkt_odds": 3.0,
+              "fair_odds": 3.04,
+              "ev_pct": -1.3,
+              "reason": "強結構/正溢價首選 (32.89%)",
+              "return": 56.0,
+              "hit": true
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "連贏",
+              "horses": [
+                "5 幸運派彩",
+                "12 盈好威楓"
+              ],
+              "combo": "5 幸運派彩＋12 盈好威楓",
+              "stake": 90,
+              "mkt_odds": 5.8,
+              "fair_odds": 6.9,
+              "ev_pct": -16.2,
+              "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "位置Q",
+              "horses": [
+                "5 幸運派彩",
+                "12 盈好威楓"
+              ],
+              "combo": "5 幸運派彩＋12 盈好威楓",
+              "stake": 40,
+              "mkt_odds": 2.2,
+              "fair_odds": 3.1,
+              "ev_pct": -28.2,
+              "reason": "位置Q三甲保護墊",
+              "return": 0.0,
+              "hit": false
+            }
+          ]
+        }
+      },
+      {
+        "label": "挑戰者 B：提高第 3–4 注場門檻（GWM Edge >= 38 先落注）",
+        "code": "challenger_edge_floor38",
+        "total_meetings": 107,
+        "total_races": 1002,
+        "total_stake": 53500.0,
+        "total_return": 52029.0,
+        "total_pnl": -1471.0,
+        "total_roi_pct": -2.75,
+        "win_day_pct": 40.2,
+        "log_loss": 2.0964,
+        "seasons": {
+          "2025/26": {
+            "meetings": 76,
+            "races": 721,
+            "stake": 38000.0,
+            "return": 36166.5,
+            "pnl": -1833.5,
+            "roi_pct": -4.83,
+            "win_day_pct": 39.5,
+            "log_loss": 2.0805,
+            "top1_hit_pct": 28.15
+          },
+          "2026/27": {
+            "meetings": 31,
+            "races": 291,
+            "stake": 15500.0,
+            "return": 15862.5,
+            "pnl": 362.5,
+            "roi_pct": 2.34,
+            "win_day_pct": 41.9,
+            "log_loss": 2.1358,
+            "top1_hit_pct": 27.08
+          }
+        },
+        "target_day": {
+          "racedate": "2026-12-23",
+          "season": "2026/27",
+          "stake": 500.0,
+          "return": 56.0,
+          "pnl": -444.0,
+          "roi_pct": -88.8,
+          "stake_races": [
+            4,
+            9
+          ],
+          "tickets": [
+            {
+              "race_no": 4,
+              "post_time": "20:10",
+              "bet_type": "連贏",
+              "horses": [
+                "9 天寶威威",
+                "12 快樂共濟"
+              ],
+              "combo": "9 天寶威威＋12 快樂共濟",
+              "stake": 120,
+              "mkt_odds": 5.6,
+              "fair_odds": 5.7,
+              "ev_pct": -1.6,
+              "reason": "clear 主推低水轉連贏核心 (42.6%+14.9%)",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 4,
+              "post_time": "20:10",
+              "bet_type": "位置Q",
+              "horses": [
+                "9 天寶威威",
+                "12 快樂共濟"
+              ],
+              "combo": "9 天寶威威＋12 快樂共濟",
+              "stake": 120,
+              "mkt_odds": 2.6,
+              "fair_odds": 2.6,
+              "ev_pct": 1.2,
+              "reason": "位置Q雙重三甲保險（防一冠一季全失）",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "獨贏",
+              "horses": [
+                "5 幸運派彩"
+              ],
+              "combo": "5 幸運派彩",
+              "stake": 20,
+              "mkt_odds": 3.0,
+              "fair_odds": 3.04,
+              "ev_pct": -1.3,
+              "reason": "強結構/正溢價首選 (32.89%)",
+              "return": 56.0,
+              "hit": true
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "連贏",
+              "horses": [
+                "5 幸運派彩",
+                "12 盈好威楓"
+              ],
+              "combo": "5 幸運派彩＋12 盈好威楓",
+              "stake": 160,
+              "mkt_odds": 5.8,
+              "fair_odds": 6.9,
+              "ev_pct": -16.2,
+              "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "位置Q",
+              "horses": [
+                "5 幸運派彩",
+                "12 盈好威楓"
+              ],
+              "combo": "5 幸運派彩＋12 盈好威楓",
+              "stake": 80,
+              "mkt_odds": 2.2,
+              "fair_odds": 3.1,
+              "ev_pct": -28.2,
+              "reason": "位置Q三甲保護墊",
+              "return": 0.0,
+              "hit": false
+            }
+          ]
+        }
+      },
+      {
+        "label": "挑戰者 C：放寬單位置 EV 門檻（P >= 1.45 即買）",
+        "code": "challenger_relaxed_place",
+        "total_meetings": 107,
+        "total_races": 1002,
+        "total_stake": 53500.0,
+        "total_return": 51884.0,
+        "total_pnl": -1616.0,
+        "total_roi_pct": -3.02,
+        "win_day_pct": 39.3,
+        "log_loss": 2.0964,
+        "seasons": {
+          "2025/26": {
+            "meetings": 76,
+            "races": 721,
+            "stake": 38000.0,
+            "return": 35735.0,
+            "pnl": -2265.0,
+            "roi_pct": -5.96,
+            "win_day_pct": 36.8,
+            "log_loss": 2.0805,
+            "top1_hit_pct": 28.15
+          },
+          "2026/27": {
+            "meetings": 31,
+            "races": 291,
+            "stake": 15500.0,
+            "return": 16149.0,
+            "pnl": 649.0,
+            "roi_pct": 4.19,
+            "win_day_pct": 45.2,
+            "log_loss": 2.1358,
+            "top1_hit_pct": 27.08
+          }
+        },
+        "target_day": {
+          "racedate": "2026-12-23",
+          "season": "2026/27",
+          "stake": 500.0,
+          "return": 339.5,
+          "pnl": -160.5,
+          "roi_pct": -32.1,
+          "stake_races": [
+            2,
+            4,
+            7,
+            9
+          ],
+          "tickets": [
+            {
+              "race_no": 2,
+              "post_time": "19:10",
+              "bet_type": "連贏",
+              "horses": [
+                "1 北斗福星",
+                "6 加州熱浪"
+              ],
+              "combo": "1 北斗福星＋6 加州熱浪",
+              "stake": 40,
+              "mkt_odds": 10.0,
+              "fair_odds": 9.8,
+              "ev_pct": 1.9,
+              "reason": "clear 低磨損連贏主軸 (gap 11.75pp)",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 2,
+              "post_time": "19:10",
+              "bet_type": "位置Q",
+              "horses": [
+                "1 北斗福星",
+                "6 加州熱浪"
+              ],
+              "combo": "1 北斗福星＋6 加州熱浪",
+              "stake": 40,
+              "mkt_odds": 4.2,
+              "fair_odds": 3.9,
+              "ev_pct": 6.4,
+              "reason": "clear 位置Q高命中鎖利",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 2,
+              "post_time": "19:10",
+              "bet_type": "位置",
+              "horses": [
+                "1 北斗福星"
+              ],
+              "combo": "1 北斗福星",
+              "stake": 20,
+              "mkt_odds": 1.4,
+              "fair_odds": 1.56,
+              "ev_pct": -10.2,
+              "reason": "正溢價單位置 (EV>=+2%)",
+              "return": 29.0,
+              "hit": true
+            },
+            {
+              "race_no": 4,
+              "post_time": "20:10",
+              "bet_type": "連贏",
+              "horses": [
+                "9 天寶威威",
+                "12 快樂共濟"
+              ],
+              "combo": "9 天寶威威＋12 快樂共濟",
+              "stake": 50,
+              "mkt_odds": 5.6,
+              "fair_odds": 5.7,
+              "ev_pct": -1.6,
+              "reason": "clear 主推低水轉連贏核心 (42.6%+14.9%)",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 4,
+              "post_time": "20:10",
+              "bet_type": "位置Q",
+              "horses": [
+                "9 天寶威威",
+                "12 快樂共濟"
+              ],
+              "combo": "9 天寶威威＋12 快樂共濟",
+              "stake": 60,
+              "mkt_odds": 2.6,
+              "fair_odds": 2.6,
+              "ev_pct": 1.2,
+              "reason": "位置Q雙重三甲保險（防一冠一季全失）",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 4,
+              "post_time": "20:10",
+              "bet_type": "位置",
+              "horses": [
+                "12 快樂共濟"
+              ],
+              "combo": "12 快樂共濟",
+              "stake": 20,
+              "mkt_odds": 1.8,
+              "fair_odds": 2.02,
+              "ev_pct": -10.7,
+              "reason": "Soft-cover 次選正溢價位置",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 7,
+              "post_time": "21:45",
+              "bet_type": "位置Q",
+              "horses": [
+                "10 明德輝煌",
+                "7 烈焰光芒"
+              ],
+              "combo": "10 明德輝煌＋7 烈焰光芒",
+              "stake": 50,
+              "mkt_odds": 3.2,
+              "fair_odds": 2.5,
+              "ev_pct": 27.4,
+              "reason": "moderate 雙強位置Q核心",
+              "return": 162.5,
+              "hit": true
+            },
+            {
+              "race_no": 7,
+              "post_time": "21:45",
+              "bet_type": "連贏",
+              "horses": [
+                "10 明德輝煌",
+                "7 烈焰光芒"
+              ],
+              "combo": "10 明德輝煌＋7 烈焰光芒",
+              "stake": 30,
+              "mkt_odds": 7.4,
+              "fair_odds": 5.8,
+              "ev_pct": 27.2,
+              "reason": "moderate 連贏增值",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 7,
+              "post_time": "21:45",
+              "bet_type": "位置Q",
+              "horses": [
+                "10 明德輝煌",
+                "8 喵喵怪"
+              ],
+              "combo": "10 明德輝煌＋8 喵喵怪",
+              "stake": 20,
+              "mkt_odds": 3.1,
+              "fair_odds": 3.1,
+              "ev_pct": 1.0,
+              "reason": "主推拖第三強防冷腳",
+              "return": 63.0,
+              "hit": true
+            },
+            {
+              "race_no": 7,
+              "post_time": "21:45",
+              "bet_type": "位置",
+              "horses": [
+                "10 明德輝煌"
+              ],
+              "combo": "10 明德輝煌",
+              "stake": 20,
+              "mkt_odds": 1.4,
+              "fair_odds": 1.47,
+              "ev_pct": -5.0,
+              "reason": "正溢價單位置護航",
+              "return": 29.0,
+              "hit": true
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "獨贏",
+              "horses": [
+                "5 幸運派彩"
+              ],
+              "combo": "5 幸運派彩",
+              "stake": 20,
+              "mkt_odds": 3.0,
+              "fair_odds": 3.04,
+              "ev_pct": -1.3,
+              "reason": "強結構/正溢價首選 (32.89%)",
+              "return": 56.0,
+              "hit": true
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "連贏",
+              "horses": [
+                "5 幸運派彩",
+                "12 盈好威楓"
+              ],
+              "combo": "5 幸運派彩＋12 盈好威楓",
+              "stake": 80,
+              "mkt_odds": 5.8,
+              "fair_odds": 6.9,
+              "ev_pct": -16.2,
+              "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "位置Q",
+              "horses": [
+                "5 幸運派彩",
+                "12 盈好威楓"
+              ],
+              "combo": "5 幸運派彩＋12 盈好威楓",
+              "stake": 30,
+              "mkt_odds": 2.2,
+              "fair_odds": 3.1,
+              "ev_pct": -28.2,
+              "reason": "位置Q三甲保護墊",
+              "return": 0.0,
+              "hit": false
+            },
+            {
+              "race_no": 9,
+              "post_time": "22:50",
+              "bet_type": "位置",
+              "horses": [
+                "12 盈好威楓"
+              ],
+              "combo": "12 盈好威楓",
+              "stake": 20,
+              "mkt_odds": 1.9,
+              "fair_odds": 2.01,
+              "ev_pct": -5.5,
+              "reason": "正溢價單位置 (EV>=+2%)",
+              "return": 0.0,
+              "hit": false
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "race_audits": [
+    {
+      "race_no": 1,
+      "class_ch": "第五班",
+      "distance": 1650,
+      "shape": "moderate",
+      "edge_score": -4.62,
+      "edge_notes": [
+        "五班高雜訊(-35)"
+      ],
+      "is_staked_v10_1": false,
+      "v10_top3": [
+        {
+          "no": 6,
+          "name": "鑽得勝",
+          "p_v10_pct": 25.53,
+          "p_model_pct": 16.5,
+          "win_odds": 3.7,
+          "actual_pos": 11
+        },
+        {
+          "no": 9,
+          "name": "銳一",
+          "p_v10_pct": 20.15,
+          "p_model_pct": 16.85,
+          "win_odds": 4.6,
+          "actual_pos": 5
+        },
+        {
+          "no": 8,
+          "name": "萬事勝利",
+          "p_v10_pct": 11.83,
+          "p_model_pct": 15.85,
+          "win_odds": 7.4,
+          "actual_pos": 2
+        }
+      ],
+      "actual_top3": [
+        {
+          "pos": 1,
+          "dead_heat": false,
+          "no": 11,
+          "name": "精算特殊",
+          "win_odds": 12.0,
+          "v10_rank": 6,
+          "pure_model_rank": 10
+        },
+        {
+          "pos": 2,
+          "dead_heat": false,
+          "no": 8,
+          "name": "萬事勝利",
+          "win_odds": 7.4,
+          "v10_rank": 3,
+          "pure_model_rank": 3
+        },
+        {
+          "pos": 3,
+          "dead_heat": false,
+          "no": 1,
+          "name": "富裕君子",
+          "win_odds": 6.9,
+          "v10_rank": 5,
+          "pure_model_rank": 8
+        }
+      ],
+      "top1_hit": false,
+      "top3_hits_count": 1,
+      "qin_div": "8-11:$466.0",
+      "qpl_div": "8-11:$140.0, 1-11:$166.0, 1-8:$110.5"
+    },
+    {
+      "race_no": 2,
+      "class_ch": "第四班",
+      "distance": 1650,
+      "shape": "clear",
+      "edge_score": 33.75,
+      "edge_notes": [
+        "假大熱基本面弱(-18)"
+      ],
+      "is_staked_v10_1": true,
+      "v10_top3": [
+        {
+          "no": 1,
+          "name": "北斗福星",
+          "p_v10_pct": 27.17,
+          "p_model_pct": 9.28,
+          "win_odds": 3.1,
+          "actual_pos": 3
+        },
+        {
+          "no": 6,
+          "name": "加州熱浪",
+          "p_v10_pct": 15.42,
+          "p_model_pct": 7.13,
+          "win_odds": 5.0,
+          "actual_pos": 10
+        },
+        {
+          "no": 7,
+          "name": "頑童",
+          "p_v10_pct": 14.35,
+          "p_model_pct": 23.15,
+          "win_odds": 7.0,
+          "actual_pos": 4
+        }
+      ],
+      "actual_top3": [
+        {
+          "pos": 1,
+          "dead_heat": false,
+          "no": 12,
+          "name": "總統輝煌",
+          "win_odds": 10.0,
+          "v10_rank": 5,
+          "pure_model_rank": 6
+        },
+        {
+          "pos": 2,
+          "dead_heat": false,
+          "no": 2,
+          "name": "三寶進財",
+          "win_odds": 18.0,
+          "v10_rank": 8,
+          "pure_model_rank": 4
+        },
+        {
+          "pos": 3,
+          "dead_heat": false,
+          "no": 1,
+          "name": "北斗福星",
+          "win_odds": 3.1,
+          "v10_rank": 1,
+          "pure_model_rank": 3
+        }
+      ],
+      "top1_hit": false,
+      "top3_hits_count": 1,
+      "qin_div": "2-12:$925.5",
+      "qpl_div": "2-12:$255.0, 1-12:$64.0, 1-2:$99.5"
+    },
+    {
+      "race_no": 3,
+      "class_ch": "第三班",
+      "distance": 2200,
+      "shape": "flat",
+      "edge_score": 10.0,
+      "edge_notes": [],
+      "is_staked_v10_1": false,
+      "v10_top3": [
+        {
+          "no": 12,
+          "name": "捷威",
+          "p_v10_pct": 29.98,
+          "p_model_pct": 11.46,
+          "win_odds": 2.9,
+          "actual_pos": 2
+        },
+        {
+          "no": 10,
+          "name": "幸運威龍",
+          "p_v10_pct": 28.35,
+          "p_model_pct": 31.57,
+          "win_odds": 3.6,
+          "actual_pos": 4
+        },
+        {
+          "no": 2,
+          "name": "好實力",
+          "p_v10_pct": 15.68,
+          "p_model_pct": 14.05,
+          "win_odds": 5.4,
+          "actual_pos": 1
+        }
+      ],
+      "actual_top3": [
+        {
+          "pos": 1,
+          "dead_heat": false,
+          "no": 2,
+          "name": "好實力",
+          "win_odds": 5.4,
+          "v10_rank": 3,
+          "pure_model_rank": 2
+        },
+        {
+          "pos": 2,
+          "dead_heat": false,
+          "no": 12,
+          "name": "捷威",
+          "win_odds": 2.9,
+          "v10_rank": 1,
+          "pure_model_rank": 3
+        },
+        {
+          "pos": 3,
+          "dead_heat": false,
+          "no": 1,
+          "name": "展雄志",
+          "win_odds": 23.0,
+          "v10_rank": 6,
+          "pure_model_rank": 6
+        }
+      ],
+      "top1_hit": false,
+      "top3_hits_count": 2,
+      "qin_div": "2-12:$77.5",
+      "qpl_div": "2-12:$31.5, 1-2:$146.5, 1-12:$119.0"
+    },
+    {
+      "race_no": 4,
+      "class_ch": "第四班",
+      "distance": 1200,
+      "shape": "clear",
+      "edge_score": 60.0,
+      "edge_notes": [],
+      "is_staked_v10_1": true,
+      "v10_top3": [
+        {
+          "no": 9,
+          "name": "天寶威威",
+          "p_v10_pct": 42.6,
+          "p_model_pct": 21.94,
+          "win_odds": 2.3,
+          "actual_pos": 1
+        },
+        {
+          "no": 12,
+          "name": "快樂共濟",
+          "p_v10_pct": 14.9,
+          "p_model_pct": 12.95,
+          "win_odds": 5.5,
+          "actual_pos": 8
+        },
+        {
+          "no": 11,
+          "name": "朗日雪峰",
+          "p_v10_pct": 11.69,
+          "p_model_pct": 8.6,
+          "win_odds": 6.3,
+          "actual_pos": 5
+        }
+      ],
+      "actual_top3": [
+        {
+          "pos": 1,
+          "dead_heat": false,
+          "no": 9,
+          "name": "天寶威威",
+          "win_odds": 2.3,
+          "v10_rank": 1,
+          "pure_model_rank": 1
+        },
+        {
+          "pos": 2,
+          "dead_heat": false,
+          "no": 1,
+          "name": "首飾悟空",
+          "win_odds": 9.3,
+          "v10_rank": 5,
+          "pure_model_rank": 2
+        },
+        {
+          "pos": 3,
+          "dead_heat": false,
+          "no": 6,
+          "name": "醒先生",
+          "win_odds": 7.6,
+          "v10_rank": 4,
+          "pure_model_rank": 6
+        }
+      ],
+      "top1_hit": true,
+      "top3_hits_count": 1,
+      "qin_div": "1-9:$113.5",
+      "qpl_div": "1-9:$45.5, 6-9:$42.0, 1-6:$103.0"
+    },
+    {
+      "race_no": 5,
+      "class_ch": "第四班",
+      "distance": 1650,
+      "shape": "flat",
+      "edge_score": 10.0,
+      "edge_notes": [],
+      "is_staked_v10_1": false,
+      "v10_top3": [
+        {
+          "no": 5,
+          "name": "有情有義",
+          "p_v10_pct": 20.8,
+          "p_model_pct": 9.33,
+          "win_odds": 4.0,
+          "actual_pos": 2
+        },
+        {
+          "no": 1,
+          "name": "部族高手",
+          "p_v10_pct": 19.81,
+          "p_model_pct": 12.69,
+          "win_odds": 4.5,
+          "actual_pos": 7
+        },
+        {
+          "no": 6,
+          "name": "步風雷",
+          "p_v10_pct": 17.37,
+          "p_model_pct": 20.52,
+          "win_odds": 5.7,
+          "actual_pos": 1
+        }
+      ],
+      "actual_top3": [
+        {
+          "pos": 1,
+          "dead_heat": false,
+          "no": 6,
+          "name": "步風雷",
+          "win_odds": 5.7,
+          "v10_rank": 3,
+          "pure_model_rank": 1
+        },
+        {
+          "pos": 2,
+          "dead_heat": false,
+          "no": 5,
+          "name": "有情有義",
+          "win_odds": 4.0,
+          "v10_rank": 1,
+          "pure_model_rank": 5
+        },
+        {
+          "pos": 3,
+          "dead_heat": false,
+          "no": 10,
+          "name": "巴閉仔",
+          "win_odds": 10.0,
+          "v10_rank": 5,
+          "pure_model_rank": 7
+        }
+      ],
+      "top1_hit": false,
+      "top3_hits_count": 2,
+      "qin_div": "5-6:$125.0",
+      "qpl_div": "5-6:$47.5, 6-10:$99.0, 5-10:$67.5"
+    },
+    {
+      "race_no": 6,
+      "class_ch": "第四班",
+      "distance": 1200,
+      "shape": "clear",
+      "edge_score": 33.27,
+      "edge_notes": [
+        "連贏正溢價+33.7%(+8)",
+        "🚨首選回飛>+15%(-30)"
+      ],
+      "is_staked_v10_1": false,
+      "v10_top3": [
+        {
+          "no": 3,
+          "name": "莊家班",
+          "p_v10_pct": 29.51,
+          "p_model_pct": 32.9,
+          "win_odds": 3.9,
+          "actual_pos": 3
+        },
+        {
+          "no": 5,
+          "name": "勝於藍",
+          "p_v10_pct": 14.24,
+          "p_model_pct": 8.26,
+          "win_odds": 5.7,
+          "actual_pos": 8
+        },
+        {
+          "no": 9,
+          "name": "奇異歡星",
+          "p_v10_pct": 12.69,
+          "p_model_pct": 3.73,
+          "win_odds": 5.3,
+          "actual_pos": 6
+        }
+      ],
+      "actual_top3": [
+        {
+          "pos": 1,
+          "dead_heat": false,
+          "no": 8,
+          "name": "鋼鐵安防",
+          "win_odds": 18.0,
+          "v10_rank": 9,
+          "pure_model_rank": 3
+        },
+        {
+          "pos": 2,
+          "dead_heat": false,
+          "no": 1,
+          "name": "非凡時刻",
+          "win_odds": 14.0,
+          "v10_rank": 6,
+          "pure_model_rank": 2
+        },
+        {
+          "pos": 3,
+          "dead_heat": false,
+          "no": 3,
+          "name": "莊家班",
+          "win_odds": 3.9,
+          "v10_rank": 1,
+          "pure_model_rank": 1
+        }
+      ],
+      "top1_hit": false,
+      "top3_hits_count": 1,
+      "qin_div": "1-8:$1156.0",
+      "qpl_div": "1-8:$348.5, 3-8:$104.0, 1-3:$95.0"
+    },
+    {
+      "race_no": 7,
+      "class_ch": "第三班",
+      "distance": 1200,
+      "shape": "moderate",
+      "edge_score": 36.42,
+      "edge_notes": [
+        "連贏正溢價+27.2%(+8)"
+      ],
+      "is_staked_v10_1": true,
+      "v10_top3": [
+        {
+          "no": 10,
+          "name": "明德輝煌",
+          "p_v10_pct": 27.71,
+          "p_model_pct": 36.83,
+          "win_odds": 3.8,
+          "actual_pos": 1
+        },
+        {
+          "no": 7,
+          "name": "烈焰光芒",
+          "p_v10_pct": 24.29,
+          "p_model_pct": 17.7,
+          "win_odds": 3.8,
+          "actual_pos": 3
+        },
+        {
+          "no": 8,
+          "name": "喵喵怪",
+          "p_v10_pct": 18.25,
+          "p_model_pct": 15.01,
+          "win_odds": 4.8,
+          "actual_pos": 2
+        }
+      ],
+      "actual_top3": [
+        {
+          "pos": 1,
+          "dead_heat": false,
+          "no": 10,
+          "name": "明德輝煌",
+          "win_odds": 3.8,
+          "v10_rank": 1,
+          "pure_model_rank": 1
+        },
+        {
+          "pos": 2,
+          "dead_heat": false,
+          "no": 8,
+          "name": "喵喵怪",
+          "win_odds": 4.8,
+          "v10_rank": 3,
+          "pure_model_rank": 3
+        },
+        {
+          "pos": 3,
+          "dead_heat": false,
+          "no": 7,
+          "name": "烈焰光芒",
+          "win_odds": 3.8,
+          "v10_rank": 2,
+          "pure_model_rank": 2
+        }
+      ],
+      "top1_hit": true,
+      "top3_hits_count": 3,
+      "qin_div": "8-10:$81.5",
+      "qpl_div": "8-10:$31.5, 7-10:$32.5, 7-8:$33.0"
+    },
+    {
+      "race_no": 8,
+      "class_ch": "第三班",
+      "distance": 1200,
+      "shape": "flat",
+      "edge_score": 10.0,
+      "edge_notes": [],
+      "is_staked_v10_1": false,
+      "v10_top3": [
+        {
+          "no": 4,
+          "name": "利高八斗",
+          "p_v10_pct": 29.98,
+          "p_model_pct": 19.28,
+          "win_odds": 3.1,
+          "actual_pos": 4
+        },
+        {
+          "no": 2,
+          "name": "粵港資駒",
+          "p_v10_pct": 28.85,
+          "p_model_pct": 22.84,
+          "win_odds": 3.3,
+          "actual_pos": 3
+        },
+        {
+          "no": 1,
+          "name": "驕陽雄心",
+          "p_v10_pct": 15.39,
+          "p_model_pct": 9.98,
+          "win_odds": 5.1,
+          "actual_pos": 1
+        }
+      ],
+      "actual_top3": [
+        {
+          "pos": 1,
+          "dead_heat": true,
+          "no": 1,
+          "name": "驕陽雄心",
+          "win_odds": 5.1,
+          "v10_rank": 3,
+          "pure_model_rank": 4
+        },
+        {
+          "pos": 1,
+          "dead_heat": true,
+          "no": 9,
+          "name": "假面勇士",
+          "win_odds": 9.4,
+          "v10_rank": 5,
+          "pure_model_rank": 5
+        },
+        {
+          "pos": 3,
+          "dead_heat": false,
+          "no": 2,
+          "name": "粵港資駒",
+          "win_odds": 3.3,
+          "v10_rank": 2,
+          "pure_model_rank": 1
+        }
+      ],
+      "top1_hit": false,
+      "top3_hits_count": 2,
+      "qin_div": "1-9:$256.0",
+      "qpl_div": "1-9:$74.0, 1-2:$31.0, 2-9:$56.0"
+    },
+    {
+      "race_no": 9,
+      "class_ch": "第二班",
+      "distance": 1650,
+      "shape": "clear",
+      "edge_score": 67.55,
+      "edge_notes": [
+        "二班高勝率大熱(+12)"
+      ],
+      "is_staked_v10_1": true,
+      "v10_top3": [
+        {
+          "no": 5,
+          "name": "幸運派彩",
+          "p_v10_pct": 32.89,
+          "p_model_pct": 17.44,
+          "win_odds": 3.0,
+          "actual_pos": 1
+        },
+        {
+          "no": 12,
+          "name": "盈好威楓",
+          "p_v10_pct": 17.34,
+          "p_model_pct": 26.82,
+          "win_odds": 5.5,
+          "actual_pos": 4
+        },
+        {
+          "no": 4,
+          "name": "極光之子",
+          "p_v10_pct": 9.23,
+          "p_model_pct": 8.86,
+          "win_odds": 8.4,
+          "actual_pos": 5
+        }
+      ],
+      "actual_top3": [
+        {
+          "pos": 1,
+          "dead_heat": false,
+          "no": 5,
+          "name": "幸運派彩",
+          "win_odds": 3.0,
+          "v10_rank": 1,
+          "pure_model_rank": 2
+        },
+        {
+          "pos": 2,
+          "dead_heat": false,
+          "no": 8,
+          "name": "一起美麗",
+          "win_odds": 34.0,
+          "v10_rank": 10,
+          "pure_model_rank": 12
+        },
+        {
+          "pos": 3,
+          "dead_heat": false,
+          "no": 9,
+          "name": "觀眾之力",
+          "win_odds": 12.0,
+          "v10_rank": 7,
+          "pure_model_rank": 6
+        }
+      ],
+      "top1_hit": true,
+      "top3_hits_count": 1,
+      "qin_div": "5-8:$326.5",
+      "qpl_div": "5-8:$102.5, 5-9:$55.5, 8-9:$326.5"
+    }
+  ]
+}

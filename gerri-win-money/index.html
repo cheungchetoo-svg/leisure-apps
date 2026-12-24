@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Gerri Win Money 🤠🐴🚀｜紅心與反斗老友記 30 秒實時賽馬看板</title>
+  <link rel="icon" href="assets/ts_bullseye.png?v=ts2d" type="image/png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -99,9 +100,10 @@
 
     <!-- MAIN NAVIGATION TABS -->
     <nav class="tab-nav cartoon-tabs" role="tablist" aria-label="主分頁">
-      <button class="tab-btn active" data-tab="tabTickets" role="tab" aria-selected="true">🤠 $500 清晰注單 &amp; 派彩</button>
-      <button class="tab-btn" data-tab="tabRaces" role="tab" aria-selected="false">🐴 全場次馬匹 &amp; Q/QP 雷達</button>
-      <button class="tab-btn" data-tab="tabT10" role="tab" aria-selected="false">🚀 開跑前賠率模擬器</button>
+      <button class="tab-btn active" data-tab="tabTickets" role="tab" aria-selected="true">🤠 $500 注單 &amp; 派彩</button>
+      <button class="tab-btn" data-tab="tabRaces" role="tab" aria-selected="false">🐴 全場次 &amp; Q/QP 雷達</button>
+      <button class="tab-btn" data-tab="tabReview" role="tab" aria-selected="false">🔬 賽後復盤 &amp; 回測閘</button>
+      <button class="tab-btn" data-tab="tabT10" role="tab" aria-selected="false">🚀 開跑前賠率模擬</button>
     </nav>
 
     <main class="tab-panels">
@@ -185,7 +187,66 @@
         </div>
       </section>
 
-      <!-- TAB 3: T-10M RIGHT-BEFORE-RACE CHECKER -->
+      <!-- TAB 3: AUTOMATED POST-RACEDAY REVIEW & TWO-SEASON BACKTEST GATE -->
+      <section class="tab-panel" id="tabReview">
+        <div class="panel-card cartoon-box review-verdict-banner" id="reviewVerdictBanner"></div>
+
+        <div class="kpi-grid review-kpi-grid" id="reviewKpiGrid"></div>
+
+        <div class="panel-card cartoon-box">
+          <div class="section-head">
+            <div>
+              <h2>📈 雙季樣本外滾動回測閘口（2025/26 全季 ＋ 2026/27 今季實證）</h2>
+              <p class="section-sub">每逢賽馬日尾場派彩結算後自動納入最新賽果重跑；只有同時喺兩季勝出且唔損害 Log-Loss 嘅參數先會建議升版。</p>
+            </div>
+          </div>
+          <div class="table-scroll">
+            <table class="data-table" id="backtestVariantsTable">
+              <thead>
+                <tr>
+                  <th>策略／挑戰者版本</th>
+                  <th class="num">總投入</th>
+                  <th class="num">總收回</th>
+                  <th class="num">總淨盈虧</th>
+                  <th class="num">兩季總 ROI</th>
+                  <th class="num">25/26 ROI</th>
+                  <th class="num">26/27 ROI</th>
+                  <th class="num">贏錢賽日%</th>
+                  <th class="num">Log-Loss</th>
+                </tr>
+              </thead>
+              <tbody id="backtestVariantsTbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="two-col-grid wide-left">
+          <div class="panel-card cartoon-box">
+            <h3>🏇 最近完賽日逐場預測 vs 官方賽果對照</h3>
+            <div class="table-scroll">
+              <table class="data-table" id="reviewRacesTable">
+                <thead>
+                  <tr>
+                    <th>場次</th>
+                    <th>班次 / 路程 / 格局</th>
+                    <th>模型首選 (估勝%)</th>
+                    <th>官方頭三名（模型排名）</th>
+                    <th>連贏 / 位置Q 派彩</th>
+                  </tr>
+                </thead>
+                <tbody id="reviewRacesTbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="panel-card cartoon-box">
+            <h3>🛡️ 風控閘口成效 &amp; 版本對照</h3>
+            <ul class="alert-list" id="reviewGateList"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: T-10M RIGHT-BEFORE-RACE CHECKER -->
       <section class="tab-panel" id="tabT10">
         <div class="panel-card cartoon-box">
           <div class="section-head">
@@ -211,7 +272,7 @@
     </main>
 
     <footer class="app-footer">
-      <span>⭐ Gerri Win Money · 紅心與反斗老友記賽馬量化看板 · 首場前 15m 自動啟動 30s 更新、尾場完賽即停 · 絕不自動代客投注</span>
+      <span>⭐ Gerri Win Money v10.1 · 紅心與反斗老友記賽馬量化看板 · 完賽自動結算、復盤及雙季滾動回測 · 絕不自動代客投注</span>
     </footer>
   </div>
 

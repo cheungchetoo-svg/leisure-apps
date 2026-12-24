@@ -82,8 +82,9 @@ def push_web_snapshot(commit_msg: str) -> None:
             ["git", "add", "gerri-win-money/data/latest_card.json", "gerri-win-money/data/latest_card.js", "gerri-win-money/output/"],
             cwd=str(REPO_DIR), check=False
         )
-        if (DATA_DIR / "ledger.json").exists():
-            subprocess.run(["git", "add", "gerri-win-money/data/ledger.json"], cwd=str(REPO_DIR), check=False)
+        for extra_f in ("ledger.json", "latest_review.json", "hkjc_local_results_cache.jsonl"):
+            if (DATA_DIR / extra_f).exists():
+                subprocess.run(["git", "add", f"gerri-win-money/data/{extra_f}"], cwd=str(REPO_DIR), check=False)
         diff_rc = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=str(REPO_DIR)).returncode
         if diff_rc != 0:
             subprocess.run(["git", "commit", "-m", commit_msg], cwd=str(REPO_DIR), check=False)
@@ -97,16 +98,16 @@ if not state.get("done_preview") and 9 * 60 <= hhmm <= first_min - 90:
     state["done_preview"] = True
     state_file.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
     push_web_snapshot(f"chore(gwm): {today} {venue} morning preview")
-    notify_mac("Gerri Win Money v10", f"{today} {state['venue_name']}早盤預覽就緒", "已生成 $50 早盤預覽卡並同步網頁。")
+    notify_mac("Gerri Win Money v10.1", f"{today} {state['venue_name']}早盤預覽就緒", "已生成 $100 早盤預覽卡並同步網頁。")
     sys.exit(0)
 
-# 2) T-45m baseline snapshot + full card FINAL ($200)
+# 2) T-45m baseline snapshot + full card FINAL ($500)
 if not state.get("done_baseline") and (first_min - 65) <= hhmm <= (first_min - 20):
     subprocess.run([sys.executable, str(APP_DIR / "gerri_win_money.py"), "--mode", "final", "--date", today, "--venue", venue], check=True)
     state["done_baseline"] = True
     state_file.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
     push_web_snapshot(f"chore(gwm): {today} {venue} baseline final card")
-    notify_mac("Gerri Win Money v10", f"{state['venue_name']}全日 $200 定稿完成", "已鎖定基準快照，每場開跑前 10 分鐘自動複檢。")
+    notify_mac("Gerri Win Money v10.1", f"{state['venue_name']}全日 $500 定稿完成", "已鎖定基準快照，每場開跑前 10 分鐘自動複檢。")
     sys.exit(0)
 
 # 3) RIGHT BEFORE EACH RACE (T-13m to T-3m)
@@ -142,13 +143,22 @@ for r in races:
         print(f"[{now.isoformat(timespec='seconds')}] Completed right-before-race T-10m update for R{rno} ({r['post_time']}).")
         sys.exit(0)
 
-# 4) Post-meeting official HKJC dividend settlement
-if not state.get("done_settle") and (last_min + 25) <= hhmm <= (23 * 60 + 55):
+# 4) Post-meeting official HKJC dividend settlement + Full Post-Raceday Review & Two-Season Backtest Gate
+if not state.get("done_settle") and (last_min + 22) <= hhmm <= (23 * 60 + 58):
     subprocess.run([sys.executable, str(APP_DIR / "gerri_win_money.py"), "--mode", "settle", "--date", today, "--venue", venue], check=True)
     if (APP_DIR / "output" / today / "day_close.json").exists():
         dc = json.loads((APP_DIR / "output" / today / "day_close.json").read_text(encoding="utf-8"))
+        bt_note = ""
+        rev_p = APP_DIR / "output" / today / "post_race_review.json"
+        if rev_p.exists():
+            rv = json.loads(rev_p.read_text(encoding="utf-8"))
+            bt_note = " · " + (((rv.get("backtest_gate") or {}).get("verdict_title")) or "")
         state["done_settle"] = True
         state_file.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
-        push_web_snapshot(f"chore(gwm): {today} {venue} day-close official settlement")
-        notify_mac("💰 Gerri Win Money 賽後結算", f"{today} {state['venue_name']}", f"投入 ${dc['stake']:.0f} · 收回 ${dc['return']:.1f} · 淨利 {dc['pnl']:+.1f} (ROI {dc['roi_pct']:+.1f}%)")
+        push_web_snapshot(f"chore(gwm): {today} {venue} day-close official settlement & backtest review")
+        notify_mac(
+            "🔬 Gerri Win Money 賽後結算 & 回測檢驗",
+            f"{today} {state['venue_name']}",
+            f"投入 ${dc['stake']:.0f} · 收回 ${dc['return']:.1f} · 淨利 {dc['pnl']:+.1f} (ROI {dc['roi_pct']:+.1f}%){bt_note[:70]}"
+        )
 PYEOF

@@ -631,6 +631,18 @@
 
     if (ranked10[0].is_drifter) { baseEdge -= 30.0; notes.push("🚨首選回飛(-30)"); }
 
+    var isFalseFavRisk = false;
+    if (ranked10.length >= 4) {
+      var avgP = 100.0 / ranked10.length;
+      var rf1 = ranked10[0], rf2 = ranked10[1];
+      isFalseFavRisk = Boolean(
+        rf1.p_model_pct < avgP * 1.15 &&
+        ((rf1.v10_features || []).indexOf("form_cold3") !== -1 || rf2.p_model_pct < avgP * 1.10)
+      );
+      if (isFalseFavRisk) { baseEdge -= 18.0; notes.push("假大熱基本面弱(-18)"); }
+    }
+    race.is_false_fav_risk = isFalseFavRisk;
+
     var k12 = Math.min(ranked10[0].no, ranked10[1].no) + "-" + Math.max(ranked10[0].no, ranked10[1].no);
     var p12 = allPairLookup[k12];
     if (p12 && p12.ev_qin_pct != null) {
@@ -652,7 +664,14 @@
     return pOdds < 1.35;
   }
 
-  /* ==================== $500 STAKING + 位置Q / 三重彩 / 四重彩 ENGINE ==================== */
+  function hasPlaceValueJs(cand, minOdds) {
+    var mo = minOdds || 1.45;
+    if (!cand || cand.place_odds == null || cand.place_odds < mo || cand.is_drifter) return false;
+    if (isRealShortPlace(cand.place_odds, cand.win_odds)) return false;
+    return Boolean(cand.is_reverse_place_overlay || (cand.ev_place_pct != null && cand.ev_place_pct >= 2.0));
+  }
+
+  /* ==================== $500 STAKING + 位置Q / 三重彩 / 四重彩 ENGINE (v10.1) ==================== */
 
   function buildStakesPlan500Js(meeting, remainingOnly) {
     var totalBudget = TOTAL_BUDGET;
@@ -733,7 +752,6 @@
       var r1 = rk[0], r2 = rk[1], r3 = rk[2] || null, r4 = rk[3] || null, r5 = rk[4] || null;
       var cnum = r.class_num;
       var shape = r.v10_metrics.shape;
-      var gap12 = r.v10_metrics.gap12_pp;
       var top4Sum = rk.slice(0, 4).reduce(function (s, x) { return s + x.p_v10_pct; }, 0);
       var pairMap = r.all_pair_lookup || {};
       var pair12Key = Math.min(r1.no, r2.no) + "-" + Math.max(r1.no, r2.no);
@@ -742,25 +760,26 @@
       var qp12Odds = (r.qpl_odds || {})[pair12Key];
       var rTickets = [];
 
-      // Exotic Gate: 三重彩 (TCE) & 四重彩/四連環 (QTT/FF)
+      // v10.1 Exotic Gate: 三重彩 (TCE) & 四重彩/四連環 (QTT/FF) strictly unlocked ONLY when Jackpot seeds +EV
       var hasTceJp = Boolean(r.has_tce_jackpot);
-      var hasQttJp = Boolean(r.has_qtt_jackpot || r.has_ff_jackpot);
-      var qualQtt = Boolean(bgt >= 130 && rk.length >= 5 && shape === "clear" && !r1.is_drifter && ((r1.p_v10_pct >= 33.0 && gap12 >= 15.0 && top4Sum >= 65.0) || (hasQttJp && r1.p_v10_pct >= 28.0)));
-      var qualTce = Boolean(bgt >= 110 && rk.length >= 4 && shape === "clear" && !r1.is_drifter && ((r1.p_v10_pct >= 29.0 && gap12 >= 11.0 && top4Sum >= 61.0) || (hasTceJp && r1.p_v10_pct >= 25.0)));
-      var qualFf = Boolean(bgt >= 110 && rk.length >= 4 && !qualQtt && shape === "clear" && !r1.is_drifter && (top4Sum >= 64.0 || hasQttJp));
+      var hasQttJp = Boolean(r.has_qtt_jackpot);
+      var hasFfJp = Boolean(r.has_ff_jackpot || r.has_qtt_jackpot);
+      var qualQtt = Boolean(hasQttJp && bgt >= 130 && rk.length >= 5 && shape === "clear" && !r1.is_drifter && r1.p_v10_pct >= 28.0 && top4Sum >= 62.0);
+      var qualTce = Boolean(hasTceJp && bgt >= 110 && rk.length >= 4 && shape === "clear" && !r1.is_drifter && r1.p_v10_pct >= 25.0 && top4Sum >= 58.0);
+      var qualFf = Boolean(hasFfJp && bgt >= 110 && rk.length >= 4 && !qualQtt && shape === "clear" && !r1.is_drifter && top4Sum >= 60.0);
 
       var exoticReserve = 0;
       var exoticTickets = [];
       if (qualQtt && r3 && r4 && r5) {
         exoticReserve = 60;
-        counterLogs.push("R" + rno + ": 超強單膽 #" + r1.no + " " + r1.name + "（估勝 " + r1.p_v10_pct + "% · 四強佔 " + top4Sum.toFixed(1) + "%）→ 解鎖三重彩($36)＋四重彩$1靈活玩($24)！");
+        counterLogs.push("R" + rno + ": 多寶加持＋超強單膽 #" + r1.no + " " + r1.name + "（估勝 " + r1.p_v10_pct + "% · 四強佔 " + top4Sum.toFixed(1) + "%）→ 解鎖三重彩($36)＋四重彩$1靈活玩($24)！");
         exoticTickets.push({
           race_no: rno, post_time: r.post_time, bet_type: "三重彩",
           horses: [r1.no + " " + r1.name, r2.no + " " + r2.name, r3.no + " " + r3.name, r4.no + " " + r4.name],
           combo: "膽 " + r1.no + " " + r1.name + " 拖 " + r2.no + "," + r3.no + "," + r4.no + "（6注×$6）",
           stake: 36, unit_stake: 6, banker_no: r1.no, leg_nos: [r2.no, r3.no, r4.no],
           mkt_odds: null, fair_odds: null, ev_pct: null,
-          reason: "🔥 超強單膽 (" + r1.p_v10_pct + "%) 1膽拖3腳靈活玩"
+          reason: "🔥 多寶強膽 (" + r1.p_v10_pct + "%) 1膽拖3腳靈活玩"
         });
         exoticTickets.push({
           race_no: rno, post_time: r.post_time, bet_type: "四重彩",
@@ -768,19 +787,19 @@
           combo: "膽 " + r1.no + " " + r1.name + " 拖 " + r2.no + "," + r3.no + "," + r4.no + "," + r5.no + "（24注×$1）",
           stake: 24, unit_stake: 1, banker_no: r1.no, leg_nos: [r2.no, r3.no, r4.no, r5.no],
           mkt_odds: null, fair_odds: null, ev_pct: null,
-          reason: "🎰 滿 $24 啟用馬會 $1 四重彩刀仔鋸大樹"
+          reason: "🎰 多寶場啟用馬會 $1 四重彩刀仔鋸大樹"
         });
       } else if (qualTce && r3 && r4) {
         var ffAdd = qualFf ? 10 : 0;
         exoticReserve = 30 + ffAdd;
-        counterLogs.push("R" + rno + ": 強膽 #" + r1.no + " " + r1.name + "（" + r1.p_v10_pct + "%）達標 → 加入三重彩 $30" + (ffAdd ? "＋四連環 $10！" : "！"));
+        counterLogs.push("R" + rno + ": 多寶強膽 #" + r1.no + " " + r1.name + "（" + r1.p_v10_pct + "%）達標 → 加入三重彩 $30" + (ffAdd ? "＋四連環 $10！" : "！"));
         exoticTickets.push({
           race_no: rno, post_time: r.post_time, bet_type: "三重彩",
           horses: [r1.no + " " + r1.name, r2.no + " " + r2.name, r3.no + " " + r3.name, r4.no + " " + r4.name],
           combo: "膽 " + r1.no + " " + r1.name + " 拖 " + r2.no + "," + r3.no + "," + r4.no + "（6注×$5）",
           stake: 30, unit_stake: 5, banker_no: r1.no, leg_nos: [r2.no, r3.no, r4.no],
           mkt_odds: null, fair_odds: null, ev_pct: null,
-          reason: "🔥 強膽 (" + r1.p_v10_pct + "%) 1膽拖3腳靈活玩"
+          reason: "🔥 多寶強膽 (" + r1.p_v10_pct + "%) 1膽拖3腳靈活玩"
         });
         if (ffAdd > 0) {
           exoticTickets.push({
@@ -789,9 +808,19 @@
             combo: r1.no + "," + r2.no + "," + r3.no + "," + r4.no + " 四匹複式單注",
             stake: 10, unit_stake: 10, box_nos: [r1.no, r2.no, r3.no, r4.no].sort(function (a, b) { return a - b; }),
             mkt_odds: null, fair_odds: null, ev_pct: null,
-            reason: "🎯 頭四強佔 " + top4Sum.toFixed(1) + "% 勝率，$10 四連環"
+            reason: "🎯 多寶四強佔 " + top4Sum.toFixed(1) + "% 勝率，$10 四連環"
           });
         }
+      } else if (qualFf && r3 && r4) {
+        exoticReserve = 10;
+        exoticTickets.push({
+          race_no: rno, post_time: r.post_time, bet_type: "四連環",
+          horses: [r1.no + " " + r1.name, r2.no + " " + r2.name, r3.no + " " + r3.name, r4.no + " " + r4.name],
+          combo: r1.no + "," + r2.no + "," + r3.no + "," + r4.no + " 四匹複式單注",
+          stake: 10, unit_stake: 10, box_nos: [r1.no, r2.no, r3.no, r4.no].sort(function (a, b) { return a - b; }),
+          mkt_odds: null, fair_odds: null, ev_pct: null,
+          reason: "🎯 多寶四強佔 " + top4Sum.toFixed(1) + "% 勝率，$10 四連環"
+        });
       }
 
       var coreBgt = bgt - exoticReserve;
@@ -846,7 +875,7 @@
         rTickets = rTickets.concat(exoticTickets);
       } else if (p1Short) {
         counterLogs.push("R" + rno + ": 主推 #" + r1.no + " " + r1.name + " 位置 " + r1.place_odds + " < 1.35 → 取消低水單位置，轉配 Q + QP！");
-        var p2Ok = r2.place_odds != null && r2.place_odds >= 1.75 && !r2.is_drifter;
+        var p2Ok = hasPlaceValueJs(r2, 1.75);
         var p2Stk = p2Ok ? (coreBgt >= 90 ? 20 : 10) : 0;
         var remC = coreBgt - p2Stk;
         var qStkC = Math.floor(remC / 20) * 10;
@@ -871,13 +900,15 @@
             horses: [r2.no + " " + r2.name],
             combo: r2.no + " " + r2.name, stake: p2Stk,
             mkt_odds: r2.place_odds, fair_odds: r2.fair_place_odds, ev_pct: r2.ev_place_pct,
-            reason: "次選高水位置封頂"
+            reason: "次選正溢價位置封頂"
           });
         }
         rTickets = rTickets.concat(exoticTickets);
       } else {
+        var avgP2 = 100.0 / rk.length;
+        var weakFav = Boolean(r1.p_model_pct < avgP2 * 1.15 && (r1.v10_features || []).indexOf("form_cold3") !== -1);
         var allowWin = (
-          shape === "clear" && (r1.win_odds == null || r1.win_odds >= 2.1) && !r1.is_drifter &&
+          shape === "clear" && !weakFav && (r1.win_odds == null || r1.win_odds >= 2.1) && !r1.is_drifter &&
           (cnum <= 2 || (r1.ev_win_pct != null && r1.ev_win_pct >= 3.0) || (meeting.venue === "ST" && r.surface === "AWT" && r.distance <= 1300 && r1.draw <= 4))
         );
         if (shape === "clear" && cnum === 3 && !(r1.ev_win_pct != null && r1.ev_win_pct >= 8.0)) {
@@ -887,11 +918,11 @@
 
         if (shape === "clear" && allowWin) {
           var wS = coreBgt >= 80 ? 20 : 10;
-          var pS = coreBgt >= 100 ? 20 : 10;
+          var bestP = ((r2.ev_place_pct || -99) > (r1.ev_place_pct || -99) + 6 && (r2.place_odds || 0) >= 1.6) ? r2 : r1;
+          var pS = hasPlaceValueJs(bestP, 1.45) ? (coreBgt >= 100 ? 20 : 10) : 0;
           var remQQP = coreBgt - wS - pS;
           var qpS = Math.max(10, remQQP >= 30 ? Math.floor(remQQP / 30) * 10 : 10);
           var qS = remQQP - qpS;
-          var bestP = ((r2.ev_place_pct || -99) > (r1.ev_place_pct || -99) + 6 && (r2.place_odds || 0) >= 1.6) ? r2 : r1;
           rTickets.push({
             race_no: rno, post_time: r.post_time, bet_type: "獨贏",
             horses: [r1.no + " " + r1.name], combo: r1.no + " " + r1.name, stake: wS,
@@ -932,15 +963,17 @@
             mkt_odds: qp12Odds, fair_odds: p12Obj.fair_qpl, ev_pct: p12Obj.ev_qpl_pct,
             reason: "位置Q三甲保護墊"
           });
-          rTickets.push({
-            race_no: rno, post_time: r.post_time, bet_type: "位置",
-            horses: [bestP.no + " " + bestP.name], combo: bestP.no + " " + bestP.name, stake: pS,
-            mkt_odds: bestP.place_odds, fair_odds: bestP.fair_place_odds, ev_pct: bestP.ev_place_pct,
-            reason: "最高值博單位置"
-          });
+          if (pS > 0) {
+            rTickets.push({
+              race_no: rno, post_time: r.post_time, bet_type: "位置",
+              horses: [bestP.no + " " + bestP.name], combo: bestP.no + " " + bestP.name, stake: pS,
+              mkt_odds: bestP.place_odds, fair_odds: bestP.fair_place_odds, ev_pct: bestP.ev_place_pct,
+              reason: "正溢價單位置 (EV>=+2%)"
+            });
+          }
         } else if (shape === "clear") {
           var pCand = ((r2.ev_place_pct || -99) > (r1.ev_place_pct || -99) && (r2.place_odds || 0) >= 1.55) ? r2 : r1;
-          var pSb = (pCand.place_odds || 0) >= 1.4 ? (coreBgt >= 100 ? 20 : 10) : 0;
+          var pSb = hasPlaceValueJs(pCand, 1.45) ? (coreBgt >= 100 ? 20 : 10) : 0;
           var remB = coreBgt - pSb;
           var qSb = Math.floor(remB / 20) * 10;
           var qpSb = remB - qSb;
@@ -963,7 +996,7 @@
               race_no: rno, post_time: r.post_time, bet_type: "位置",
               horses: [pCand.no + " " + pCand.name], combo: pCand.no + " " + pCand.name, stake: pSb,
               mkt_odds: pCand.place_odds, fair_odds: pCand.fair_place_odds, ev_pct: pCand.ev_place_pct,
-              reason: "優選值博位置"
+              reason: "正溢價單位置 (EV>=+2%)"
             });
           }
         } else {
@@ -998,14 +1031,18 @@
           }
           if (remM >= 10) {
             var ppM = !isRealShortPlace(r1.place_odds, r1.win_odds) ? r1 : r2;
-            var pU = Math.min(20, remM);
-            rTickets.push({
-              race_no: rno, post_time: r.post_time, bet_type: "位置",
-              horses: [ppM.no + " " + ppM.name], combo: ppM.no + " " + ppM.name, stake: pU,
-              mkt_odds: ppM.place_odds, fair_odds: ppM.fair_place_odds, ev_pct: ppM.ev_place_pct,
-              reason: "穩健單位置護航"
-            });
-            if (remM - pU > 0) rTickets[0].stake += (remM - pU);
+            if (hasPlaceValueJs(ppM, 1.45)) {
+              var pU = Math.min(20, remM);
+              rTickets.push({
+                race_no: rno, post_time: r.post_time, bet_type: "位置",
+                horses: [ppM.no + " " + ppM.name], combo: ppM.no + " " + ppM.name, stake: pU,
+                mkt_odds: ppM.place_odds, fair_odds: ppM.fair_place_odds, ev_pct: ppM.ev_place_pct,
+                reason: "正溢價單位置護航"
+              });
+              if (remM - pU > 0) rTickets[0].stake += (remM - pU);
+            } else {
+              rTickets[0].stake += remM;
+            }
           }
         }
         rTickets = rTickets.concat(exoticTickets);
@@ -1044,26 +1081,26 @@
         races: qplR,
         verdict: qplSum > 0 ? "✅ 今日做 位置Q！" : "⛔ 今日唔做 位置Q",
         summary: qplSum > 0
-          ? ("出擊場次：" + qplR.map(function (x) { return "R" + x; }).join(" / ") + "（共 HK$" + qplSum + "）· 歷史 27.7% 命中率穩健回血底盤")
+          ? ("出擊場次：" + qplR.map(function (x) { return "R" + x; }).join(" / ") + "（共 HK$" + qplSum + "）· 低磨損三甲回血核心底盤")
           : "今期缺乏三甲集中場次"
       },
       tce: {
         play_today: tceSum > 0,
         total_stake: tceSum,
         races: tceR,
-        verdict: tceSum > 0 ? "✅ 今日做 三重彩！" : "⛔ 今日唔做 三重彩",
+        verdict: tceSum > 0 ? "✅ 多寶場做 三重彩！" : "⛔ 無多寶跳過 三重彩",
         summary: tceSum > 0
-          ? ("只揀強單膽 " + tceR.map(function (x) { return "R" + x; }).join(" / ") + "（共 HK$" + tceSum + "，1膽拖3腳靈活玩）")
-          : "今日無 >=29% 超強單膽場，跳過免蝕 25% 高抽水"
+          ? ("多寶強膽 " + tceR.map(function (x) { return "R" + x; }).join(" / ") + "（共 HK$" + tceSum + "，1膽拖3腳靈活玩）")
+          : "v10.1 雙季回測鐵律：無三重彩多寶時保留 100% 彈藥於連贏／位置Q（省回 +7.7pp ROI）"
       },
       qtt_ff: {
         play_today: qttSum > 0,
         total_stake: qttSum,
         races: qttR,
-        verdict: qttSum > 0 ? "✅ 今日做 四重彩/四連環！" : "⛔ 今日唔做 四重彩",
+        verdict: qttSum > 0 ? "✅ 多寶場做 四重彩/四連環！" : "⛔ 無多寶跳過 四重彩",
         summary: qttSum > 0
-          ? ("精選 " + qttR.map(function (x) { return "R" + x; }).join(" / ") + "（共 HK$" + qttSum + "，$1 四重彩靈活玩／$10 四連環博高派彩）")
-          : "今日尾腳分散且無多寶，保留彈藥落連贏/位置Q"
+          ? ("多寶精選 " + qttR.map(function (x) { return "R" + x; }).join(" / ") + "（共 HK$" + qttSum + "，$1 四重彩靈活玩／$10 四連環）")
+          : "v10.1 雙季回測鐵律：無四重彩／四連環多寶時嚴禁落注（避開 25% 高抽水陷阱）"
       }
     };
 
@@ -1079,7 +1116,7 @@
     });
 
     return {
-      algo: "gerri_win_money_v10",
+      algo: "gerri_win_money_v10.1",
       mode: "final",
       remaining_only: remainingOnly,
       completed_races: completedRaces,
@@ -1211,14 +1248,18 @@
     var pLedgerJson = (window.location.protocol.indexOf("http") === 0)
       ? fetch("data/ledger.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
       : Promise.resolve(null);
+    var pReviewJson = (window.location.protocol.indexOf("http") === 0)
+      ? fetch("data/latest_review.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+      : Promise.resolve(null);
     var pWeather = fetch(HKO_URL, { cache: "no-store" }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; });
     var pMeeting = hkjcGraphqlFetch("raceMeetings", GQL_RACE_MEETINGS, {});
 
-    Promise.all([pMeeting, pWeather, pStaticJson, pLedgerJson]).then(function (results) {
+    Promise.all([pMeeting, pWeather, pStaticJson, pLedgerJson, pReviewJson]).then(function (results) {
       var gqlRes = results[0];
       var hkoData = results[1];
       var staticBundle = results[2] || STATE.bundle;
       var cloudLedger = results[3] || (staticBundle && staticBundle.ledger) || { cum_stake: 0, cum_return: 0, cum_pnl: 0, cum_roi_pct: 0, days: [] };
+      var cloudReview = results[4] || (staticBundle && staticBundle.post_race_review) || (STATE.bundle && STATE.bundle.post_race_review) || null;
 
       var dataObj = (gqlRes && gqlRes.data) || {};
       var rms = dataObj.raceMeetings || [];
@@ -1227,6 +1268,7 @@
       if (!localRm) {
         if (staticBundle) {
           staticBundle.ledger = cloudLedger;
+          if (cloudReview) staticBundle.post_race_review = cloudReview;
           applyAndRenderBundle(staticBundle);
         }
         STATE.isFetching = false;
@@ -1295,7 +1337,7 @@
           var mYr = hId.match(/HK_(\d{4})_/);
           var impYr = mYr ? Number(mYr[1]) : (BRAND_YEAR_MAP[(hCode[0] || "J").toUpperCase()] || (clk.year - 2));
           var yrsInHk = Math.max(0, clk.year - impYr);
-          var estStarts = !finishes.length ? 0 : (yrsInHk <= 1 && finishes.length <= 5 ? finishes.length : (yrsInHk === 2 ? Math.max(finishes.length, 9) : (yrsInHk === 3 ? 16 : (yrsInHk === 4 ? 24 : 32))));
+          var estStarts = !finishes.length ? 0 : (yrsInHk <= 1 ? (finishes.length <= 5 ? finishes.length : 8) : (yrsInHk === 2 ? Math.max(finishes.length, 9) : (yrsInHk === 3 ? 16 : (yrsInHk === 4 ? 24 : 32))));
           var allowNum = Math.abs(Number(String(gru.allowance || "").trim()) || 0) || (enr.claim || 0);
           var jName = (gru.jockey && gru.jockey.name_ch) || enr.jockey || "";
           if (allowNum > 0 && jName.indexOf("(-") === -1) jName += " (-" + allowNum + ")";
@@ -1456,11 +1498,12 @@
 
         var liveBundle = {
           generated_at: nowClk.dateStr + " " + nowClk.timeStr + " HKT",
-          algo: "gerri_win_money_v10",
+          algo: "gerri_win_money_v10.1",
           meeting: liveMeeting,
           plan: planUpcoming,
           plan_fullday: planFullday,
-          ledger: cloudLedger
+          ledger: cloudLedger,
+          post_race_review: cloudReview
         };
 
         STATE.lastLiveTimeStr = nowClk.timeStr;
@@ -1992,15 +2035,152 @@
       : "✅ <strong>R" + esc(rno) + " 開跑前賠率檢驗通過</strong>：未見 >+15% 危險回飛或異常短賠，可按 $500 注單卡執行。";
   }
 
+  function renderReviewTab() {
+    var bannerEl = document.getElementById("reviewVerdictBanner");
+    var kpiEl = document.getElementById("reviewKpiGrid");
+    var btBody = document.getElementById("backtestVariantsTbody");
+    var rcBody = document.getElementById("reviewRacesTbody");
+    var gtList = document.getElementById("reviewGateList");
+    if (!bannerEl || !btBody) return;
+
+    var rev = STATE.bundle && STATE.bundle.post_race_review;
+    if (!rev || !rev.backtest_gate) {
+      bannerEl.innerHTML =
+        '<div class="section-head" style="margin-bottom:0;">' +
+          '<div><h2>🔬 賽後復盤 &amp; 雙季滾動回測閘口</h2>' +
+          '<p class="section-sub">每逢賽馬日尾場派彩結算後，系統會自動抓取官方賽果執行逐場復盤及雙季樣本外回測。</p></div>' +
+        "</div>";
+      kpiEl.innerHTML = "";
+      btBody.innerHTML = '<tr><td colspan="9">等待賽馬日尾場完賽後自動生成回測報告…</td></tr>';
+      rcBody.innerHTML = "";
+      gtList.innerHTML = "<li>每個賽馬日尾場完賽約 22 分鐘後自動對數及回測。</li>";
+      return;
+    }
+
+    var bg = rev.backtest_gate || {};
+    var diag = rev.diagnostics || {};
+    var act = rev.actual_settled || null;
+    var v101Day = rev.v10_1_simulated_day || {};
+    var v100Day = rev.v10_0_simulated_day || {};
+    var prodVar = (bg.variants || [])[0] || {};
+    var s26 = (prodVar.seasons || {})["2026/27"] || {};
+
+    var isKeep = bg.verdict_code === "KEEP_V10_1_PROD";
+    bannerEl.innerHTML =
+      '<div class="spotlight-head" style="margin-bottom:8px;">' +
+        '<span class="verdict-pill ' + (isKeep ? "verdict-yes" : "verdict-no") + '" style="font-size:13.5px;padding:5px 13px;">' +
+          esc(bg.verdict_title || "賽後雙季回測已完成") +
+        "</span>" +
+        '<span class="section-sub">最近復盤賽日：' + esc(rev.racedate) + " · " + esc(rev.venue_name) +
+          " (" + esc(rev.total_races) + " 場) ｜ 更新於 " + esc(rev.reviewed_at) + "</span>" +
+      "</div>" +
+      '<p style="margin:0;font-size:14px;font-weight:800;line-height:1.6;color:var(--ink-dark);">' +
+        esc(bg.verdict_summary || "") +
+      "</p>";
+
+    var dayMainVal = act
+      ? ((act.pnl >= 0 ? "+" : "-") + "HK$" + Math.abs(act.pnl).toFixed(1))
+      : ((v101Day.pnl >= 0 ? "+" : "-") + "HK$" + Math.abs(v101Day.pnl || 0).toFixed(1));
+    var dayMainCls = ((act ? act.pnl : (v101Day.pnl || 0)) >= 0) ? "pnl-win" : "pnl-loss";
+    var daySubTxt = act
+      ? ("當日實盤 $" + act.stake + " → $" + act.return + " ｜ v10.1 同日回放 $" + (v101Day.return || 0) + " (" + ((v101Day.pnl || 0) >= 0 ? "+" : "") + (v101Day.pnl || 0) + ")")
+      : ("v10.1 投入 $" + (v101Day.stake || 500) + " → 收回 $" + (v101Day.return || 0));
+
+    kpiEl.innerHTML =
+      '<div class="kpi-card cartoon-card card-mint">' +
+        '<span class="kpi-title">🏁 ' + esc(rev.racedate) + ' 結算對照</span>' +
+        '<strong class="kpi-value ' + dayMainCls + '">' + esc(dayMainVal) + "</strong>" +
+        '<span class="kpi-sub">' + esc(daySubTxt) + "</span>" +
+      "</div>" +
+      '<div class="kpi-card cartoon-card card-gold">' +
+        '<span class="kpi-title">🎯 當日模型命中準度</span>' +
+        '<strong class="kpi-value">' + esc(diag.staked_top1_hits + " / " + diag.staked_races_count + " 主力頭馬") + "</strong>" +
+        '<span class="kpi-sub">全日首選 ' + esc(diag.all_races_top1_hits + "/" + rev.total_races) +
+          " (" + esc(diag.all_races_top1_pct) + "%) · 三甲重疊 " + esc(diag.avg_top3_overlap) + " 匹/場</span>" +
+      "</div>" +
+      '<div class="kpi-card cartoon-card card-sky">' +
+        '<span class="kpi-title">📊 兩季總回測 ROI (' + esc(bg.oos_meetings) + "期/" + esc(bg.oos_races) + "場)</span>" +
+        '<strong class="kpi-value">' + ((prodVar.total_roi_pct || 0) >= 0 ? "+" : "") + esc(prodVar.total_roi_pct) + "%</strong>" +
+        '<span class="kpi-sub">較舊版 v10.0 提升 +' + esc(bg.v10_1_vs_v10_0_roi_gain_pp) + "pp ROI · 贏錢賽日 " + esc(prodVar.win_day_pct) + "%</span>" +
+      "</div>" +
+      '<div class="kpi-card cartoon-card card-piggy">' +
+        '<span class="kpi-title">🚀 2026/27 今季實證 (' + esc(s26.meetings || 0) + " 期)</span>" +
+        '<strong class="kpi-value ' + ((s26.roi_pct || 0) >= 0 ? "pnl-win" : "pnl-loss") + '">' +
+          ((s26.roi_pct || 0) >= 0 ? "+" : "") + esc(s26.roi_pct || 0) + "%</strong>" +
+        '<span class="kpi-sub">今季淨盈虧 ' + ((s26.pnl || 0) >= 0 ? "+" : "-") + "HK$" + Math.abs(s26.pnl || 0).toFixed(1) +
+          " · 贏錢賽日 " + esc(s26.win_day_pct || 0) + "%</span>" +
+      "</div>";
+
+    btBody.innerHTML = (bg.variants || []).map(function (vr, idx) {
+      var s25v = (vr.seasons || {})["2025/26"] || {};
+      var s26v = (vr.seasons || {})["2026/27"] || {};
+      var rowCls = idx === 0 ? ' class="bt-row-prod"' : "";
+      var totCls = vr.total_roi_pct >= 0 ? "ev-pos" : "ev-neg";
+      var s26Cls = (s26v.roi_pct || 0) >= 0 ? "ev-pos" : "ev-neg";
+      var fmtRet = Number(vr.total_return || 0).toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+      var absPnl = Math.abs(Number(vr.total_pnl || 0)).toLocaleString("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+      var fmtPnl = (Number(vr.total_pnl || 0) >= 0 ? "+$" : "-$") + absPnl;
+      return "<tr" + rowCls + ">" +
+        "<td><strong>" + esc(vr.label) + "</strong></td>" +
+        '<td class="num">$' + esc(Number(vr.total_stake || 0).toLocaleString("en-US")) + "</td>" +
+        '<td class="num">$' + esc(fmtRet) + "</td>" +
+        '<td class="num"><strong>' + esc(fmtPnl) + "</strong></td>" +
+        '<td class="num"><span class="' + totCls + '">' + (vr.total_roi_pct >= 0 ? "+" : "") + esc(vr.total_roi_pct) + "%</span></td>" +
+        '<td class="num">' + ((s25v.roi_pct || 0) >= 0 ? "+" : "") + esc(s25v.roi_pct || 0) + "%</td>" +
+        '<td class="num"><span class="' + s26Cls + '">' + ((s26v.roi_pct || 0) >= 0 ? "+" : "") + esc(s26v.roi_pct || 0) + "%</span></td>" +
+        '<td class="num">' + esc(vr.win_day_pct) + "%</td>" +
+        '<td class="num">' + esc(vr.log_loss) + "</td>" +
+      "</tr>";
+    }).join("");
+
+    rcBody.innerHTML = (rev.race_audits || []).map(function (ra) {
+      var p1 = (ra.v10_top3 && ra.v10_top3[0]) || {};
+      var stBadge = ra.is_staked_v10_1 ? '<span class="sig-chip sig-draw">★主力注場</span> ' : "";
+      var p1Res = ra.top1_hit
+        ? '<span class="sig-chip sig-draw">🥇 勝出</span>'
+        : ('<span class="sig-chip">第 ' + esc(p1.actual_pos || "-") + " 名</span>");
+      var top3Html = (ra.actual_top3 || []).map(function (a) {
+        var pLbl = (a.pos === 1 && a.dead_heat) ? "平頭1st" : ("第" + a.pos);
+        return pLbl + " <strong>#" + esc(a.no) + " " + esc(a.name) + "</strong> (" + esc(a.win_odds) + "倍 · 排#" + esc(a.v10_rank) + ")";
+      }).join("<br>");
+      return "<tr>" +
+        "<td><strong>R" + esc(ra.race_no) + "</strong><br>" + stBadge + "</td>" +
+        "<td>" + esc(ra.class_ch) + " · " + esc(ra.distance) + "m<br><span class=\"section-sub\">" +
+          esc(ra.shape) + " · Edge " + esc(ra.edge_score) + "</span></td>" +
+        "<td><strong>#" + esc(p1.no) + " " + esc(p1.name) + "</strong> (" + esc(p1.p_v10_pct) + "%)<br>" + p1Res + "</td>" +
+        "<td>" + top3Html + "</td>" +
+        '<td><span class="section-sub">連贏 ' + esc(ra.qin_div || "-") + "<br>位置Q " + esc(ra.qpl_div || "-") + "</span></td>" +
+      "</tr>";
+    }).join("");
+
+    var gItems = (diag.gate_highlights || []).slice();
+    if (v101Day.stake != null && v100Day.stake != null) {
+      var diffDay = Number(((v101Day.pnl || 0) - (v100Day.pnl || 0)).toFixed(1));
+      gItems.unshift(
+        "同日版本對照 (" + rev.racedate + ")：v10.0 舊版收回 $" + v100Day.return + " (" + v100Day.pnl + ") vs " +
+        "v10.1 升級版收回 $" + v101Day.return + " (" + v101Day.pnl + ")，單日淨省回 " + (diffDay >= 0 ? "+" : "") + "$" + diffDay + "！"
+      );
+    }
+    gItems.push("自動排程已啟動：每逢賽馬日尾場完賽後，雲端及本地引擎會自動更新歷史賽果庫、結算官方派彩並重跑雙季滾動回測。");
+    gtList.innerHTML = gItems.map(function (g) { return "<li>" + esc(g) + "</li>"; }).join("");
+  }
+
   function applyAndRenderBundle(bundle) {
     if (!bundle || !bundle.meeting) return;
+    if (bundle.settled_divs_by_race) {
+      Object.keys(bundle.settled_divs_by_race).forEach(function (rk) {
+        if (!STATE.divsByRace[rk] || !Object.keys(STATE.divsByRace[rk]).length) {
+          STATE.divsByRace[rk] = bundle.settled_divs_by_race[rk];
+        }
+      });
+    }
     if (!bundle.plan_fullday) {
       bundle.plan_fullday = buildStakesPlan500Js(bundle.meeting, false);
     }
     STATE.bundle = bundle;
-    // Once the final race has ended and UPCOMING has 0 remaining races, automatically show FULLDAY settled scorecard!
+    var allDone = (bundle.meeting.races || []).length > 0 && (bundle.meeting.races || []).every(function (r) { return Boolean(r.is_completed); });
     var wsNow = getLivePollingWindow(bundle.meeting);
-    if (wsNow.code === "ENDED" && STATE.ticketFilter === "UPCOMING" && (!bundle.plan || !bundle.plan.stakes || !bundle.plan.stakes.length)) {
+    if ((wsNow.code === "ENDED" || allDone) && STATE.ticketFilter === "UPCOMING" && (!bundle.plan || !bundle.plan.stakes || !bundle.plan.stakes.length || bundle.plan.remaining_only)) {
       STATE.ticketFilter = "FULLDAY";
       Array.prototype.forEach.call(document.querySelectorAll("#ticketFilterPills .pill-btn"), function (b) {
         b.classList.toggle("active", b.getAttribute("data-rfilter") === "FULLDAY");
@@ -2009,6 +2189,7 @@
     renderTopKpisAndExotics();
     renderSpotlightAndRaceCards();
     renderRaceTab();
+    renderReviewTab();
     initOrRefreshT10Checker(false);
   }
 

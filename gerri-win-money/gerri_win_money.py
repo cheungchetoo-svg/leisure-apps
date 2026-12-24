@@ -136,6 +136,13 @@ GQL_MEETING_RUNNERS = """
                 }
               }
             }
+            jpEsts: pmPools(oddsTypes: [TCE, FF, QTT], filters: ["jackpot", "estimatedDividend"]) {
+              leg {
+                races
+              }
+              oddsType
+              jackpot
+            }
           }
       }
 """
@@ -313,8 +320,9 @@ def detect_and_fetch_racecard(target_date: Optional[str] = None, target_venue: O
         race_nos = list(range(1, 10 if venue_code == "HV" else 11))
     total_races = max(race_nos)
 
-    # Also query GraphQL runner status (scratches, apprentice allowances, standby) if meeting is active
+    # Also query GraphQL runner status (scratches, apprentice allowances, standby) & exotic jackpots if meeting is active
     gql_runners_by_race: Dict[int, Dict[int, Dict[str, Any]]] = {}
+    jp_by_race: Dict[int, Dict[str, float]] = {}
     try:
         g_res = hkjc_gql("racing", GQL_MEETING_RUNNERS, {"date": found_date, "venueCode": venue_code})
         meetings = (g_res.get("data") or {}).get("raceMeetings") or []
@@ -331,6 +339,11 @@ def detect_and_fetch_racecard(target_date: Optional[str] = None, target_venue: O
                     except Exception:
                         pass
                 gql_runners_by_race[r_no] = rmap
+            for jp in meetings[0].get("jpEsts") or []:
+                r_arr = (jp.get("leg") or {}).get("races") or []
+                jp_val = float(jp.get("jackpot") or 0.0)
+                if r_arr and jp_val > 0:
+                    jp_by_race.setdefault(int(r_arr[0]), {})[str(jp.get("oddsType") or "")] = jp_val
     except Exception:
         pass
 
@@ -340,6 +353,10 @@ def detect_and_fetch_racecard(target_date: Optional[str] = None, target_venue: O
             f"https://racing.hkjc.com/racing/information/Chinese/Racing/RaceCard.aspx?RaceDate={slash_date}&Racecourse={venue_code}&RaceNo={r_no}"
         )
         parsed_race = parse_single_race_html(r_html, r_no, venue_code, int(yyyy), gql_runners_by_race.get(r_no, {}))
+        r_jp = jp_by_race.get(r_no, {})
+        parsed_race["has_tce_jackpot"] = bool(r_jp.get("TCE", 0) > 0)
+        parsed_race["has_qtt_jackpot"] = bool(r_jp.get("QTT", 0) > 0)
+        parsed_race["has_ff_jackpot"] = bool(r_jp.get("FF", 0) > 0)
         pools = fetch_race_live_pools(found_date, venue_code, r_no)
         attach_pools_to_race(parsed_race, pools)
         return parsed_race
@@ -511,11 +528,11 @@ def parse_single_race_html(
             import_yr = BRAND_YEAR_MAP.get(brand_letter, season_year - 2)
             yrs_in_hk = max(0, season_year - import_yr)
 
-            # Estimate career starts from brand seniority + recorded runs
+            # Estimate career starts from brand seniority + recorded runs (v10.1 bugfix: yrs<=1 with 6 runs stays in 6-15 neutral bucket)
             if not finishes:
                 est_starts = 0
-            elif yrs_in_hk <= 1 and len(finishes) <= 5:
-                est_starts = len(finishes)
+            elif yrs_in_hk <= 1:
+                est_starts = len(finishes) if len(finishes) <= 5 else 8
             elif yrs_in_hk == 2:
                 est_starts = max(len(finishes), 9)
             elif yrs_in_hk == 3:
@@ -811,10 +828,12 @@ def score_race_v9_and_v10(
     race: Dict[str, Any],
     venue: str,
     baseline_snap: Optional[Dict[int, Dict[str, float]]] = None,
+    apply_false_fav_guard: bool = True,
 ) -> None:
     """
-    Runs BOTH legacy live_v9 and new Gerri Win Money (v10) on `race` in-place,
-    computing p_v9, p_v10, Discounted Harville W/P/Q/QP Fair Odds & EV%, and Intraday Whale/Drifter flags.
+    Runs BOTH legacy live_v9 and Gerri Win Money (v10.1) on `race` in-place,
+    computing p_v9, p_v10, Discounted Harville W/P/Q/QP Fair Odds & EV%, Intraday Whale/Drifter flags,
+    and v10.1 False-Favourite fundamental weakness guard.
     """
     runners = race["runners"]
     if len(runners) < 2:
@@ -1121,6 +1140,20 @@ def score_race_v9_and_v10(
         base_edge -= 30.0
         edge_notes.append("🚨首選回飛>+15%(-30)")
 
+    # v10.1 Two-Season Validated Guard: penalize public false-favourites lacking pure-model fundamental backing
+    is_false_fav_risk = False
+    if len(ranked_v10) >= 4:
+        avg_p = 100.0 / len(ranked_v10)
+        r1_f, r2_f = ranked_v10[0], ranked_v10[1]
+        is_false_fav_risk = bool(
+            r1_f["p_model_pct"] < avg_p * 1.15
+            and ("form_cold3" in r1_f["v10_features"] or r2_f["p_model_pct"] < avg_p * 1.10)
+        )
+        if apply_false_fav_guard and is_false_fav_risk:
+            base_edge -= 18.0
+            edge_notes.append("假大熱基本面弱(-18)")
+    race["is_false_fav_risk"] = is_false_fav_risk
+
     top12_key = f"{min(ranked_v10[0]['no'], ranked_v10[1]['no'])}-{max(ranked_v10[0]['no'], ranked_v10[1]['no'])}"
     top12_pair = all_pair_lookup.get(top12_key)
     if top12_pair and top12_pair["ev_qin_pct"] is not None:
@@ -1161,11 +1194,37 @@ def is_real_short_place(p_odds: Optional[float], w_odds: Optional[float]) -> boo
     return p_odds < 1.35
 
 
-def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remaining_only: bool = False) -> Dict[str, Any]:
+def has_place_value(cand: Dict[str, Any], min_odds: float = 1.45, strict_ev: bool = True) -> bool:
     """
-    Selects up to 4 top-edge races and builds the HK$500 FINAL (or HK$100 Preview) ticket map,
-    including explicit daily & per-race quantitative decisions on 位置Q (QPL), 三重彩 (TCE), and 四重彩/四連環 (QTT/FF).
-    When remaining_only=True on today's active meeting, skips races whose post_time has already passed.
+    v10.1 Single-Place Breakage Gate: HKJC rounds Place dividends down to $0.50 per $10 (2-4% breakage drag).
+    Only bet single Place when Place >= min_odds, non-drifter, and EV_P >= +2.0% (or reverse overlay).
+    """
+    p_odds = cand.get("place_odds")
+    if p_odds is None or p_odds < min_odds or cand.get("is_drifter"):
+        return False
+    if is_real_short_place(p_odds, cand.get("win_odds")):
+        return False
+    if not strict_ev:
+        return True
+    ev_p = cand.get("ev_place_pct")
+    return bool(cand.get("is_reverse_place_overlay") or (ev_p is not None and ev_p >= 2.0))
+
+
+def build_meeting_stakes_v10(
+    meeting: Dict[str, Any],
+    mode: str = "final",
+    remaining_only: bool = False,
+    jackpot_only_exotic25: bool = True,
+    strict_place_ev: bool = True,
+    false_fav_guard: bool = True,
+    qin_tilt_55: bool = False,
+    min_edge_floor: float = 0.0,
+    persist_lock: bool = True,
+) -> Dict[str, Any]:
+    """
+    Selects up to 4 top-edge races and builds the HK$500 FINAL (or HK$100 Preview) ticket map (v10.1),
+    preserving pre-race locked tickets for already-started races when remaining_only=True so remaining
+    races strictly share only the unspent remaining budget.
     """
     total_budget = 100 if mode == "preview" else 500
     races = meeting["races"]
@@ -1181,6 +1240,29 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
         if is_past:
             completed_races.append(r["race_no"])
 
+    # Load and preserve pre-race locked tickets for already-completed races in remaining_only live mode
+    lock_file = OUT_DIR / meeting["racedate"] / "locked_pre_race_stakes.json"
+    locked_by_race: Dict[str, List[Dict[str, Any]]] = {}
+    if remaining_only and mode == "final" and lock_file.exists():
+        try:
+            locked_by_race = json.loads(lock_file.read_text(encoding="utf-8")) or {}
+        except Exception:
+            locked_by_race = {}
+
+    locked_tickets: List[Dict[str, Any]] = []
+    locked_budget_used = 0
+    locked_completed_rnos: List[int] = []
+    if remaining_only and mode == "final":
+        for rno_c in completed_races:
+            lt = locked_by_race.get(str(rno_c)) or []
+            if lt:
+                locked_tickets.extend(lt)
+                locked_budget_used += sum(int(t["stake"]) for t in lt)
+                locked_completed_rnos.append(rno_c)
+
+    rem_budget = max(0, total_budget - locked_budget_used) if (remaining_only and mode == "final") else total_budget
+    max_slots = max(0, 4 - len(locked_completed_rnos)) if (remaining_only and mode == "final") else 4
+
     eligible = []
     for r in races:
         if r.get("is_completed"):
@@ -1195,39 +1277,39 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
     non_c5 = [r for r in eligible if r["class_num"] != 5 and not r["ranked_v10"][0]["is_drifter"]]
     pool = non_c5 if len(non_c5) >= 2 else eligible
     pool_sorted = sorted(pool, key=lambda x: x["v10_metrics"]["edge_score"], reverse=True)
-    chosen = pool_sorted[:4]
+    chosen = pool_sorted[:max_slots] if (rem_budget > 0 and max_slots > 0) else []
+    if min_edge_floor > 0 and len(chosen) >= 3:
+        filtered = [r for r in chosen if r["v10_metrics"]["edge_score"] >= min_edge_floor]
+        chosen = filtered if len(filtered) >= 2 else chosen[:2]
 
-    if not chosen and races:
+    if not chosen and races and rem_budget > 0 and max_slots > 0:
         avail = [r for r in races if not r.get("is_completed")] or races
-        chosen = sorted(avail, key=lambda x: x["v10_metrics"]["edge_score"], reverse=True)[:min(4, len(avail))]
+        chosen = sorted(avail, key=lambda x: x["v10_metrics"]["edge_score"], reverse=True)[:min(max_slots, len(avail))]
 
-    # Edge-weighted budget split across chosen races ($10 multiples summing to exact HK$500 / HK$100)
+    # Edge-weighted budget split across chosen races ($10 multiples summing to exact rem_budget)
     n_ch = len(chosen)
     race_budgets: Dict[int, int] = {}
-    if n_ch > 0:
-        if mode != "preview" and n_ch == 4:
-            splits = [150, 130, 120, 100]
-            for i, r in enumerate(chosen):
-                race_budgets[r["race_no"]] = splits[i]
-        elif mode != "preview" and n_ch == 3:
-            splits = [180, 170, 150]
-            for i, r in enumerate(chosen):
-                race_budgets[r["race_no"]] = splits[i]
-        elif mode != "preview" and n_ch == 2:
-            splits = [260, 240]
-            for i, r in enumerate(chosen):
-                race_budgets[r["race_no"]] = splits[i]
+    if n_ch > 0 and rem_budget > 0:
+        if mode != "preview" and rem_budget == 500 and n_ch == 4:
+            for i, v in enumerate([150, 130, 120, 100]):
+                race_budgets[chosen[i]["race_no"]] = v
+        elif mode != "preview" and rem_budget == 500 and n_ch == 3:
+            for i, v in enumerate([180, 170, 150]):
+                race_budgets[chosen[i]["race_no"]] = v
+        elif mode != "preview" and rem_budget == 500 and n_ch == 2:
+            for i, v in enumerate([260, 240]):
+                race_budgets[chosen[i]["race_no"]] = v
         else:
-            base_u = (total_budget // 10) // n_ch
-            rem_u = (total_budget // 10) - base_u * n_ch
+            base_u = (rem_budget // 10) // n_ch
+            rem_u = (rem_budget // 10) - base_u * n_ch
             for i, r in enumerate(chosen):
                 race_budgets[r["race_no"]] = (base_u + (1 if i < rem_u else 0)) * 10
 
-    all_tickets: List[Dict[str, Any]] = []
+    all_tickets: List[Dict[str, Any]] = list(locked_tickets)
     counter_logs: List[str] = []
-    qpl_races_played: List[int] = []
-    tce_races_played: List[int] = []
-    qtt_ff_races_played: List[int] = []
+    qpl_races_played: List[int] = [t["race_no"] for t in locked_tickets if t["bet_type"] == "位置Q"]
+    tce_races_played: List[int] = [t["race_no"] for t in locked_tickets if t["bet_type"] == "三重彩"]
+    qtt_ff_races_played: List[int] = [t["race_no"] for t in locked_tickets if t["bet_type"] in ("四重彩", "四連環")]
 
     for r in sorted(chosen, key=lambda x: x["race_no"]):
         rno = r["race_no"]
@@ -1249,31 +1331,48 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
         p12_obj = pair_map.get(pair12_key, {})
         race_tickets: List[Dict[str, Any]] = []
 
-        # Quantitative Gate for 三重彩 (TCE) & 四重彩/四連環 (QTT/FF) (strictly filtering 25% takeout traps)
-        qualifies_qtt = bool(
-            mode == "final" and bgt >= 130 and len(rk) >= 5
-            and shape == "clear" and r1["p_v10_pct"] >= 33.0 and gap12 >= 15.0 and top4_sum >= 65.0
-            and not r1["is_drifter"]
-        )
-        qualifies_tce = bool(
-            mode == "final" and bgt >= 110 and len(rk) >= 4
-            and shape == "clear" and r1["p_v10_pct"] >= 29.0 and gap12 >= 11.0 and top4_sum >= 61.0
-            and not r1["is_drifter"]
-        )
-        qualifies_ff = bool(
-            mode == "final" and bgt >= 110 and len(rk) >= 4
-            and not qualifies_qtt and top4_sum >= 64.0 and shape == "clear" and not r1["is_drifter"]
-        )
+        has_tce_jp = bool(r.get("has_tce_jackpot"))
+        has_qtt_jp = bool(r.get("has_qtt_jackpot"))
+        has_ff_jp = bool(r.get("has_ff_jackpot") or has_qtt_jp)
+
+        # v10.1 Two-Season Validated Exotic Gate: 25%-takeout TCE/QTT/FF strictly unlocked ONLY when Jackpot seeds +EV
+        if jackpot_only_exotic25:
+            qualifies_qtt = bool(
+                mode == "final" and has_qtt_jp and bgt >= 130 and len(rk) >= 5
+                and shape == "clear" and r1["p_v10_pct"] >= 28.0 and top4_sum >= 62.0 and not r1["is_drifter"]
+            )
+            qualifies_tce = bool(
+                mode == "final" and has_tce_jp and bgt >= 110 and len(rk) >= 4
+                and shape == "clear" and r1["p_v10_pct"] >= 25.0 and top4_sum >= 58.0 and not r1["is_drifter"]
+            )
+            qualifies_ff = bool(
+                mode == "final" and has_ff_jp and bgt >= 110 and len(rk) >= 4
+                and not qualifies_qtt and shape == "clear" and top4_sum >= 60.0 and not r1["is_drifter"]
+            )
+        else:
+            qualifies_qtt = bool(
+                mode == "final" and bgt >= 130 and len(rk) >= 5
+                and shape == "clear" and r1["p_v10_pct"] >= 33.0 and gap12 >= 15.0 and top4_sum >= 65.0
+                and not r1["is_drifter"]
+            )
+            qualifies_tce = bool(
+                mode == "final" and bgt >= 110 and len(rk) >= 4
+                and shape == "clear" and r1["p_v10_pct"] >= 29.0 and gap12 >= 11.0 and top4_sum >= 61.0
+                and not r1["is_drifter"]
+            )
+            qualifies_ff = bool(
+                mode == "final" and bgt >= 110 and len(rk) >= 4
+                and not qualifies_qtt and top4_sum >= 64.0 and shape == "clear" and not r1["is_drifter"]
+            )
 
         exotic_reserve = 0
         exotic_tickets: List[Dict[str, Any]] = []
         if qualifies_qtt and r3 and r4 and r5:
-            # Exact HKJC valid Flexi pair: $36 TCE (1 banker > 3 legs = 6 combos x $6) + $24 QTT (1 banker > 4 legs = 24 combos x $1) = $60!
             exotic_reserve = 60
             tce_races_played.append(rno)
             qtt_ff_races_played.append(rno)
             counter_logs.append(
-                f"R{rno}: 超強單膽 #{r1['no']} {r1['name']}（估勝 {r1['p_v10_pct']}% · 領先 {gap12}pp · 四強集中 {top4_sum:.1f}%）→ 解鎖三重彩($36)＋四重彩$1靈活玩($24)！"
+                f"R{rno}: 多寶加持＋超強單膽 #{r1['no']} {r1['name']}（估勝 {r1['p_v10_pct']}% · 四強 {top4_sum:.1f}%）→ 解鎖三重彩($36)＋四重彩$1靈活玩($24)！"
             )
             exotic_tickets.append({
                 "race_no": rno, "post_time": r["post_time"], "bet_type": "三重彩",
@@ -1281,7 +1380,7 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
                 "combo": f"膽 {r1['no']} {r1['name']} 拖 {r2['no']},{r3['no']},{r4['no']}（6注×$6）",
                 "stake": 36, "unit_stake": 6, "banker_no": r1["no"], "leg_nos": [r2["no"], r3["no"], r4["no"]],
                 "mkt_odds": None, "fair_odds": None, "ev_pct": None,
-                "reason": f"🔥 超強單膽 ({r1['p_v10_pct']}%) 1膽拖3腳靈活玩",
+                "reason": f"🔥 多寶強膽 ({r1['p_v10_pct']}%) 1膽拖3腳靈活玩",
             })
             exotic_tickets.append({
                 "race_no": rno, "post_time": r["post_time"], "bet_type": "四重彩",
@@ -1289,10 +1388,9 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
                 "combo": f"膽 {r1['no']} {r1['name']} 拖 {r2['no']},{r3['no']},{r4['no']},{r5['no']}（24注×$1）",
                 "stake": 24, "unit_stake": 1, "banker_no": r1["no"], "leg_nos": [r2["no"], r3["no"], r4["no"], r5["no"]],
                 "mkt_odds": None, "fair_odds": None, "ev_pct": None,
-                "reason": "🎰 滿 $24 啟用馬會 $1 四重彩刀仔鋸大樹",
+                "reason": "🎰 多寶場啟用馬會 $1 四重彩刀仔鋸大樹",
             })
         elif qualifies_tce and r3 and r4:
-            # $30 TCE (1 banker > 3 legs = 6 combos x $5) + optional $10 First-4 box (1,2,3,4)
             ff_add = 10 if qualifies_ff else 0
             exotic_reserve = 30 + ff_add
             tce_races_played.append(rno)
@@ -1302,7 +1400,7 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
                 "combo": f"膽 {r1['no']} {r1['name']} 拖 {r2['no']},{r3['no']},{r4['no']}（6注×$5）",
                 "stake": 30, "unit_stake": 5, "banker_no": r1["no"], "leg_nos": [r2["no"], r3["no"], r4["no"]],
                 "mkt_odds": None, "fair_odds": None, "ev_pct": None,
-                "reason": f"🔥 強膽 ({r1['p_v10_pct']}%) 1膽拖3腳靈活玩",
+                "reason": f"🔥 多寶強膽 ({r1['p_v10_pct']}%) 1膽拖3腳靈活玩",
             })
             if ff_add > 0:
                 qtt_ff_races_played.append(rno)
@@ -1312,11 +1410,22 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
                     "combo": f"{r1['no']},{r2['no']},{r3['no']},{r4['no']} 四匹複式單注",
                     "stake": 10, "unit_stake": 10, "box_nos": sorted([r1["no"], r2["no"], r3["no"], r4["no"]]),
                     "mkt_odds": None, "fair_odds": None, "ev_pct": None,
-                    "reason": f"🎯 頭四強佔 {top4_sum:.1f}% 勝率，$10 四連環博高派彩",
+                    "reason": f"🎯 多寶四強佔 {top4_sum:.1f}% 勝率，$10 四連環",
                 })
             counter_logs.append(
-                f"R{rno}: 強膽 #{r1['no']} {r1['name']}（{r1['p_v10_pct']}%）達標 → 加入三重彩 $30" + ("＋四連環 $10！" if ff_add else "！")
+                f"R{rno}: 多寶強膽 #{r1['no']} {r1['name']}（{r1['p_v10_pct']}%）達標 → 加入三重彩 $30" + ("＋四連環 $10！" if ff_add else "！")
             )
+        elif jackpot_only_exotic25 and qualifies_ff and r3 and r4:
+            exotic_reserve = 10
+            qtt_ff_races_played.append(rno)
+            exotic_tickets.append({
+                "race_no": rno, "post_time": r["post_time"], "bet_type": "四連環",
+                "horses": [f"{r1['no']} {r1['name']}", f"{r2['no']} {r2['name']}", f"{r3['no']} {r3['name']}", f"{r4['no']} {r4['name']}"],
+                "combo": f"{r1['no']},{r2['no']},{r3['no']},{r4['no']} 四匹複式單注",
+                "stake": 10, "unit_stake": 10, "box_nos": sorted([r1["no"], r2["no"], r3["no"], r4["no"]]),
+                "mkt_odds": None, "fair_odds": None, "ev_pct": None,
+                "reason": f"🎯 多寶四強佔 {top4_sum:.1f}% 勝率，$10 四連環",
+            })
 
         core_bgt = bgt - exotic_reserve
 
@@ -1361,7 +1470,7 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
             all_tickets.extend(race_tickets)
             continue
 
-        # FINAL ($500 card -> $70..$150 core_bgt per race) Gerri Win Money v10 Matrix
+        # FINAL ($500 card -> $70..$150 core_bgt per race) Gerri Win Money v10.1 Matrix
         whale_runners = [x for x in rk[:4] if x["is_whale_place"] and not x["is_drifter"]]
         p1_short = is_real_short_place(r1["place_odds"], r1["win_odds"])
         qpl_races_played.append(rno)
@@ -1405,7 +1514,7 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
             })
             if rem >= 10:
                 rev_cand = next((x for x in rk[:4] if x["is_reverse_place_overlay"]), None)
-                p_pick = rev_cand if rev_cand else (partner if not is_real_short_place(partner["place_odds"], partner["win_odds"]) else None)
+                p_pick = rev_cand if rev_cand else (partner if has_place_value(partner, 1.45, strict_place_ev) else None)
                 if p_pick:
                     p_unit = min(30, rem)
                     race_tickets.append({
@@ -1413,13 +1522,15 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
                         "horses": [f"{p_pick['no']} {p_pick['name']}"],
                         "combo": f"{p_pick['no']} {p_pick['name']}", "stake": p_unit,
                         "mkt_odds": p_pick["place_odds"], "fair_odds": p_pick["fair_place_odds"], "ev_pct": p_pick["ev_place_pct"],
-                        "reason": "💎 反向位置溢價" if rev_cand else "首選穩健位置",
+                        "reason": "💎 反向位置溢價" if rev_cand else "正溢價穩健位置",
                     })
                     if rem - p_unit > 0:
                         race_tickets[0]["stake"] += (rem - p_unit)
                 else:
                     race_tickets[0]["stake"] += rem
             race_tickets.extend(exotic_tickets)
+            if remaining_only and mode == "final" and not r.get("is_completed"):
+                locked_by_race[str(rno)] = race_tickets
             all_tickets.extend(race_tickets)
             continue
 
@@ -1427,10 +1538,10 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
             counter_logs.append(
                 f"R{rno}: 主推 #{r1['no']} {r1['name']} 位置 {r1['place_odds']} < 1.35（真實低水）→ 取消主推位置，拆入低磨損連贏 Q + 位置 Q！"
             )
-            p2_ok = (r2["place_odds"] is not None and r2["place_odds"] >= 1.75 and not r2["is_drifter"])
+            p2_ok = has_place_value(r2, 1.75, strict_place_ev)
             p2_stk = 20 if (p2_ok and core_bgt >= 90) else (10 if p2_ok else 0)
             rem = core_bgt - p2_stk
-            q_stk = (rem // 20) * 10
+            q_stk = (round(rem * 0.55 / 10) * 10) if qin_tilt_55 else ((rem // 20) * 10)
             qp_stk = rem - q_stk
             race_tickets.append({
                 "race_no": rno, "post_time": r["post_time"], "bet_type": "連贏",
@@ -1452,14 +1563,20 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
                     "horses": [f"{r2['no']} {r2['name']}"],
                     "combo": f"{r2['no']} {r2['name']}", "stake": p2_stk,
                     "mkt_odds": r2["place_odds"], "fair_odds": r2["fair_place_odds"], "ev_pct": r2["ev_place_pct"],
-                    "reason": "Soft-cover 次選高水位置封頂",
+                    "reason": "Soft-cover 次選正溢價位置",
                 })
             race_tickets.extend(exotic_tickets)
+            if remaining_only and mode == "final" and not r.get("is_completed"):
+                locked_by_race[str(rno)] = race_tickets
             all_tickets.extend(race_tickets)
             continue
 
+        avg_p = 100.0 / len(rk)
+        weak_fav = bool(false_fav_guard and r1["p_model_pct"] < avg_p * 1.15 and "form_cold3" in r1["v10_features"])
+
         allow_win = (
             shape == "clear"
+            and not weak_fav
             and (r1["win_odds"] is None or r1["win_odds"] >= 2.1)
             and not r1["is_drifter"]
             and (
@@ -1474,11 +1591,11 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
 
         if shape == "clear" and allow_win:
             w_stk = 20 if core_bgt >= 80 else 10
-            p_stk = 20 if core_bgt >= 100 else 10
+            best_p = r2 if ((r2["ev_place_pct"] or -99) > (r1["ev_place_pct"] or -99) + 6 and (r2["place_odds"] or 0) >= 1.6) else r1
+            p_stk = (20 if core_bgt >= 100 else 10) if has_place_value(best_p, 1.45 if strict_place_ev else 1.35, strict_place_ev) else 0
             rem_q_qp = core_bgt - w_stk - p_stk
             qp_stk = max(10, (rem_q_qp // 30) * 10 if rem_q_qp >= 30 else 10)
             q_stk = rem_q_qp - qp_stk
-            best_p = r2 if ((r2["ev_place_pct"] or -99) > (r1["ev_place_pct"] or -99) + 6 and (r2["place_odds"] or 0) >= 1.6) else r1
             race_tickets.append({
                 "race_no": rno, "post_time": r["post_time"], "bet_type": "獨贏",
                 "horses": [f"{r1['no']} {r1['name']}"], "combo": f"{r1['no']} {r1['name']}", "stake": w_stk,
@@ -1520,17 +1637,18 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
                 "mkt_odds": qp12_odds, "fair_odds": p12_obj.get("fair_qpl"), "ev_pct": p12_obj.get("ev_qpl_pct"),
                 "reason": "位置Q三甲保護墊",
             })
-            race_tickets.append({
-                "race_no": rno, "post_time": r["post_time"], "bet_type": "位置",
-                "horses": [f"{best_p['no']} {best_p['name']}"], "combo": f"{best_p['no']} {best_p['name']}", "stake": p_stk,
-                "mkt_odds": best_p["place_odds"], "fair_odds": best_p["fair_place_odds"], "ev_pct": best_p["ev_place_pct"],
-                "reason": "最高值博單位置",
-            })
+            if p_stk > 0:
+                race_tickets.append({
+                    "race_no": rno, "post_time": r["post_time"], "bet_type": "位置",
+                    "horses": [f"{best_p['no']} {best_p['name']}"], "combo": f"{best_p['no']} {best_p['name']}", "stake": p_stk,
+                    "mkt_odds": best_p["place_odds"], "fair_odds": best_p["fair_place_odds"], "ev_pct": best_p["ev_place_pct"],
+                    "reason": "正溢價單位置 (EV>=+2%)",
+                })
         elif shape == "clear":
             p_cand = r2 if ((r2["ev_place_pct"] or -99) > (r1["ev_place_pct"] or -99) and (r2["place_odds"] or 0) >= 1.55) else r1
-            p_stk = (20 if core_bgt >= 100 else 10) if (p_cand["place_odds"] or 0) >= 1.4 else 0
+            p_stk = (20 if core_bgt >= 100 else 10) if has_place_value(p_cand, 1.45 if strict_place_ev else 1.40, strict_place_ev) else 0
             rem = core_bgt - p_stk
-            q_stk = (rem // 20) * 10
+            q_stk = (round(rem * 0.55 / 10) * 10) if qin_tilt_55 else ((rem // 20) * 10)
             qp_stk = rem - q_stk
             if alt_val_leg and alt_val_pair and q_stk >= 20:
                 val_q = max(10, (q_stk // 20) * 10)
@@ -1572,7 +1690,7 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
                     "race_no": rno, "post_time": r["post_time"], "bet_type": "位置",
                     "horses": [f"{p_cand['no']} {p_cand['name']}"], "combo": f"{p_cand['no']} {p_cand['name']}", "stake": p_stk,
                     "mkt_odds": p_cand["place_odds"], "fair_odds": p_cand["fair_place_odds"], "ev_pct": p_cand["ev_place_pct"],
-                    "reason": "優選值博位置",
+                    "reason": "正溢價單位置 (EV>=+2%)",
                 })
         else:
             qp12_stk = max(20, (round(core_bgt * 0.4 / 10)) * 10)
@@ -1605,17 +1723,35 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
                 })
             if rem >= 10:
                 p_pick = r1 if not is_real_short_place(r1["place_odds"], r1["win_odds"]) else r2
-                p_unit = min(20, rem)
-                race_tickets.append({
-                    "race_no": rno, "post_time": r["post_time"], "bet_type": "位置",
-                    "horses": [f"{p_pick['no']} {p_pick['name']}"], "combo": f"{p_pick['no']} {p_pick['name']}", "stake": p_unit,
-                    "mkt_odds": p_pick["place_odds"], "fair_odds": p_pick["fair_place_odds"], "ev_pct": p_pick["ev_place_pct"],
-                    "reason": "穩健單位置護航",
-                })
-                if rem - p_unit > 0:
-                    race_tickets[0]["stake"] += (rem - p_unit)
+                if has_place_value(p_pick, 1.45 if strict_place_ev else 1.35, strict_place_ev):
+                    p_unit = min(20, rem)
+                    race_tickets.append({
+                        "race_no": rno, "post_time": r["post_time"], "bet_type": "位置",
+                        "horses": [f"{p_pick['no']} {p_pick['name']}"], "combo": f"{p_pick['no']} {p_pick['name']}", "stake": p_unit,
+                        "mkt_odds": p_pick["place_odds"], "fair_odds": p_pick["fair_place_odds"], "ev_pct": p_pick["ev_place_pct"],
+                        "reason": "正溢價單位置護航",
+                    })
+                    if rem - p_unit > 0:
+                        race_tickets[0]["stake"] += (rem - p_unit)
+                else:
+                    race_tickets[0]["stake"] += rem
         race_tickets.extend(exotic_tickets)
+        if remaining_only and mode == "final" and not r.get("is_completed"):
+            locked_by_race[str(rno)] = race_tickets
         all_tickets.extend(race_tickets)
+
+    if persist_lock and mode == "final" and all_tickets:
+        try:
+            lock_file.parent.mkdir(parents=True, exist_ok=True)
+            if not remaining_only:
+                by_r_init: Dict[str, List[Dict[str, Any]]] = {}
+                for tk in all_tickets:
+                    by_r_init.setdefault(str(tk["race_no"]), []).append(tk)
+                lock_file.write_text(json.dumps(by_r_init, ensure_ascii=False, indent=2), encoding="utf-8")
+            else:
+                lock_file.write_text(json.dumps(locked_by_race, ensure_ascii=False, indent=2), encoding="utf-8")
+        except Exception:
+            pass
 
     qpl_total = sum(t["stake"] for t in all_tickets if t["bet_type"] == "位置Q")
     tce_total = sum(t["stake"] for t in all_tickets if t["bet_type"] == "三重彩")
@@ -1628,7 +1764,7 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
             "total_stake": qpl_total,
             "verdict": "✅ 今日主力出擊 位置Q" if qpl_total > 0 else "⛔ 今日暫不買 位置Q",
             "summary": (
-                f"鎖定 {'/'.join('R'+str(x) for x in sorted(set(qpl_races_played)))}（共 HK${qpl_total}）— 歷史 27.7% 命中率穩健回血底盤"
+                f"鎖定 {'/'.join('R'+str(x) for x in sorted(set(qpl_races_played)))}（共 HK${qpl_total}）— 低磨損三甲回血核心底盤"
                 if qpl_total > 0 else "今期缺乏集中三甲場次"
             ),
         },
@@ -1636,20 +1772,20 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
             "play_today": tce_total > 0,
             "races": sorted(set(tce_races_played)),
             "total_stake": tce_total,
-            "verdict": "✅ 今日出擊 三重彩 (靈活玩)" if tce_total > 0 else "⛔ 今日唔買 三重彩（免 25% 高抽水）",
+            "verdict": "✅ 多寶場出擊 三重彩" if tce_total > 0 else "⛔ 無多寶跳過 三重彩（免 25% 抽水）",
             "summary": (
-                f"只揀強單膽 {'/'.join('R'+str(x) for x in sorted(set(tce_races_played)))}（共 HK${tce_total}，1膽拖3腳靈活玩）"
-                if tce_total > 0 else "今日無 >=29% 超強單膽場，保留資金落低抽水連贏/位置Q"
+                f"多寶強膽 {'/'.join('R'+str(x) for x in sorted(set(tce_races_played)))}（共 HK${tce_total}，1膽拖3腳靈活玩）"
+                if tce_total > 0 else "v10.1 雙季回測鐵律：無三重彩多寶時保留 100% 彈藥於連贏／位置Q（省回 +7.7pp ROI）"
             ),
         },
         "qtt_ff": {
             "play_today": qtt_ff_total > 0,
             "races": sorted(set(qtt_ff_races_played)),
             "total_stake": qtt_ff_total,
-            "verdict": "✅ 今日小注出擊 四重彩／四連環" if qtt_ff_total > 0 else "⛔ 今日唔買 四重彩（尾腳分散免蝕水）",
+            "verdict": "✅ 多寶場出擊 四重彩／四連環" if qtt_ff_total > 0 else "⛔ 無多寶跳過 四重彩（免 25% 抽水）",
             "summary": (
-                f"精選 {'/'.join('R'+str(x) for x in sorted(set(qtt_ff_races_played)))}（共 HK${qtt_ff_total}，$1 四重彩靈活玩／$10 四連環刀仔鋸大樹）"
-                if qtt_ff_total > 0 else "今日無四強高集中度鎖定局，跳過 25% 高抽水彩池"
+                f"多寶精選 {'/'.join('R'+str(x) for x in sorted(set(qtt_ff_races_played)))}（共 HK${qtt_ff_total}，$1 四重彩靈活玩／$10 四連環）"
+                if qtt_ff_total > 0 else "v10.1 雙季回測鐵律：無四重彩／四連環多寶時嚴禁落注（避開歷史 -41% 至 -70% 高抽水陷阱）"
             ),
         },
     }
@@ -1666,16 +1802,22 @@ def build_meeting_stakes_v10(meeting: Dict[str, Any], mode: str = "final", remai
         reverse=True,
     )[:4]
 
+    full_budgets: Dict[str, int] = {}
+    for tk in all_tickets:
+        rk_s = str(tk["race_no"])
+        full_budgets[rk_s] = full_budgets.get(rk_s, 0) + int(tk["stake"])
+    all_stake_races = sorted(int(k) for k in full_budgets.keys())
+
     return {
-        "algo": "gerri_win_money_v10",
+        "algo": "gerri_win_money_v10.1",
         "mode": mode,
         "remaining_only": remaining_only,
         "completed_races": completed_races,
         "budget": total_budget,
         "stakes_total": sum(t["stake"] for t in all_tickets),
-        "stake_races": sorted(race_budgets.keys()),
-        "watch_races": [r["race_no"] for r in races if r["race_no"] not in race_budgets and not r.get("is_completed")],
-        "race_budgets": {str(k): v for k, v in sorted(race_budgets.items())},
+        "stake_races": all_stake_races,
+        "watch_races": [r["race_no"] for r in races if r["race_no"] not in all_stake_races and not r.get("is_completed")],
+        "race_budgets": full_budgets,
         "exotic_strategy": exotic_strategy,
         "stakes": all_tickets,
         "counter_logs": counter_logs,
@@ -1958,24 +2100,9 @@ def export_outputs(meeting: Dict[str, Any], plan: Dict[str, Any], brief_md: str)
     stake_path = day_dir / f"final_stake{suffix}.json"
     full_path = day_dir / f"full_card{suffix}.json"
 
-    # Pre-Race Ticket Lock Gate: preserve any tickets from earlier races on the same day that were locked BEFORE post_time!
-    if plan["mode"] == "final" and stake_path.exists():
-        try:
-            old_plan = json.loads(stake_path.read_text(encoding="utf-8"))
-            if old_plan.get("budget") == plan.get("budget"):
-                completed_set = set(plan.get("completed_races") or [])
-                if completed_set:
-                    locked_old = [t for t in (old_plan.get("stakes") or []) if int(t["race_no"]) in completed_set]
-                    if locked_old and not any(int(t["race_no"]) in completed_set for t in plan["stakes"]):
-                        # Keep pre-race locked tickets for completed races if total stays within budget, or keep in locked_history
-                        plan["locked_completed_stakes"] = locked_old
-        except Exception:
-            pass
-
     brief_path.write_text(brief_md, encoding="utf-8")
     stake_path.write_text(json.dumps(plan, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # Compact serializable payload for the interactive web app
     ledger = {"cum_stake": 0, "cum_return": 0, "cum_pnl": 0, "cum_roi_pct": 0.0, "days": []}
     if LEDGER_PATH.exists():
         try:
@@ -1983,20 +2110,156 @@ def export_outputs(meeting: Dict[str, Any], plan: Dict[str, Any], brief_md: str)
         except Exception:
             pass
 
+    latest_rev = None
+    rev_candidates = [day_dir / "post_race_review.json", DATA_DIR / "latest_review.json"]
+    for rp in rev_candidates:
+        if rp.exists():
+            try:
+                latest_rev = json.loads(rp.read_text(encoding="utf-8"))
+                break
+            except Exception:
+                pass
+
+    plan_fullday = (
+        build_meeting_stakes_v10(meeting, mode="final", remaining_only=False, persist_lock=False)
+        if plan["mode"] == "final" else None
+    )
+
     bundle = {
         "generated_at": now_hkt().isoformat(timespec="seconds"),
-        "algo": "gerri_win_money_v10",
+        "algo": "gerri_win_money_v10.1",
         "meeting": meeting,
         "plan": plan,
+        "plan_fullday": plan_fullday,
         "ledger": ledger,
+        "post_race_review": latest_rev,
     }
     full_json_str = json.dumps(bundle, ensure_ascii=False, indent=2)
     full_path.write_text(full_json_str, encoding="utf-8")
     LATEST_WEB_JSON.write_text(full_json_str, encoding="utf-8")
-    # Also write a JS wrapper so opening index.html via file:// locally works offline with zero CORS issues!
     (DATA_DIR / "latest_card.js").write_text(f"window.GWM_LATEST_BUNDLE = {full_json_str};\n", encoding="utf-8")
 
     return {"brief": brief_path, "stake": stake_path, "full": full_path}
+
+
+def sync_bundle_after_review(racedate: str, review_obj: Optional[Dict[str, Any]]) -> None:
+    """
+    Embeds official Top-3 finishers, official dividends, updated ledger, and post-raceday backtest review
+    directly into output/<racedate>/full_card.json, data/latest_card.json, and data/latest_card.js
+    so the dashboard displays 100% settled results & backtest audit 24/7 even on non-matchdays.
+    """
+    day_dir = OUT_DIR / racedate
+    full_path = day_dir / "full_card.json"
+    target_bundle = None
+    if full_path.exists():
+        try:
+            target_bundle = json.loads(full_path.read_text(encoding="utf-8"))
+        except Exception:
+            target_bundle = None
+    elif LATEST_WEB_JSON.exists():
+        try:
+            cand = json.loads(LATEST_WEB_JSON.read_text(encoding="utf-8"))
+            if (cand.get("meeting") or {}).get("racedate") == racedate:
+                target_bundle = cand
+        except Exception:
+            target_bundle = None
+
+    # Load archived official results for `racedate` from hkjc_local_results_cache.jsonl if available
+    hist_mtg = None
+    hist_cache = DATA_DIR / "hkjc_local_results_cache.jsonl"
+    if hist_cache.exists():
+        for line in hist_cache.read_text(encoding="utf-8").splitlines():
+            if f'"{racedate}"' in line:
+                try:
+                    obj = json.loads(line)
+                    if obj.get("racedate") == racedate:
+                        hist_mtg = obj
+                        break
+                except Exception:
+                    pass
+
+    if target_bundle and hist_mtg:
+        hist_by_rno = {int(r["race_no"]): r for r in hist_mtg.get("races", [])}
+        divs_by_race: Dict[str, Any] = {}
+        for r in (target_bundle.get("meeting") or {}).get("races", []):
+            rno = int(r["race_no"])
+            hr = hist_by_rno.get(rno)
+            if not hr:
+                continue
+            r["is_completed"] = True
+            r["gql_status"] = "OFFICIAL"
+            pos_by_no = {int(x["no"]): int(x["pos"]) for x in hr.get("runners", [])}
+            for ru in r.get("runners", []):
+                if int(ru["no"]) in pos_by_no:
+                    ru["final_pos"] = pos_by_no[int(ru["no"])]
+            for rk_list_key in ("ranked_v10", "ranked_v9"):
+                for ru in r.get(rk_list_key, []):
+                    if int(ru["no"]) in pos_by_no:
+                        ru["final_pos"] = pos_by_no[int(ru["no"])]
+            top3 = sorted(
+                [{"pos": int(x["pos"]), "no": int(x["no"]), "name": x["name"], "dead_heat": bool(x.get("dead_heat"))}
+                 for x in hr.get("runners", []) if 1 <= int(x["pos"]) <= 3],
+                key=lambda z: (z["pos"], z["no"]),
+            )
+            r["top3_finishers"] = top3
+            divs_by_race[str(rno)] = hr.get("divs", {})
+        target_bundle["settled_divs_by_race"] = divs_by_race
+
+    if target_bundle:
+        if (day_dir / "final_stake.json").exists():
+            try:
+                st_plan = json.loads((day_dir / "final_stake.json").read_text(encoding="utf-8"))
+                target_bundle["plan"] = st_plan
+                if not st_plan.get("remaining_only"):
+                    target_bundle["plan_fullday"] = st_plan
+            except Exception:
+                pass
+        if LEDGER_PATH.exists():
+            try:
+                target_bundle["ledger"] = json.loads(LEDGER_PATH.read_text(encoding="utf-8"))
+            except Exception:
+                pass
+        if review_obj:
+            target_bundle["post_race_review"] = review_obj
+        target_bundle["generated_at"] = now_hkt().isoformat(timespec="seconds")
+        full_str = json.dumps(target_bundle, ensure_ascii=False, indent=2)
+        if full_path.parent.exists():
+            full_path.write_text(full_str, encoding="utf-8")
+        if not LATEST_WEB_JSON.exists() or (json.loads(LATEST_WEB_JSON.read_text(encoding="utf-8")).get("meeting") or {}).get("racedate") == racedate:
+            LATEST_WEB_JSON.write_text(full_str, encoding="utf-8")
+            (DATA_DIR / "latest_card.js").write_text(f"window.GWM_LATEST_BUNDLE = {full_str};\n", encoding="utf-8")
+    elif LATEST_WEB_JSON.exists() and review_obj:
+        # Even if `racedate` was an older date while LATEST_WEB_JSON holds a newer meeting, attach latest_review
+        try:
+            cur_b = json.loads(LATEST_WEB_JSON.read_text(encoding="utf-8"))
+            cur_b["post_race_review"] = review_obj
+            s_cur = json.dumps(cur_b, ensure_ascii=False, indent=2)
+            LATEST_WEB_JSON.write_text(s_cur, encoding="utf-8")
+            (DATA_DIR / "latest_card.js").write_text(f"window.GWM_LATEST_BUNDLE = {s_cur};\n", encoding="utf-8")
+        except Exception:
+            pass
+
+
+def infer_completed_meeting_venue(racedate: str, explicit_venue: Optional[str] = None) -> Optional[str]:
+    if explicit_venue in ("HV", "ST"):
+        return explicit_venue
+    fc = OUT_DIR / racedate / "full_card.json"
+    if fc.exists():
+        try:
+            v = (json.loads(fc.read_text(encoding="utf-8")).get("meeting") or {}).get("venue")
+            if v in ("HV", "ST"):
+                return v
+        except Exception:
+            pass
+    slash = racedate.replace("-", "/")
+    try:
+        html = http_get_text(f"https://racing.hkjc.com/racing/information/Chinese/Racing/LocalResults.aspx?RaceDate={slash}&RaceNo=1", timeout=12)
+        m_v = re.search(r"賽事日期:\s*(\d{2})/(\d{2})/(\d{4})\s*(跑馬地|沙田)", strip_tags(html))
+        if m_v and f"{m_v.group(3)}-{m_v.group(2)}-{m_v.group(1)}" == racedate:
+            return "HV" if "跑馬地" in m_v.group(4) else "ST"
+    except Exception:
+        pass
+    return None
 
 
 def determine_auto_action(meeting: Dict[str, Any]) -> str:
@@ -2031,17 +2294,56 @@ def determine_auto_action(meeting: Dict[str, Any]) -> str:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Gerri Win Money (live_v10) Autonomous HKJC Matchday Engine")
-    ap.add_argument("--mode", choices=["auto", "preview", "snapshot", "final", "t10", "settle"], default="auto")
+    ap = argparse.ArgumentParser(description="Gerri Win Money (live_v10.1) Autonomous HKJC Matchday Engine")
+    ap.add_argument("--mode", choices=["auto", "preview", "snapshot", "final", "t10", "settle", "review"], default="auto")
     ap.add_argument("--date", default=None, help="Target date YYYY-MM-DD (defaults to today HKT in auto mode)")
     ap.add_argument("--venue", choices=["HV", "ST"], default=None)
     ap.add_argument("--remaining-only", action="store_true", help="Allocate budget strictly across upcoming unstarted races")
     args = ap.parse_args()
 
-    today_str = args.date or (now_hkt().strftime("%Y-%m-%d") if args.mode == "auto" else None)
-    meeting = detect_and_fetch_racecard(target_date=today_str, target_venue=args.venue)
+    today_str = args.date or now_hkt().strftime("%Y-%m-%d")
+
+    # Direct post-raceday settle / review path (works even after HKJC rolls RaceCard.aspx over to the next meeting!)
+    if args.mode in ("settle", "review"):
+        v_code = infer_completed_meeting_venue(today_str, args.venue)
+        if not v_code:
+            print(f"[{now_hkt().isoformat(timespec='seconds')}] Quiet skip: 指定日期 ({today_str}) 未找到已完成本地賽果。")
+            return 0
+        settled_res = None
+        if args.mode == "settle" or not (OUT_DIR / today_str / "day_close.json").exists():
+            settled_res = settle_meeting_results(today_str, v_code)
+        import post_race_review as prr
+        rev_obj = prr.run_end_of_raceday_review_and_backtest(today_str, v_code)
+        sync_bundle_after_review(today_str, rev_obj)
+        print(json.dumps({
+            "action": args.mode,
+            "racedate": today_str,
+            "venue": v_code,
+            "settled": settled_res is not None,
+            "review_verdict": ((rev_obj or {}).get("backtest_gate") or {}).get("verdict_title"),
+        }, ensure_ascii=False, indent=2))
+        return 0
+
+    meeting = detect_and_fetch_racecard(target_date=(args.date or (today_str if args.mode == "auto" else None)), target_venue=args.venue)
 
     if not meeting:
+        # Handle late-night post-meeting rollover in auto mode: HKJC may redirect RaceCard.aspx to next meeting right after R9/R10 ends!
+        if args.mode == "auto" and (OUT_DIR / today_str / "final_stake.json").exists() and not (OUT_DIR / today_str / "post_race_review.json").exists():
+            v_code = infer_completed_meeting_venue(today_str, args.venue)
+            if v_code:
+                settled_res = settle_meeting_results(today_str, v_code)
+                import post_race_review as prr
+                rev_obj = prr.run_end_of_raceday_review_and_backtest(today_str, v_code)
+                sync_bundle_after_review(today_str, rev_obj)
+                print(json.dumps({
+                    "action": "auto_post_rollover_settle_and_review",
+                    "racedate": today_str,
+                    "venue": v_code,
+                    "settled": settled_res is not None,
+                    "review_verdict": ((rev_obj or {}).get("backtest_gate") or {}).get("verdict_title"),
+                }, ensure_ascii=False, indent=2))
+                return 0
+
         # In morning auto mode, also check if tomorrow has an early published racecard for morning preview
         if args.mode == "auto" and now_hkt().hour < 12 and not args.date:
             tmr = (now_hkt() + dt.timedelta(days=1)).strftime("%Y-%m-%d")
@@ -2052,7 +2354,7 @@ def main() -> int:
                 print(f"[{now_hkt().isoformat(timespec='seconds')}] Quiet skip: 今日及明日均無本地賽事排位。")
                 return 0
         else:
-            print(f"[{now_hkt().isoformat(timespec='seconds')}] Quiet skip: 指定日期 ({today_str or 'active'}) 無香港本地賽事。")
+            print(f"[{now_hkt().isoformat(timespec='seconds')}] Quiet skip: 指定日期 ({args.date or today_str}) 無香港本地賽事。")
             return 0
     else:
         action = determine_auto_action(meeting) if args.mode == "auto" else args.mode
@@ -2062,7 +2364,16 @@ def main() -> int:
 
     if action == "settle":
         res = settle_meeting_results(racedate, venue)
-        print(json.dumps({"action": "settle", "racedate": racedate, "settled": res is not None, "result": res}, ensure_ascii=False, indent=2))
+        import post_race_review as prr
+        rev_obj = prr.run_end_of_raceday_review_and_backtest(racedate, venue)
+        sync_bundle_after_review(racedate, rev_obj)
+        print(json.dumps({
+            "action": "settle_and_review",
+            "racedate": racedate,
+            "settled": res is not None,
+            "result": res,
+            "review_verdict": ((rev_obj or {}).get("backtest_gate") or {}).get("verdict_title"),
+        }, ensure_ascii=False, indent=2))
         return 0
 
     baseline_by_race = load_earliest_intraday_snapshot(racedate)
@@ -2081,7 +2392,7 @@ def main() -> int:
     brief_md = render_cantonese_brief(meeting, plan)
     paths = export_outputs(meeting, plan, brief_md)
 
-    print(f"✅ Gerri Win Money (v10) [{action.upper()}] completed for {racedate} ({venue})!")
+    print(f"✅ Gerri Win Money (v10.1) [{action.upper()}] completed for {racedate} ({venue})!")
     print(f"   Staked Races: {plan['stake_races']} | Total: HK${plan['stakes_total']} | v9 would have picked: {plan['v9_comparison_races']}")
     print(f"   Brief: {paths['brief']}")
     return 0

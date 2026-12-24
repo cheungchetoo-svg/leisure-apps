@@ -1,0 +1,64 @@
+name: Gerri Win Money Cloud Matchday & Post-Raceday Backtest Auto-Runner
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Engine mode (auto / settle / review / final / preview)"
+        required: false
+        default: "auto"
+      date:
+        description: "Optional target date YYYY-MM-DD"
+        required: false
+        default: ""
+  schedule:
+    # Covers HKJC Day Meetings (09:15-19:15 HKT = 01:15-11:15 UTC) & Night Meetings (16:30-23:45 HKT = 08:30-15:45 UTC)
+    # Across all days (handles holiday race meetings on Mon/Fri as well as Sun/Tue/Wed/Thu/Sat — non-matchdays exit in ~1s with 0 commits)
+    - cron: "5,35 1-11 * * *"
+    - cron: "5,35 8-15 * * *"
+    # Dedicated post-raceday settlement + full post-mortem review + two-season walk-forward backtest slots:
+    # 18:35 & 19:05 HKT (10:35 & 11:05 UTC) for Day Meetings; 23:18 & 23:45 HKT (15:18 & 15:45 UTC) for Night Meetings
+    - cron: "35 10 * * *"
+    - cron: "5 11 * * *"
+    - cron: "18,45 15 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  matchday-engine:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run Gerri Win Money v10.1 ($500 Cloud Engine, Post-Race Settler & Two-Season Backtest Gate)
+        env:
+          TZ: Asia/Hong_Kong
+        run: |
+          MODE="${{ github.event.inputs.mode || 'auto' }}"
+          TARGET_DATE="${{ github.event.inputs.date || '' }}"
+          if [ -n "$TARGET_DATE" ]; then
+            python3 gerri-win-money/gerri_win_money.py --mode "$MODE" --date "$TARGET_DATE"
+          else
+            python3 gerri-win-money/gerri_win_money.py --mode "$MODE"
+          fi
+
+      - name: Commit & push live card / official P&L ledger / post-raceday backtest review to Cloud Pages
+        run: |
+          git config user.name "Gerri Win Money Cloud Bot"
+          git config user.email "actions@github.com"
+          git add gerri-win-money/data/latest_card.json gerri-win-money/data/latest_card.js gerri-win-money/output/ || true
+          for f in ledger.json latest_review.json hkjc_local_results_cache.jsonl; do
+            if [ -f "gerri-win-money/data/$f" ]; then
+              git add "gerri-win-money/data/$f"
+            fi
+          done
+          if [ -d gerri-win-money/data/snapshots ]; then
+            git add gerri-win-money/data/snapshots/ || true
+          fi
+          if ! git diff --cached --quiet; then
+            git pull --rebase origin main || true
+            git commit -m "chore(gerri-win-money): cloud auto matchday & post-race backtest ($(TZ=Asia/Hong_Kong date '+%Y-%m-%d %H:%M HKT'))"
+            git push origin HEAD:main
+          fi
