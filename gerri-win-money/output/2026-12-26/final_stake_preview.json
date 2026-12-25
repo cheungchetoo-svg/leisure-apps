@@ -8,22 +8,22 @@
   "stake_races": [
     3,
     4,
-    5,
-    6
+    6,
+    9
   ],
   "watch_races": [
     1,
     2,
+    5,
     7,
     8,
-    9,
     10
   ],
   "race_budgets": {
     "3": 30,
     "4": 20,
-    "5": 20,
-    "6": 30
+    "6": 30,
+    "9": 20
   },
   "exotic_strategy": {
     "qpl": {
@@ -31,12 +31,12 @@
       "races": [
         3,
         4,
-        5,
-        6
+        6,
+        9
       ],
       "total_stake": 60,
       "verdict": "✅ 今日主力出擊 位置Q",
-      "summary": "鎖定 R3/R4/R5/R6（共 HK$60）— 低磨損三甲回血核心底盤"
+      "summary": "鎖定 R3/R4/R6/R9（共 HK$60）— 低磨損三甲回血核心底盤"
     },
     "tce": {
       "play_today": false,
@@ -64,9 +64,9 @@
       ],
       "combo": "2 紫荊傳令＋3 勇謀神駒",
       "stake": 10,
-      "mkt_odds": null,
-      "fair_odds": 4.6,
-      "ev_pct": null,
+      "mkt_odds": 3.9,
+      "fair_odds": 4.8,
+      "ev_pct": -18.0,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -79,9 +79,9 @@
       ],
       "combo": "2 紫荊傳令＋3 勇謀神駒",
       "stake": 20,
-      "mkt_odds": null,
+      "mkt_odds": 1.7,
       "fair_odds": 2.2,
-      "ev_pct": null,
+      "ev_pct": -23.0,
       "reason": "早盤預覽位置Q保險"
     },
     {
@@ -90,13 +90,13 @@
       "bet_type": "連贏",
       "horses": [
         "1 超加加",
-        "2 深心星"
+        "13 林寶精神"
       ],
-      "combo": "1 超加加＋2 深心星",
+      "combo": "1 超加加＋13 林寶精神",
       "stake": 10,
-      "mkt_odds": null,
-      "fair_odds": 11.3,
-      "ev_pct": null,
+      "mkt_odds": 11.0,
+      "fair_odds": 10.4,
+      "ev_pct": 6.1,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -105,43 +105,13 @@
       "bet_type": "位置Q",
       "horses": [
         "1 超加加",
-        "2 深心星"
+        "13 林寶精神"
       ],
-      "combo": "1 超加加＋2 深心星",
+      "combo": "1 超加加＋13 林寶精神",
       "stake": 10,
-      "mkt_odds": null,
-      "fair_odds": 4.7,
-      "ev_pct": null,
-      "reason": "早盤預覽位置Q保險"
-    },
-    {
-      "race_no": 5,
-      "post_time": "14:30",
-      "bet_type": "連贏",
-      "horses": [
-        "12 皇龍天將",
-        "2 晨曦鳳凰"
-      ],
-      "combo": "12 皇龍天將＋2 晨曦鳳凰",
-      "stake": 10,
-      "mkt_odds": null,
-      "fair_odds": 18.1,
-      "ev_pct": null,
-      "reason": "早盤預覽連贏主軸"
-    },
-    {
-      "race_no": 5,
-      "post_time": "14:30",
-      "bet_type": "位置Q",
-      "horses": [
-        "12 皇龍天將",
-        "2 晨曦鳳凰"
-      ],
-      "combo": "12 皇龍天將＋2 晨曦鳳凰",
-      "stake": 10,
-      "mkt_odds": null,
-      "fair_odds": 6.8,
-      "ev_pct": null,
+      "mkt_odds": 5.0,
+      "fair_odds": 4.3,
+      "ev_pct": 17.1,
       "reason": "早盤預覽位置Q保險"
     },
     {
@@ -154,9 +124,9 @@
       ],
       "combo": "1 八玲瓏＋3 砂漿麒星",
       "stake": 10,
-      "mkt_odds": null,
-      "fair_odds": 13.2,
-      "ev_pct": null,
+      "mkt_odds": 10.0,
+      "fair_odds": 9.3,
+      "ev_pct": 7.6,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -169,17 +139,49 @@
       ],
       "combo": "1 八玲瓏＋3 砂漿麒星",
       "stake": 20,
-      "mkt_odds": null,
-      "fair_odds": 5.4,
-      "ev_pct": null,
+      "mkt_odds": 4.2,
+      "fair_odds": 4.0,
+      "ev_pct": 4.6,
+      "reason": "早盤預覽位置Q保險"
+    },
+    {
+      "race_no": 9,
+      "post_time": "16:35",
+      "bet_type": "連贏",
+      "horses": [
+        "5 牽旺富星",
+        "1 八仟好運"
+      ],
+      "combo": "5 牽旺富星＋1 八仟好運",
+      "stake": 10,
+      "mkt_odds": 4.8,
+      "fair_odds": 11.9,
+      "ev_pct": -59.5,
+      "reason": "早盤預覽連贏主軸"
+    },
+    {
+      "race_no": 9,
+      "post_time": "16:35",
+      "bet_type": "位置Q",
+      "horses": [
+        "5 牽旺富星",
+        "1 八仟好運"
+      ],
+      "combo": "5 牽旺富星＋1 八仟好運",
+      "stake": 10,
+      "mkt_odds": 2.1,
+      "fair_odds": 4.7,
+      "ev_pct": -55.8,
       "reason": "早盤預覽位置Q保險"
     }
   ],
-  "counter_logs": [],
+  "counter_logs": [
+    "R3: #2 紫荊傳令 位置報 1.0（FLAG 異常／佔位值，按規則唔誤當短賠取消）"
+  ],
   "v9_comparison_races": [
-    2,
-    3,
-    6,
-    4
+    4,
+    8,
+    9,
+    1
   ]
 }
