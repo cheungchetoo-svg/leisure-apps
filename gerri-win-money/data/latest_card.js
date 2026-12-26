@@ -1,5 +1,5 @@
 window.GWM_LATEST_BUNDLE = {
-  "generated_at": "2026-12-26T22:26:28+08:00",
+  "generated_at": "2026-12-26T22:51:31+08:00",
   "algo": "gerri_win_money_v10.1",
   "meeting": {
     "racedate": "2026-12-26",
@@ -37926,7 +37926,7 @@ window.GWM_LATEST_BUNDLE = {
   },
   "ledger": {
     "algo": "gerri_win_money_v10",
-    "updated_at": "2026-12-26T22:26:10+08:00",
+    "updated_at": "2026-12-26T22:51:19+08:00",
     "cum_stake": 1000.0,
     "cum_return": 1485.0,
     "cum_pnl": 485.0,
@@ -37951,7 +37951,7 @@ window.GWM_LATEST_BUNDLE = {
     ]
   },
   "post_race_review": {
-    "reviewed_at": "2026-12-26T22:26:28+08:00",
+    "reviewed_at": "2026-12-26T22:51:31+08:00",
     "racedate": "2026-12-26",
     "venue": "ST",
     "venue_name": "沙田",
@@ -37960,7 +37960,7 @@ window.GWM_LATEST_BUNDLE = {
       "racedate": "2026-12-26",
       "venue": "ST",
       "algo": "gerri_win_money_v10",
-      "settled_at": "2026-12-26T22:26:10+08:00",
+      "settled_at": "2026-12-26T22:51:19+08:00",
       "stake": 500.0,
       "return": 1207.0,
       "pnl": 707.0,

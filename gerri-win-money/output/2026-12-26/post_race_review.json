@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-12-26T22:26:28+08:00",
+  "reviewed_at": "2026-12-26T22:51:31+08:00",
   "racedate": "2026-12-26",
   "venue": "ST",
   "venue_name": "沙田",
@@ -8,7 +8,7 @@
     "racedate": "2026-12-26",
     "venue": "ST",
     "algo": "gerri_win_money_v10",
-    "settled_at": "2026-12-26T22:26:10+08:00",
+    "settled_at": "2026-12-26T22:51:19+08:00",
     "stake": 500.0,
     "return": 1207.0,
     "pnl": 707.0,
