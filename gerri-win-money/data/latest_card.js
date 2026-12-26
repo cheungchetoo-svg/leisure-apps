@@ -1,5 +1,5 @@
 window.GWM_LATEST_BUNDLE = {
-  "generated_at": "2026-12-26T15:11:41+08:00",
+  "generated_at": "2026-12-26T22:26:28+08:00",
   "algo": "gerri_win_money_v10.1",
   "meeting": {
     "racedate": "2026-12-26",
@@ -86,7 +86,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 2,
@@ -136,7 +137,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 4,
@@ -189,7 +191,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 5,
@@ -241,7 +244,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 6,
@@ -293,7 +297,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 7,
@@ -345,7 +350,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 8,
@@ -398,7 +404,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 9,
@@ -448,7 +455,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 10,
@@ -500,7 +508,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 11,
@@ -555,7 +564,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 12,
@@ -608,7 +618,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 13,
@@ -661,7 +672,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 14,
@@ -713,7 +725,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           }
         ],
         "scratched": [
@@ -934,7 +947,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 7,
@@ -986,7 +1000,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 6,
@@ -1038,7 +1053,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 1,
@@ -1092,7 +1108,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 8,
@@ -1145,7 +1162,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 9,
@@ -1195,7 +1213,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 12,
@@ -1248,7 +1267,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 13,
@@ -1301,7 +1321,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 4,
@@ -1354,7 +1375,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 14,
@@ -1406,7 +1428,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 5,
@@ -1458,7 +1481,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 10,
@@ -1510,7 +1534,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 11,
@@ -1565,7 +1590,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           }
         ],
         "ranked_v9": [
@@ -1617,7 +1643,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 7,
@@ -1669,7 +1696,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 6,
@@ -1721,7 +1749,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 1,
@@ -1775,7 +1804,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 8,
@@ -1828,7 +1858,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 9,
@@ -1878,7 +1909,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 12,
@@ -1931,7 +1963,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 13,
@@ -1984,7 +2017,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 4,
@@ -2037,7 +2071,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 14,
@@ -2089,7 +2124,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 5,
@@ -2141,7 +2177,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 10,
@@ -2193,7 +2230,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 11,
@@ -2248,7 +2286,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           }
         ],
         "pair_analytics": [
@@ -3665,7 +3704,28 @@ window.GWM_LATEST_BUNDLE = {
           "gap12_pp": 14.18,
           "top3_pct": 52.18
         },
-        "is_completed": false
+        "is_completed": true,
+        "gql_status": "OFFICIAL",
+        "top3_finishers": [
+          {
+            "pos": 1,
+            "no": 9,
+            "name": "牛精豪情",
+            "dead_heat": false
+          },
+          {
+            "pos": 2,
+            "no": 14,
+            "name": "紅旺繽紛",
+            "dead_heat": false
+          },
+          {
+            "pos": 3,
+            "no": 13,
+            "name": "快樂寶寶",
+            "dead_heat": false
+          }
+        ]
       },
       {
         "race_no": 2,
@@ -3728,7 +3788,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 2,
@@ -3780,7 +3841,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 3,
@@ -3830,7 +3892,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 4,
@@ -3882,7 +3945,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": true,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 5,
@@ -3934,7 +3998,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 6,
@@ -3987,7 +4052,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 7,
@@ -4041,7 +4107,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 8,
@@ -4093,7 +4160,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 9,
@@ -4145,7 +4213,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 10,
@@ -4195,7 +4264,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 11,
@@ -4245,7 +4315,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 12,
@@ -4295,7 +4366,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 13,
@@ -4348,7 +4420,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 14,
@@ -4402,7 +4475,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           }
         ],
         "scratched": [],
@@ -4650,7 +4724,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 11,
@@ -4700,7 +4775,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 12,
@@ -4750,7 +4826,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 3,
@@ -4800,7 +4877,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 5,
@@ -4852,7 +4930,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 2,
@@ -4904,7 +4983,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 13,
@@ -4957,7 +5037,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 4,
@@ -5009,7 +5090,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": true,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 1,
@@ -5059,7 +5141,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 9,
@@ -5111,7 +5194,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 8,
@@ -5163,7 +5247,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 7,
@@ -5217,7 +5302,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 10,
@@ -5267,7 +5353,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 14,
@@ -5321,7 +5408,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           }
         ],
         "ranked_v9": [
@@ -5376,7 +5464,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 11,
@@ -5426,7 +5515,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 12,
@@ -5476,7 +5566,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 3,
@@ -5526,7 +5617,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 5,
@@ -5578,7 +5670,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 2,
@@ -5630,7 +5723,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 13,
@@ -5683,7 +5777,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 4,
@@ -5735,7 +5830,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": true,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 1,
@@ -5785,7 +5881,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 9,
@@ -5837,7 +5934,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 8,
@@ -5889,7 +5987,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 7,
@@ -5943,7 +6042,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 10,
@@ -5993,7 +6093,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 14,
@@ -6047,7 +6148,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           }
         ],
         "pair_analytics": [
@@ -7660,7 +7762,28 @@ window.GWM_LATEST_BUNDLE = {
           "gap12_pp": 16.41,
           "top3_pct": 57.79
         },
-        "is_completed": false
+        "is_completed": true,
+        "gql_status": "OFFICIAL",
+        "top3_finishers": [
+          {
+            "pos": 1,
+            "no": 3,
+            "name": "我最好",
+            "dead_heat": false
+          },
+          {
+            "pos": 2,
+            "no": 2,
+            "name": "光輝歲月",
+            "dead_heat": false
+          },
+          {
+            "pos": 3,
+            "no": 12,
+            "name": "怪獸叉燒",
+            "dead_heat": false
+          }
+        ]
       },
       {
         "race_no": 3,
@@ -7727,7 +7850,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 2,
@@ -7781,7 +7905,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": true,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 3,
@@ -7832,7 +7957,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 4,
@@ -7882,7 +8008,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 5,
@@ -7934,7 +8061,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 6,
@@ -7985,7 +8113,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": true,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 7,
@@ -8035,7 +8164,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 8,
@@ -8088,7 +8218,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           }
         ],
         "scratched": [],
@@ -8211,7 +8342,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": true,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 8,
@@ -8264,7 +8396,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 3,
@@ -8315,7 +8448,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 4,
@@ -8365,7 +8499,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 1,
@@ -8419,7 +8554,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 5,
@@ -8471,7 +8607,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 6,
@@ -8522,7 +8659,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": true,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 7,
@@ -8572,7 +8710,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           }
         ],
         "ranked_v9": [
@@ -8628,7 +8767,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": true,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 8,
@@ -8681,7 +8821,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 3,
@@ -8732,7 +8873,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 4,
@@ -8782,7 +8924,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 1,
@@ -8836,7 +8979,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 5,
@@ -8888,7 +9032,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 6,
@@ -8939,7 +9084,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": true,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 7,
@@ -8989,7 +9135,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           }
         ],
         "pair_analytics": [
@@ -9657,7 +9804,28 @@ window.GWM_LATEST_BUNDLE = {
           "gap12_pp": 25.86,
           "top3_pct": 76.87
         },
-        "is_completed": false
+        "is_completed": true,
+        "gql_status": "OFFICIAL",
+        "top3_finishers": [
+          {
+            "pos": 1,
+            "no": 3,
+            "name": "勇謀神駒",
+            "dead_heat": false
+          },
+          {
+            "pos": 2,
+            "no": 2,
+            "name": "紫荊傳令",
+            "dead_heat": false
+          },
+          {
+            "pos": 3,
+            "no": 8,
+            "name": "昭易搵",
+            "dead_heat": false
+          }
+        ]
       },
       {
         "race_no": 4,
@@ -9724,7 +9892,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 2,
@@ -9774,7 +9943,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 3,
@@ -9824,7 +9994,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 4,
@@ -9876,7 +10047,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 5,
@@ -9926,7 +10098,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 6,
@@ -9979,7 +10152,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": true,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 7,
@@ -10031,7 +10205,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 8,
@@ -10085,7 +10260,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 9,
@@ -10138,7 +10314,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 10,
@@ -10190,7 +10367,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 11,
@@ -10243,7 +10421,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           },
           {
             "no": 12,
@@ -10295,7 +10474,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 13,
@@ -10345,7 +10525,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 14,
@@ -10398,7 +10579,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           }
         ],
         "scratched": [],
@@ -10647,7 +10829,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 4,
@@ -10699,7 +10882,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 13,
@@ -10749,7 +10933,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 2,
@@ -10799,7 +10984,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 3,
@@ -10849,7 +11035,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 7,
@@ -10901,7 +11088,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 12,
@@ -10953,7 +11141,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 10,
@@ -11005,7 +11194,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 6,
@@ -11058,7 +11248,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": true,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 9,
@@ -11111,7 +11302,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 8,
@@ -11165,7 +11357,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 14,
@@ -11218,7 +11411,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 5,
@@ -11268,7 +11462,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 11,
@@ -11321,7 +11516,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           }
         ],
         "ranked_v9": [
@@ -11377,7 +11573,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 4,
@@ -11429,7 +11626,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 13,
@@ -11479,7 +11677,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 2,
@@ -11529,7 +11728,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 3,
@@ -11579,7 +11779,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 7,
@@ -11631,7 +11832,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 12,
@@ -11683,7 +11885,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 10,
@@ -11735,7 +11938,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 6,
@@ -11788,7 +11992,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": true,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 9,
@@ -11841,7 +12046,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 8,
@@ -11895,7 +12101,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 14,
@@ -11948,7 +12155,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 5,
@@ -11998,7 +12206,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 11,
@@ -12051,7 +12260,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           }
         ],
         "pair_analytics": [
@@ -13663,7 +13873,28 @@ window.GWM_LATEST_BUNDLE = {
           "gap12_pp": 7.48,
           "top3_pct": 57.19
         },
-        "is_completed": false
+        "is_completed": true,
+        "gql_status": "OFFICIAL",
+        "top3_finishers": [
+          {
+            "pos": 1,
+            "no": 7,
+            "name": "喜駿昇星",
+            "dead_heat": false
+          },
+          {
+            "pos": 2,
+            "no": 1,
+            "name": "超加加",
+            "dead_heat": false
+          },
+          {
+            "pos": 3,
+            "no": 13,
+            "name": "林寶精神",
+            "dead_heat": false
+          }
+        ]
       },
       {
         "race_no": 5,
@@ -13726,7 +13957,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 2,
@@ -13776,7 +14008,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 3,
@@ -13822,7 +14055,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 4,
@@ -13868,7 +14102,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 5,
@@ -13917,7 +14152,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 6,
@@ -13963,7 +14199,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 7,
@@ -14012,7 +14249,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 8,
@@ -14061,7 +14299,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 9,
@@ -14111,7 +14350,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 10,
@@ -14161,7 +14401,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 11,
@@ -14212,7 +14453,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 12,
@@ -14263,7 +14505,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 13,
@@ -14317,7 +14560,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           },
           {
             "no": 14,
@@ -14369,7 +14613,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           }
         ],
         "scratched": [],
@@ -14615,7 +14860,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 4,
@@ -14661,7 +14907,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 2,
@@ -14711,7 +14958,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 1,
@@ -14761,7 +15009,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 14,
@@ -14813,7 +15062,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 3,
@@ -14859,7 +15109,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 9,
@@ -14909,7 +15160,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 5,
@@ -14958,7 +15210,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 6,
@@ -15004,7 +15257,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 7,
@@ -15053,7 +15307,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 10,
@@ -15103,7 +15358,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 13,
@@ -15157,7 +15413,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           },
           {
             "no": 11,
@@ -15208,7 +15465,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 8,
@@ -15257,7 +15515,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           }
         ],
         "ranked_v9": [
@@ -15305,7 +15564,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 12,
@@ -15356,7 +15616,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 2,
@@ -15406,7 +15667,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 3,
@@ -15452,7 +15714,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 14,
@@ -15504,7 +15767,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 1,
@@ -15554,7 +15818,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 9,
@@ -15604,7 +15869,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 5,
@@ -15653,7 +15919,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 6,
@@ -15699,7 +15966,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 7,
@@ -15748,7 +16016,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 10,
@@ -15798,7 +16067,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 13,
@@ -15852,7 +16122,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           },
           {
             "no": 11,
@@ -15903,7 +16174,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 8,
@@ -15952,7 +16224,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           }
         ],
         "pair_analytics": [
@@ -17564,7 +17837,28 @@ window.GWM_LATEST_BUNDLE = {
           "gap12_pp": 1.17,
           "top3_pct": 45.73
         },
-        "is_completed": false
+        "is_completed": true,
+        "gql_status": "OFFICIAL",
+        "top3_finishers": [
+          {
+            "pos": 1,
+            "no": 14,
+            "name": "神箭",
+            "dead_heat": false
+          },
+          {
+            "pos": 2,
+            "no": 4,
+            "name": "錶之萬里",
+            "dead_heat": false
+          },
+          {
+            "pos": 3,
+            "no": 9,
+            "name": "王者無雙",
+            "dead_heat": false
+          }
+        ]
       },
       {
         "race_no": 6,
@@ -17629,7 +17923,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 2,
@@ -17682,7 +17977,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 3,
@@ -17732,7 +18028,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 4,
@@ -17784,7 +18081,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 5,
@@ -17830,7 +18128,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 6,
@@ -17879,7 +18178,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 7,
@@ -17925,7 +18225,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 8,
@@ -17974,7 +18275,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           },
           {
             "no": 9,
@@ -18020,7 +18322,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 10,
@@ -18069,7 +18372,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 11,
@@ -18118,7 +18422,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 12,
@@ -18171,7 +18476,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 13,
@@ -18221,7 +18527,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 14,
@@ -18273,7 +18580,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           }
         ],
         "scratched": [],
@@ -18520,7 +18828,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 7,
@@ -18566,7 +18875,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 6,
@@ -18615,7 +18925,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 10,
@@ -18664,7 +18975,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 14,
@@ -18716,7 +19028,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 12,
@@ -18769,7 +19082,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 3,
@@ -18819,7 +19133,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 4,
@@ -18871,7 +19186,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 11,
@@ -18920,7 +19236,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 9,
@@ -18966,7 +19283,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 8,
@@ -19015,7 +19333,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           },
           {
             "no": 2,
@@ -19068,7 +19387,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 5,
@@ -19114,7 +19434,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 13,
@@ -19164,7 +19485,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           }
         ],
         "ranked_v9": [
@@ -19218,7 +19540,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 7,
@@ -19264,7 +19587,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 6,
@@ -19313,7 +19637,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 10,
@@ -19362,7 +19687,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 14,
@@ -19414,7 +19740,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 12,
@@ -19467,7 +19794,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 3,
@@ -19517,7 +19845,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 4,
@@ -19569,7 +19898,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 11,
@@ -19618,7 +19948,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 8,
@@ -19667,7 +19998,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           },
           {
             "no": 9,
@@ -19713,7 +20045,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 2,
@@ -19766,7 +20099,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 5,
@@ -19812,7 +20146,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 13,
@@ -19862,7 +20197,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           }
         ],
         "pair_analytics": [
@@ -21475,7 +21811,28 @@ window.GWM_LATEST_BUNDLE = {
           "gap12_pp": 8.84,
           "top3_pct": 57.45
         },
-        "is_completed": false
+        "is_completed": true,
+        "gql_status": "OFFICIAL",
+        "top3_finishers": [
+          {
+            "pos": 1,
+            "no": 1,
+            "name": "八玲瓏",
+            "dead_heat": false
+          },
+          {
+            "pos": 2,
+            "no": 7,
+            "name": "太康銘耀",
+            "dead_heat": false
+          },
+          {
+            "pos": 3,
+            "no": 6,
+            "name": "非凡節拍",
+            "dead_heat": false
+          }
+        ]
       },
       {
         "race_no": 7,
@@ -21540,7 +21897,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 2,
@@ -21593,7 +21951,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 3,
@@ -21645,7 +22004,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 4,
@@ -21695,7 +22055,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 5,
@@ -21749,7 +22110,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 6,
@@ -21798,7 +22160,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 7,
@@ -21851,7 +22214,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 8,
@@ -21903,7 +22267,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 9,
@@ -21955,7 +22320,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 10,
@@ -22005,7 +22371,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 11,
@@ -22055,7 +22422,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 12,
@@ -22107,7 +22475,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 13,
@@ -22159,7 +22528,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           }
         ],
         "scratched": [],
@@ -22381,7 +22751,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 2,
@@ -22434,7 +22805,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 5,
@@ -22488,7 +22860,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 11,
@@ -22538,7 +22911,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 13,
@@ -22590,7 +22964,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 10,
@@ -22640,7 +23015,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 1,
@@ -22692,7 +23068,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 12,
@@ -22744,7 +23121,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 6,
@@ -22793,7 +23171,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 3,
@@ -22845,7 +23224,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 9,
@@ -22897,7 +23277,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 8,
@@ -22949,7 +23330,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 4,
@@ -22999,7 +23381,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           }
         ],
         "ranked_v9": [
@@ -23054,7 +23437,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 2,
@@ -23107,7 +23491,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 5,
@@ -23161,7 +23546,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 11,
@@ -23211,7 +23597,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 10,
@@ -23261,7 +23648,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 1,
@@ -23313,7 +23701,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 13,
@@ -23365,7 +23754,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 12,
@@ -23417,7 +23807,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 6,
@@ -23466,7 +23857,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 3,
@@ -23518,7 +23910,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 9,
@@ -23570,7 +23963,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 8,
@@ -23622,7 +24016,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 4,
@@ -23672,7 +24067,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           }
         ],
         "pair_analytics": [
@@ -25089,7 +25485,28 @@ window.GWM_LATEST_BUNDLE = {
           "gap12_pp": 3.72,
           "top3_pct": 38.17
         },
-        "is_completed": false
+        "is_completed": true,
+        "gql_status": "OFFICIAL",
+        "top3_finishers": [
+          {
+            "pos": 1,
+            "no": 9,
+            "name": "榮利雙收",
+            "dead_heat": false
+          },
+          {
+            "pos": 2,
+            "no": 10,
+            "name": "暴風之子",
+            "dead_heat": false
+          },
+          {
+            "pos": 3,
+            "no": 5,
+            "name": "泰坦",
+            "dead_heat": false
+          }
+        ]
       },
       {
         "race_no": 8,
@@ -25154,7 +25571,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 2,
@@ -25206,7 +25624,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 3,
@@ -25256,7 +25675,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 4,
@@ -25302,7 +25722,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 5,
@@ -25355,7 +25776,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 6,
@@ -25401,7 +25823,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 7,
@@ -25447,7 +25870,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 8,
@@ -25493,7 +25917,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 9,
@@ -25545,7 +25970,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 10,
@@ -25591,7 +26017,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 11,
@@ -25637,7 +26064,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 12,
@@ -25687,7 +26115,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 13,
@@ -25741,7 +26170,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 14,
@@ -25791,7 +26221,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           }
         ],
         "scratched": [],
@@ -26032,7 +26463,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 5,
@@ -26085,7 +26517,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 1,
@@ -26137,7 +26570,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 14,
@@ -26187,7 +26621,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           },
           {
             "no": 2,
@@ -26239,7 +26674,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 9,
@@ -26291,7 +26727,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 7,
@@ -26337,7 +26774,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 3,
@@ -26387,7 +26825,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 12,
@@ -26437,7 +26876,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 10,
@@ -26483,7 +26923,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 11,
@@ -26529,7 +26970,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 13,
@@ -26583,7 +27025,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 6,
@@ -26629,7 +27072,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 8,
@@ -26675,7 +27119,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           }
         ],
         "ranked_v9": [
@@ -26723,7 +27168,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 1,
@@ -26775,7 +27221,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 5,
@@ -26828,7 +27275,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 2,
@@ -26880,7 +27328,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 14,
@@ -26930,7 +27379,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           },
           {
             "no": 9,
@@ -26982,7 +27432,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 7,
@@ -27028,7 +27479,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 3,
@@ -27078,7 +27530,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 12,
@@ -27128,7 +27581,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 13,
@@ -27182,7 +27636,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 10,
@@ -27228,7 +27683,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 11,
@@ -27274,7 +27730,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 6,
@@ -27320,7 +27777,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 8,
@@ -27366,7 +27824,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           }
         ],
         "pair_analytics": [
@@ -28976,7 +29435,28 @@ window.GWM_LATEST_BUNDLE = {
           "gap12_pp": 7.8,
           "top3_pct": 50.1
         },
-        "is_completed": false
+        "is_completed": true,
+        "gql_status": "OFFICIAL",
+        "top3_finishers": [
+          {
+            "pos": 1,
+            "no": 3,
+            "name": "領創優勢",
+            "dead_heat": false
+          },
+          {
+            "pos": 2,
+            "no": 11,
+            "name": "青春飛馳",
+            "dead_heat": false
+          },
+          {
+            "pos": 3,
+            "no": 4,
+            "name": "阿米之光",
+            "dead_heat": false
+          }
+        ]
       },
       {
         "race_no": 9,
@@ -29039,7 +29519,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 2,
@@ -29091,7 +29572,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 3,
@@ -29141,7 +29623,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 4,
@@ -29191,7 +29674,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 5,
@@ -29240,7 +29724,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 6,
@@ -29289,7 +29774,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 7,
@@ -29343,7 +29829,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 8,
@@ -29397,7 +29884,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           },
           {
             "no": 9,
@@ -29449,7 +29937,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 10,
@@ -29499,7 +29988,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 11,
@@ -29549,7 +30039,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 12,
@@ -29601,7 +30092,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 13,
@@ -29651,7 +30143,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 14,
@@ -29703,7 +30196,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           }
         ],
         "scratched": [],
@@ -29947,7 +30441,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 3,
@@ -29997,7 +30492,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 1,
@@ -30047,7 +30543,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 13,
@@ -30097,7 +30594,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 9,
@@ -30149,7 +30647,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 2,
@@ -30201,7 +30700,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 14,
@@ -30253,7 +30753,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 11,
@@ -30303,7 +30804,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 4,
@@ -30353,7 +30855,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 8,
@@ -30407,7 +30910,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           },
           {
             "no": 10,
@@ -30457,7 +30961,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 12,
@@ -30509,7 +31014,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 7,
@@ -30563,7 +31069,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 6,
@@ -30612,7 +31119,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           }
         ],
         "ranked_v9": [
@@ -30663,7 +31171,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 3,
@@ -30713,7 +31222,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 1,
@@ -30763,7 +31273,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 13,
@@ -30813,7 +31324,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 9,
@@ -30865,7 +31377,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 2,
@@ -30917,7 +31430,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 14,
@@ -30969,7 +31483,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 11,
@@ -31019,7 +31534,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 4,
@@ -31069,7 +31585,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 8,
@@ -31123,7 +31640,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           },
           {
             "no": 10,
@@ -31173,7 +31691,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 12,
@@ -31225,7 +31744,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 7,
@@ -31279,7 +31799,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 6,
@@ -31328,7 +31849,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           }
         ],
         "pair_analytics": [
@@ -32941,7 +33463,28 @@ window.GWM_LATEST_BUNDLE = {
           "gap12_pp": 11.59,
           "top3_pct": 57.39
         },
-        "is_completed": false
+        "is_completed": true,
+        "gql_status": "OFFICIAL",
+        "top3_finishers": [
+          {
+            "pos": 1,
+            "no": 2,
+            "name": "彪形勇將",
+            "dead_heat": false
+          },
+          {
+            "pos": 2,
+            "no": 5,
+            "name": "牽旺富星",
+            "dead_heat": false
+          },
+          {
+            "pos": 3,
+            "no": 14,
+            "name": "準希望",
+            "dead_heat": false
+          }
+        ]
       },
       {
         "race_no": 10,
@@ -33003,7 +33546,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 2,
@@ -33058,7 +33602,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 3,
@@ -33107,7 +33652,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 4,
@@ -33159,7 +33705,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 5,
@@ -33208,7 +33755,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 6,
@@ -33254,7 +33802,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 7,
@@ -33305,7 +33854,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           },
           {
             "no": 8,
@@ -33354,7 +33904,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 9,
@@ -33407,7 +33958,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 10,
@@ -33453,7 +34005,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 11,
@@ -33499,7 +34052,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           },
           {
             "no": 12,
@@ -33545,7 +34099,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 13,
@@ -33595,7 +34150,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 14,
@@ -33641,7 +34197,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           }
         ],
         "scratched": [],
@@ -33885,7 +34442,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 5,
@@ -33934,7 +34492,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 13,
@@ -33984,7 +34543,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 4,
@@ -34036,7 +34596,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 3,
@@ -34085,7 +34646,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 9,
@@ -34138,7 +34700,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 10,
@@ -34184,7 +34747,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 6,
@@ -34230,7 +34794,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 14,
@@ -34276,7 +34841,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 12,
@@ -34322,7 +34888,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 2,
@@ -34377,7 +34944,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 11,
@@ -34423,7 +34991,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           },
           {
             "no": 8,
@@ -34472,7 +35041,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 7,
@@ -34523,7 +35093,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           }
         ],
         "ranked_v9": [
@@ -34574,7 +35145,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 9
           },
           {
             "no": 5,
@@ -34623,7 +35195,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 11
           },
           {
             "no": 13,
@@ -34673,7 +35246,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 13
           },
           {
             "no": 4,
@@ -34725,7 +35299,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 1
           },
           {
             "no": 3,
@@ -34774,7 +35349,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 5
           },
           {
             "no": 9,
@@ -34827,7 +35403,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 6
           },
           {
             "no": 10,
@@ -34873,7 +35450,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 7
           },
           {
             "no": 6,
@@ -34919,7 +35497,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 10
           },
           {
             "no": 14,
@@ -34965,7 +35544,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 2
           },
           {
             "no": 2,
@@ -35020,7 +35600,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 4
           },
           {
             "no": 12,
@@ -35066,7 +35647,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 12
           },
           {
             "no": 11,
@@ -35112,7 +35694,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 14
           },
           {
             "no": 8,
@@ -35161,7 +35744,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 8
           },
           {
             "no": 7,
@@ -35212,7 +35796,8 @@ window.GWM_LATEST_BUNDLE = {
             "pla_change_pct": 0.0,
             "is_drifter": false,
             "is_whale_place": false,
-            "is_reverse_place_overlay": false
+            "is_reverse_place_overlay": false,
+            "final_pos": 3
           }
         ],
         "pair_analytics": [
@@ -36824,7 +37409,28 @@ window.GWM_LATEST_BUNDLE = {
           "gap12_pp": 8.68,
           "top3_pct": 56.44
         },
-        "is_completed": false
+        "is_completed": true,
+        "gql_status": "OFFICIAL",
+        "top3_finishers": [
+          {
+            "pos": 1,
+            "no": 4,
+            "name": "開心指數",
+            "dead_heat": false
+          },
+          {
+            "pos": 2,
+            "no": 14,
+            "name": "客家福星",
+            "dead_heat": false
+          },
+          {
+            "pos": 3,
+            "no": 7,
+            "name": "睿明途嘉",
+            "dead_heat": false
+          }
+        ]
       }
     ]
   },
@@ -37320,11 +37926,11 @@ window.GWM_LATEST_BUNDLE = {
   },
   "ledger": {
     "algo": "gerri_win_money_v10",
-    "updated_at": "2026-12-24T11:45:13+08:00",
-    "cum_stake": 500.0,
-    "cum_return": 278.0,
-    "cum_pnl": -222.0,
-    "cum_roi_pct": -44.4,
+    "updated_at": "2026-12-26T22:26:10+08:00",
+    "cum_stake": 1000.0,
+    "cum_return": 1485.0,
+    "cum_pnl": 485.0,
+    "cum_roi_pct": 48.5,
     "days": [
       {
         "racedate": "2026-12-23",
@@ -37333,380 +37939,242 @@ window.GWM_LATEST_BUNDLE = {
         "return": 278.0,
         "pnl": -222.0,
         "roi_pct": -44.4
+      },
+      {
+        "racedate": "2026-12-26",
+        "venue": "ST",
+        "stake": 500.0,
+        "return": 1207.0,
+        "pnl": 707.0,
+        "roi_pct": 141.4
       }
     ]
   },
   "post_race_review": {
-    "reviewed_at": "2026-12-24T11:45:29+08:00",
-    "racedate": "2026-12-23",
-    "venue": "HV",
-    "venue_name": "跑馬地",
-    "total_races": 9,
+    "reviewed_at": "2026-12-26T22:26:28+08:00",
+    "racedate": "2026-12-26",
+    "venue": "ST",
+    "venue_name": "沙田",
+    "total_races": 10,
     "actual_settled": {
-      "racedate": "2026-12-23",
-      "venue": "HV",
+      "racedate": "2026-12-26",
+      "venue": "ST",
       "algo": "gerri_win_money_v10",
-      "settled_at": "2026-12-24T11:45:13+08:00",
+      "settled_at": "2026-12-26T22:26:10+08:00",
       "stake": 500.0,
-      "return": 278.0,
-      "pnl": -222.0,
-      "roi_pct": -44.4,
+      "return": 1207.0,
+      "pnl": 707.0,
+      "roi_pct": 141.4,
       "tickets": [
         {
-          "race_no": 2,
-          "post_time": "19:10",
-          "bet_type": "連贏",
-          "horses": [
-            "1 北斗福星",
-            "6 加州熱浪"
-          ],
-          "combo": "1 北斗福星＋6 加州熱浪",
-          "stake": 50,
-          "mkt_odds": 10.0,
-          "fair_odds": 9.6,
-          "ev_pct": 3.9,
-          "reason": "clear 低磨損連贏主軸 (gap 10.68pp)",
-          "div_per_10": 0.0,
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 2,
-          "post_time": "19:10",
+          "race_no": 3,
+          "post_time": "13:30",
           "bet_type": "位置Q",
           "horses": [
-            "1 北斗福星",
-            "6 加州熱浪"
+            "2 紫荊傳令",
+            "8 昭易搵"
           ],
-          "combo": "1 北斗福星＋6 加州熱浪",
-          "stake": 50,
-          "mkt_odds": 4.2,
-          "fair_odds": 3.9,
-          "ev_pct": 8.0,
-          "reason": "clear 位置Q高命中鎖利",
-          "div_per_10": 0.0,
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 2,
-          "post_time": "19:10",
-          "bet_type": "位置",
-          "horses": [
-            "6 加州熱浪"
-          ],
-          "combo": "6 加州熱浪",
-          "stake": 20,
-          "mkt_odds": 2.0,
-          "fair_odds": 2.17,
-          "ev_pct": -8.0,
-          "reason": "優選值博位置",
-          "div_per_10": 0.0,
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 4,
-          "post_time": "20:10",
-          "bet_type": "連贏",
-          "horses": [
-            "9 天寶威威",
-            "12 快樂共濟"
-          ],
-          "combo": "9 天寶威威＋12 快樂共濟",
-          "stake": 30,
-          "mkt_odds": 5.6,
-          "fair_odds": 6.3,
-          "ev_pct": -11.0,
-          "reason": "clear 主推低水轉連贏核心 (39.08%+15.17%)",
-          "div_per_10": 0.0,
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 4,
-          "post_time": "20:10",
-          "bet_type": "位置Q",
-          "horses": [
-            "9 天寶威威",
-            "12 快樂共濟"
-          ],
-          "combo": "9 天寶威威＋12 快樂共濟",
-          "stake": 30,
-          "mkt_odds": 2.6,
-          "fair_odds": 2.8,
-          "ev_pct": -5.8,
-          "reason": "位置Q雙重三甲保險（防一冠一季全失）",
-          "div_per_10": 0.0,
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 4,
-          "post_time": "20:10",
-          "bet_type": "位置",
-          "horses": [
-            "12 快樂共濟"
-          ],
-          "combo": "12 快樂共濟",
-          "stake": 10,
+          "combo": "2 紫荊傳令＋8 昭易搵",
+          "stake": 110,
           "mkt_odds": 1.8,
-          "fair_odds": 2.05,
-          "ev_pct": -12.3,
-          "reason": "Soft-cover 次選高水位置封頂",
-          "div_per_10": 0.0,
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 4,
-          "post_time": "20:10",
-          "bet_type": "三重彩",
-          "horses": [
-            "9 天寶威威",
-            "12 快樂共濟",
-            "11 朗日雪峰",
-            "6 醒先生"
-          ],
-          "combo": "膽 9 天寶威威 拖 12,11,6（6注×$6）",
-          "stake": 36,
-          "unit_stake": 6,
-          "banker_no": 9,
-          "leg_nos": [
-            12,
-            11,
-            6
-          ],
-          "mkt_odds": null,
-          "fair_odds": null,
-          "ev_pct": null,
-          "reason": "🔥 超強單膽 (39.08%) 1膽拖3腳靈活玩",
-          "div_per_10": 0.0,
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 4,
-          "post_time": "20:10",
-          "bet_type": "四重彩",
-          "horses": [
-            "9 天寶威威",
-            "12 快樂共濟",
-            "11 朗日雪峰",
-            "6 醒先生",
-            "1 首飾悟空"
-          ],
-          "combo": "膽 9 天寶威威 拖 12,11,6,1（24注×$1）",
-          "stake": 24,
-          "unit_stake": 1,
-          "banker_no": 9,
-          "leg_nos": [
-            12,
-            11,
-            6,
-            1
-          ],
-          "mkt_odds": null,
-          "fair_odds": null,
-          "ev_pct": null,
-          "reason": "🎰 滿 $24 啟用馬會 $1 四重彩刀仔鋸大樹",
-          "div_per_10": 0.0,
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 7,
-          "post_time": "21:45",
-          "bet_type": "位置Q",
-          "horses": [
-            "10 明德輝煌",
-            "7 烈焰光芒"
-          ],
-          "combo": "10 明德輝煌＋7 烈焰光芒",
-          "stake": 40,
-          "mkt_odds": 3.2,
-          "fair_odds": 2.6,
-          "ev_pct": 23.0,
-          "reason": "moderate 雙強位置Q核心",
-          "div_per_10": 32.5,
-          "return": 130.0,
+          "fair_odds": 1.8,
+          "ev_pct": 1.3,
+          "reason": "🐋 大戶位置膽 #2 (歷史入圍40.7%) 配首選",
+          "div_per_10": 18.0,
+          "return": 198.0,
           "hit": true
         },
         {
-          "race_no": 7,
-          "post_time": "21:45",
+          "race_no": 3,
+          "post_time": "13:30",
+          "bet_type": "位置Q",
+          "horses": [
+            "2 紫荊傳令",
+            "3 勇謀神駒"
+          ],
+          "combo": "2 紫荊傳令＋3 勇謀神駒",
+          "stake": 20,
+          "mkt_odds": 2.2,
+          "fair_odds": 2.4,
+          "ev_pct": -8.7,
+          "reason": "🐋 大戶位置膽拖第三強防冷",
+          "div_per_10": 22.5,
+          "return": 45.0,
+          "hit": true
+        },
+        {
+          "race_no": 3,
+          "post_time": "13:30",
           "bet_type": "連贏",
           "horses": [
-            "10 明德輝煌",
-            "7 烈焰光芒"
+            "8 昭易搵",
+            "2 紫荊傳令"
           ],
-          "combo": "10 明德輝煌＋7 烈焰光芒",
+          "combo": "8 昭易搵＋2 紫荊傳令",
           "stake": 20,
-          "mkt_odds": 7.4,
-          "fair_odds": 6.1,
-          "ev_pct": 21.3,
-          "reason": "moderate 連贏增值",
+          "mkt_odds": 3.6,
+          "fair_odds": 3.6,
+          "ev_pct": 0.4,
+          "reason": "低磨損連贏進攻",
           "div_per_10": 0.0,
           "return": 0.0,
           "hit": false
         },
         {
-          "race_no": 7,
-          "post_time": "21:45",
-          "bet_type": "位置Q",
-          "horses": [
-            "10 明德輝煌",
-            "8 喵喵怪"
-          ],
-          "combo": "10 明德輝煌＋8 喵喵怪",
-          "stake": 20,
-          "mkt_odds": 3.1,
-          "fair_odds": 3.1,
-          "ev_pct": 0.3,
-          "reason": "主推拖第三強防冷腳",
-          "div_per_10": 31.5,
-          "return": 63.0,
-          "hit": true
-        },
-        {
-          "race_no": 7,
-          "post_time": "21:45",
-          "bet_type": "位置",
-          "horses": [
-            "10 明德輝煌"
-          ],
-          "combo": "10 明德輝煌",
-          "stake": 20,
-          "mkt_odds": 1.4,
-          "fair_odds": 1.49,
-          "ev_pct": -6.3,
-          "reason": "穩健單位置護航",
-          "div_per_10": 14.5,
-          "return": 29.0,
-          "hit": true
-        },
-        {
-          "race_no": 9,
-          "post_time": "22:50",
+          "race_no": 4,
+          "post_time": "14:00",
           "bet_type": "獨贏",
           "horses": [
-            "5 幸運派彩"
+            "1 超加加"
           ],
-          "combo": "5 幸運派彩",
+          "combo": "1 超加加",
           "stake": 20,
-          "mkt_odds": 3.0,
-          "fair_odds": 3.03,
-          "ev_pct": -0.8,
-          "reason": "強結構/正溢價首選 (33.05%)",
-          "div_per_10": 28.0,
-          "return": 56.0,
-          "hit": true
+          "mkt_odds": 3.8,
+          "fair_odds": 3.59,
+          "ev_pct": 5.7,
+          "reason": "強結構/正溢價首選 (27.82%)",
+          "div_per_10": 0.0,
+          "return": 0.0,
+          "hit": false
         },
         {
-          "race_no": 9,
-          "post_time": "22:50",
+          "race_no": 4,
+          "post_time": "14:00",
           "bet_type": "連贏",
           "horses": [
-            "5 幸運派彩",
-            "12 盈好威楓"
+            "1 超加加",
+            "4 喜豐年"
           ],
-          "combo": "5 幸運派彩＋12 盈好威楓",
-          "stake": 40,
-          "mkt_odds": 5.8,
-          "fair_odds": 6.8,
-          "ev_pct": -15.3,
+          "combo": "1 超加加＋4 喜豐年",
+          "stake": 60,
+          "mkt_odds": 10.0,
+          "fair_odds": 8.6,
+          "ev_pct": 16.4,
           "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
           "div_per_10": 0.0,
           "return": 0.0,
           "hit": false
         },
         {
-          "race_no": 9,
-          "post_time": "22:50",
+          "race_no": 4,
+          "post_time": "14:00",
           "bet_type": "位置Q",
           "horses": [
-            "5 幸運派彩",
-            "12 盈好威楓"
+            "1 超加加",
+            "4 喜豐年"
           ],
-          "combo": "5 幸運派彩＋12 盈好威楓",
+          "combo": "1 超加加＋4 喜豐年",
           "stake": 20,
-          "mkt_odds": 2.2,
-          "fair_odds": 3.0,
-          "ev_pct": -27.5,
+          "mkt_odds": 4.2,
+          "fair_odds": 3.6,
+          "ev_pct": 17.6,
           "reason": "位置Q三甲保護墊",
           "div_per_10": 0.0,
           "return": 0.0,
           "hit": false
         },
         {
-          "race_no": 9,
-          "post_time": "22:50",
+          "race_no": 4,
+          "post_time": "14:00",
           "bet_type": "位置",
           "horses": [
-            "12 盈好威楓"
+            "1 超加加"
           ],
-          "combo": "12 盈好威楓",
-          "stake": 10,
-          "mkt_odds": 1.9,
-          "fair_odds": 2.0,
-          "ev_pct": -5.0,
-          "reason": "最高值博單位置",
+          "combo": "1 超加加",
+          "stake": 20,
+          "mkt_odds": 1.6,
+          "fair_odds": 1.54,
+          "ev_pct": 3.9,
+          "reason": "正溢價單位置 (EV>=+2%)",
+          "div_per_10": 16.5,
+          "return": 33.0,
+          "hit": true
+        },
+        {
+          "race_no": 6,
+          "post_time": "15:00",
+          "bet_type": "獨贏",
+          "horses": [
+            "1 八玲瓏"
+          ],
+          "combo": "1 八玲瓏",
+          "stake": 20,
+          "mkt_odds": 3.6,
+          "fair_odds": 3.31,
+          "ev_pct": 8.6,
+          "reason": "強結構/正溢價首選 (30.18%)",
+          "div_per_10": 36.0,
+          "return": 72.0,
+          "hit": true
+        },
+        {
+          "race_no": 6,
+          "post_time": "15:00",
+          "bet_type": "連贏",
+          "horses": [
+            "1 八玲瓏",
+            "7 太康銘耀"
+          ],
+          "combo": "1 八玲瓏＋7 太康銘耀",
+          "stake": 80,
+          "mkt_odds": 9.2,
+          "fair_odds": 7.9,
+          "ev_pct": 17.1,
+          "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
+          "div_per_10": 92.0,
+          "return": 736.0,
+          "hit": true
+        },
+        {
+          "race_no": 6,
+          "post_time": "15:00",
+          "bet_type": "位置Q",
+          "horses": [
+            "1 八玲瓏",
+            "7 太康銘耀"
+          ],
+          "combo": "1 八玲瓏＋7 太康銘耀",
+          "stake": 30,
+          "mkt_odds": 4.1,
+          "fair_odds": 3.4,
+          "ev_pct": 21.1,
+          "reason": "位置Q三甲保護墊",
+          "div_per_10": 41.0,
+          "return": 123.0,
+          "hit": true
+        },
+        {
+          "race_no": 9,
+          "post_time": "16:35",
+          "bet_type": "連贏",
+          "horses": [
+            "5 牽旺富星",
+            "3 幸運多彩"
+          ],
+          "combo": "5 牽旺富星＋3 幸運多彩",
+          "stake": 50,
+          "mkt_odds": 9.3,
+          "fair_odds": 10.0,
+          "ev_pct": -6.6,
+          "reason": "clear 低磨損連贏主軸 (gap 11.22pp)",
           "div_per_10": 0.0,
           "return": 0.0,
           "hit": false
         },
         {
           "race_no": 9,
-          "post_time": "22:50",
-          "bet_type": "三重彩",
+          "post_time": "16:35",
+          "bet_type": "位置Q",
           "horses": [
-            "5 幸運派彩",
-            "12 盈好威楓",
-            "4 極光之子",
-            "2 包裝福星"
+            "5 牽旺富星",
+            "3 幸運多彩"
           ],
-          "combo": "膽 5 幸運派彩 拖 12,4,2（6注×$6）",
-          "stake": 36,
-          "unit_stake": 6,
-          "banker_no": 5,
-          "leg_nos": [
-            12,
-            4,
-            2
-          ],
-          "mkt_odds": null,
-          "fair_odds": null,
-          "ev_pct": null,
-          "reason": "🔥 超強單膽 (33.05%) 1膽拖3腳靈活玩",
-          "div_per_10": 0.0,
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 9,
-          "post_time": "22:50",
-          "bet_type": "四重彩",
-          "horses": [
-            "5 幸運派彩",
-            "12 盈好威楓",
-            "4 極光之子",
-            "2 包裝福星",
-            "6 時時勇進"
-          ],
-          "combo": "膽 5 幸運派彩 拖 12,4,2,6（24注×$1）",
-          "stake": 24,
-          "unit_stake": 1,
-          "banker_no": 5,
-          "leg_nos": [
-            12,
-            4,
-            2,
-            6
-          ],
-          "mkt_odds": null,
-          "fair_odds": null,
-          "ev_pct": null,
-          "reason": "🎰 滿 $24 啟用馬會 $1 四重彩刀仔鋸大樹",
+          "combo": "5 牽旺富星＋3 幸運多彩",
+          "stake": 50,
+          "mkt_odds": 4.0,
+          "fair_odds": 4.0,
+          "ev_pct": -1.1,
+          "reason": "clear 位置Q高命中鎖利",
           "div_per_10": 0.0,
           "return": 0.0,
           "hit": false
@@ -37714,349 +38182,348 @@ window.GWM_LATEST_BUNDLE = {
       ]
     },
     "v10_1_simulated_day": {
-      "racedate": "2026-12-23",
+      "racedate": "2026-12-26",
       "season": "2026/27",
       "stake": 500.0,
-      "return": 346.5,
-      "pnl": -153.5,
-      "roi_pct": -30.7,
+      "return": 1207.0,
+      "pnl": 707.0,
+      "roi_pct": 141.4,
       "stake_races": [
-        2,
+        3,
         4,
-        7,
+        6,
         9
       ],
       "tickets": [
         {
-          "race_no": 2,
-          "post_time": "19:10",
-          "bet_type": "連贏",
-          "horses": [
-            "1 北斗福星",
-            "6 加州熱浪"
-          ],
-          "combo": "1 北斗福星＋6 加州熱浪",
-          "stake": 50,
-          "mkt_odds": 10.0,
-          "fair_odds": 9.8,
-          "ev_pct": 1.9,
-          "reason": "clear 低磨損連贏主軸 (gap 11.75pp)",
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 2,
-          "post_time": "19:10",
+          "race_no": 3,
+          "post_time": "13:30",
           "bet_type": "位置Q",
           "horses": [
-            "1 北斗福星",
-            "6 加州熱浪"
+            "2 紫荊傳令",
+            "8 昭易搵"
           ],
-          "combo": "1 北斗福星＋6 加州熱浪",
-          "stake": 50,
-          "mkt_odds": 4.2,
-          "fair_odds": 3.9,
-          "ev_pct": 6.4,
-          "reason": "clear 位置Q高命中鎖利",
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 4,
-          "post_time": "20:10",
-          "bet_type": "連贏",
-          "horses": [
-            "9 天寶威威",
-            "12 快樂共濟"
-          ],
-          "combo": "9 天寶威威＋12 快樂共濟",
-          "stake": 60,
-          "mkt_odds": 5.6,
-          "fair_odds": 5.7,
-          "ev_pct": -1.6,
-          "reason": "clear 主推低水轉連贏核心 (42.6%+14.9%)",
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 4,
-          "post_time": "20:10",
-          "bet_type": "位置Q",
-          "horses": [
-            "9 天寶威威",
-            "12 快樂共濟"
-          ],
-          "combo": "9 天寶威威＋12 快樂共濟",
-          "stake": 70,
-          "mkt_odds": 2.6,
-          "fair_odds": 2.6,
-          "ev_pct": 1.2,
-          "reason": "位置Q雙重三甲保險（防一冠一季全失）",
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 7,
-          "post_time": "21:45",
-          "bet_type": "位置Q",
-          "horses": [
-            "10 明德輝煌",
-            "7 烈焰光芒"
-          ],
-          "combo": "10 明德輝煌＋7 烈焰光芒",
-          "stake": 70,
-          "mkt_odds": 3.2,
-          "fair_odds": 2.5,
-          "ev_pct": 27.4,
-          "reason": "moderate 雙強位置Q核心",
-          "return": 227.5,
+          "combo": "2 紫荊傳令＋8 昭易搵",
+          "stake": 110,
+          "mkt_odds": 1.8,
+          "fair_odds": 1.8,
+          "ev_pct": 1.1,
+          "reason": "🐋 大戶位置膽 #2 (歷史入圍40.7%) 配首選",
+          "return": 198.0,
           "hit": true
         },
         {
-          "race_no": 7,
-          "post_time": "21:45",
-          "bet_type": "連贏",
-          "horses": [
-            "10 明德輝煌",
-            "7 烈焰光芒"
-          ],
-          "combo": "10 明德輝煌＋7 烈焰光芒",
-          "stake": 30,
-          "mkt_odds": 7.4,
-          "fair_odds": 5.8,
-          "ev_pct": 27.2,
-          "reason": "moderate 連贏增值",
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 7,
-          "post_time": "21:45",
+          "race_no": 3,
+          "post_time": "13:30",
           "bet_type": "位置Q",
           "horses": [
-            "10 明德輝煌",
-            "8 喵喵怪"
+            "2 紫荊傳令",
+            "3 勇謀神駒"
           ],
-          "combo": "10 明德輝煌＋8 喵喵怪",
+          "combo": "2 紫荊傳令＋3 勇謀神駒",
           "stake": 20,
-          "mkt_odds": 3.1,
-          "fair_odds": 3.1,
-          "ev_pct": 1.0,
-          "reason": "主推拖第三強防冷腳",
-          "return": 63.0,
+          "mkt_odds": 2.2,
+          "fair_odds": 2.4,
+          "ev_pct": -8.9,
+          "reason": "🐋 大戶位置膽拖第三強防冷",
+          "return": 45.0,
           "hit": true
         },
         {
-          "race_no": 9,
-          "post_time": "22:50",
+          "race_no": 3,
+          "post_time": "13:30",
+          "bet_type": "連贏",
+          "horses": [
+            "8 昭易搵",
+            "2 紫荊傳令"
+          ],
+          "combo": "8 昭易搵＋2 紫荊傳令",
+          "stake": 20,
+          "mkt_odds": 3.6,
+          "fair_odds": 3.6,
+          "ev_pct": 0.2,
+          "reason": "低磨損連贏進攻",
+          "return": 0.0,
+          "hit": false
+        },
+        {
+          "race_no": 4,
+          "post_time": "14:00",
           "bet_type": "獨贏",
           "horses": [
-            "5 幸運派彩"
+            "1 超加加"
           ],
-          "combo": "5 幸運派彩",
+          "combo": "1 超加加",
           "stake": 20,
-          "mkt_odds": 3.0,
-          "fair_odds": 3.04,
-          "ev_pct": -1.3,
-          "reason": "強結構/正溢價首選 (32.89%)",
-          "return": 56.0,
-          "hit": true
+          "mkt_odds": 3.8,
+          "fair_odds": 3.61,
+          "ev_pct": 5.4,
+          "reason": "強結構/正溢價首選 (27.73%)",
+          "return": 0.0,
+          "hit": false
         },
         {
-          "race_no": 9,
-          "post_time": "22:50",
+          "race_no": 4,
+          "post_time": "14:00",
           "bet_type": "連贏",
           "horses": [
-            "5 幸運派彩",
-            "12 盈好威楓"
+            "1 超加加",
+            "4 喜豐年"
           ],
-          "combo": "5 幸運派彩＋12 盈好威楓",
-          "stake": 90,
-          "mkt_odds": 5.8,
-          "fair_odds": 6.9,
-          "ev_pct": -16.2,
+          "combo": "1 超加加＋4 喜豐年",
+          "stake": 60,
+          "mkt_odds": 10.0,
+          "fair_odds": 8.6,
+          "ev_pct": 15.7,
           "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
           "return": 0.0,
           "hit": false
         },
         {
-          "race_no": 9,
-          "post_time": "22:50",
+          "race_no": 4,
+          "post_time": "14:00",
           "bet_type": "位置Q",
           "horses": [
-            "5 幸運派彩",
-            "12 盈好威楓"
+            "1 超加加",
+            "4 喜豐年"
           ],
-          "combo": "5 幸運派彩＋12 盈好威楓",
-          "stake": 40,
-          "mkt_odds": 2.2,
-          "fair_odds": 3.1,
-          "ev_pct": -28.2,
+          "combo": "1 超加加＋4 喜豐年",
+          "stake": 20,
+          "mkt_odds": 4.2,
+          "fair_odds": 3.6,
+          "ev_pct": 17.1,
           "reason": "位置Q三甲保護墊",
+          "return": 0.0,
+          "hit": false
+        },
+        {
+          "race_no": 4,
+          "post_time": "14:00",
+          "bet_type": "位置",
+          "horses": [
+            "1 超加加"
+          ],
+          "combo": "1 超加加",
+          "stake": 20,
+          "mkt_odds": 1.6,
+          "fair_odds": 1.54,
+          "ev_pct": 3.7,
+          "reason": "正溢價單位置 (EV>=+2%)",
+          "return": 33.0,
+          "hit": true
+        },
+        {
+          "race_no": 6,
+          "post_time": "15:00",
+          "bet_type": "獨贏",
+          "horses": [
+            "1 八玲瓏"
+          ],
+          "combo": "1 八玲瓏",
+          "stake": 20,
+          "mkt_odds": 3.6,
+          "fair_odds": 3.33,
+          "ev_pct": 8.2,
+          "reason": "強結構/正溢價首選 (30.05%)",
+          "return": 72.0,
+          "hit": true
+        },
+        {
+          "race_no": 6,
+          "post_time": "15:00",
+          "bet_type": "連贏",
+          "horses": [
+            "1 八玲瓏",
+            "7 太康銘耀"
+          ],
+          "combo": "1 八玲瓏＋7 太康銘耀",
+          "stake": 80,
+          "mkt_odds": 9.2,
+          "fair_odds": 7.9,
+          "ev_pct": 16.1,
+          "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
+          "return": 736.0,
+          "hit": true
+        },
+        {
+          "race_no": 6,
+          "post_time": "15:00",
+          "bet_type": "位置Q",
+          "horses": [
+            "1 八玲瓏",
+            "7 太康銘耀"
+          ],
+          "combo": "1 八玲瓏＋7 太康銘耀",
+          "stake": 30,
+          "mkt_odds": 4.1,
+          "fair_odds": 3.4,
+          "ev_pct": 20.6,
+          "reason": "位置Q三甲保護墊",
+          "return": 123.0,
+          "hit": true
+        },
+        {
+          "race_no": 9,
+          "post_time": "16:35",
+          "bet_type": "連贏",
+          "horses": [
+            "5 牽旺富星",
+            "3 幸運多彩"
+          ],
+          "combo": "5 牽旺富星＋3 幸運多彩",
+          "stake": 50,
+          "mkt_odds": 9.3,
+          "fair_odds": 9.8,
+          "ev_pct": -5.6,
+          "reason": "clear 低磨損連贏主軸 (gap 11.28pp)",
+          "return": 0.0,
+          "hit": false
+        },
+        {
+          "race_no": 9,
+          "post_time": "16:35",
+          "bet_type": "位置Q",
+          "horses": [
+            "5 牽旺富星",
+            "3 幸運多彩"
+          ],
+          "combo": "5 牽旺富星＋3 幸運多彩",
+          "stake": 50,
+          "mkt_odds": 4.0,
+          "fair_odds": 4.0,
+          "ev_pct": -0.2,
+          "reason": "clear 位置Q高命中鎖利",
           "return": 0.0,
           "hit": false
         }
       ]
     },
     "v10_0_simulated_day": {
-      "racedate": "2026-12-23",
+      "racedate": "2026-12-26",
       "season": "2026/27",
       "stake": 500.0,
-      "return": 278.0,
-      "pnl": -222.0,
-      "roi_pct": -44.4,
+      "return": 1509.0,
+      "pnl": 1009.0,
+      "roi_pct": 201.8,
       "stake_races": [
-        2,
+        3,
         4,
-        7,
+        6,
         9
       ],
       "tickets": [
         {
-          "race_no": 2,
-          "post_time": "19:10",
-          "bet_type": "連贏",
-          "horses": [
-            "1 北斗福星",
-            "6 加州熱浪"
-          ],
-          "combo": "1 北斗福星＋6 加州熱浪",
-          "stake": 50,
-          "mkt_odds": 10.0,
-          "fair_odds": 9.6,
-          "ev_pct": 3.9,
-          "reason": "clear 低磨損連贏主軸 (gap 10.68pp)",
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 2,
-          "post_time": "19:10",
+          "race_no": 3,
+          "post_time": "13:30",
           "bet_type": "位置Q",
           "horses": [
-            "1 北斗福星",
-            "6 加州熱浪"
+            "2 紫荊傳令",
+            "8 昭易搵"
           ],
-          "combo": "1 北斗福星＋6 加州熱浪",
-          "stake": 50,
-          "mkt_odds": 4.2,
-          "fair_odds": 3.9,
-          "ev_pct": 8.0,
-          "reason": "clear 位置Q高命中鎖利",
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 2,
-          "post_time": "19:10",
-          "bet_type": "位置",
-          "horses": [
-            "6 加州熱浪"
-          ],
-          "combo": "6 加州熱浪",
-          "stake": 20,
-          "mkt_odds": 2.0,
-          "fair_odds": 2.17,
-          "ev_pct": -8.0,
-          "reason": "正溢價單位置 (EV>=+2%)",
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 4,
-          "post_time": "20:10",
-          "bet_type": "連贏",
-          "horses": [
-            "9 天寶威威",
-            "12 快樂共濟"
-          ],
-          "combo": "9 天寶威威＋12 快樂共濟",
-          "stake": 30,
-          "mkt_odds": 5.6,
-          "fair_odds": 6.2,
-          "ev_pct": -10.4,
-          "reason": "clear 主推低水轉連贏核心 (39.24%+15.2%)",
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 4,
-          "post_time": "20:10",
-          "bet_type": "位置Q",
-          "horses": [
-            "9 天寶威威",
-            "12 快樂共濟"
-          ],
-          "combo": "9 天寶威威＋12 快樂共濟",
-          "stake": 30,
-          "mkt_odds": 2.6,
-          "fair_odds": 2.7,
-          "ev_pct": -5.2,
-          "reason": "位置Q雙重三甲保險（防一冠一季全失）",
-          "return": 0.0,
-          "hit": false
-        },
-        {
-          "race_no": 4,
-          "post_time": "20:10",
-          "bet_type": "位置",
-          "horses": [
-            "12 快樂共濟"
-          ],
-          "combo": "12 快樂共濟",
-          "stake": 10,
+          "combo": "2 紫荊傳令＋8 昭易搵",
+          "stake": 40,
           "mkt_odds": 1.8,
-          "fair_odds": 2.05,
-          "ev_pct": -12.0,
-          "reason": "Soft-cover 次選正溢價位置",
+          "fair_odds": 1.8,
+          "ev_pct": 1.1,
+          "reason": "🐋 大戶位置膽 #2 (歷史入圍40.7%) 配首選",
+          "return": 72.0,
+          "hit": true
+        },
+        {
+          "race_no": 3,
+          "post_time": "13:30",
+          "bet_type": "位置Q",
+          "horses": [
+            "2 紫荊傳令",
+            "3 勇謀神駒"
+          ],
+          "combo": "2 紫荊傳令＋3 勇謀神駒",
+          "stake": 10,
+          "mkt_odds": 2.2,
+          "fair_odds": 2.4,
+          "ev_pct": -8.9,
+          "reason": "🐋 大戶位置膽拖第三強防冷",
+          "return": 22.5,
+          "hit": true
+        },
+        {
+          "race_no": 3,
+          "post_time": "13:30",
+          "bet_type": "連贏",
+          "horses": [
+            "8 昭易搵",
+            "2 紫荊傳令"
+          ],
+          "combo": "8 昭易搵＋2 紫荊傳令",
+          "stake": 20,
+          "mkt_odds": 3.6,
+          "fair_odds": 3.6,
+          "ev_pct": 0.2,
+          "reason": "低磨損連贏進攻",
           "return": 0.0,
           "hit": false
         },
         {
-          "race_no": 4,
-          "post_time": "20:10",
+          "race_no": 3,
+          "post_time": "13:30",
+          "bet_type": "位置",
+          "horses": [
+            "8 昭易搵"
+          ],
+          "combo": "8 昭易搵",
+          "stake": 20,
+          "mkt_odds": 1.5,
+          "fair_odds": 1.51,
+          "ev_pct": -0.6,
+          "reason": "正溢價穩健位置",
+          "return": 30.0,
+          "hit": true
+        },
+        {
+          "race_no": 3,
+          "post_time": "13:30",
           "bet_type": "三重彩",
           "horses": [
-            "9 天寶威威",
-            "12 快樂共濟",
-            "11 朗日雪峰",
-            "6 醒先生"
+            "2 紫荊傳令",
+            "8 昭易搵",
+            "3 勇謀神駒",
+            "4 奔放"
           ],
-          "combo": "膽 9 天寶威威 拖 12,11,6（6注×$6）",
+          "combo": "膽 2 紫荊傳令 拖 8,3,4（6注×$6）",
           "stake": 36,
           "unit_stake": 6,
-          "banker_no": 9,
+          "banker_no": 2,
           "leg_nos": [
-            12,
-            11,
-            6
+            8,
+            3,
+            4
           ],
           "mkt_odds": null,
           "fair_odds": null,
           "ev_pct": null,
-          "reason": "🔥 多寶強膽 (39.24%) 1膽拖3腳靈活玩",
+          "reason": "🔥 多寶強膽 (45.0%) 1膽拖3腳靈活玩",
           "return": 0.0,
           "hit": false
         },
         {
-          "race_no": 4,
-          "post_time": "20:10",
+          "race_no": 3,
+          "post_time": "13:30",
           "bet_type": "四重彩",
           "horses": [
-            "9 天寶威威",
-            "12 快樂共濟",
-            "11 朗日雪峰",
-            "6 醒先生",
-            "1 首飾悟空"
+            "2 紫荊傳令",
+            "8 昭易搵",
+            "3 勇謀神駒",
+            "4 奔放",
+            "1 安騁"
           ],
-          "combo": "膽 9 天寶威威 拖 12,11,6,1（24注×$1）",
+          "combo": "膽 2 紫荊傳令 拖 8,3,4,1（24注×$1）",
           "stake": 24,
           "unit_stake": 1,
-          "banker_no": 9,
+          "banker_no": 2,
           "leg_nos": [
-            12,
-            11,
-            6,
+            8,
+            3,
+            4,
             1
           ],
           "mkt_odds": null,
@@ -38067,225 +38534,274 @@ window.GWM_LATEST_BUNDLE = {
           "hit": false
         },
         {
-          "race_no": 7,
-          "post_time": "21:45",
-          "bet_type": "位置Q",
+          "race_no": 4,
+          "post_time": "14:00",
+          "bet_type": "獨贏",
           "horses": [
-            "10 明德輝煌",
-            "7 烈焰光芒"
+            "1 超加加"
           ],
-          "combo": "10 明德輝煌＋7 烈焰光芒",
-          "stake": 40,
-          "mkt_odds": 3.2,
-          "fair_odds": 2.6,
-          "ev_pct": 23.1,
-          "reason": "moderate 雙強位置Q核心",
-          "return": 130.0,
-          "hit": true
-        },
-        {
-          "race_no": 7,
-          "post_time": "21:45",
-          "bet_type": "連贏",
-          "horses": [
-            "10 明德輝煌",
-            "7 烈焰光芒"
-          ],
-          "combo": "10 明德輝煌＋7 烈焰光芒",
+          "combo": "1 超加加",
           "stake": 20,
-          "mkt_odds": 7.4,
-          "fair_odds": 6.1,
-          "ev_pct": 21.4,
-          "reason": "moderate 連贏增值",
+          "mkt_odds": 3.8,
+          "fair_odds": 3.55,
+          "ev_pct": 7.2,
+          "reason": "強結構/正溢價首選 (28.2%)",
           "return": 0.0,
           "hit": false
         },
         {
-          "race_no": 7,
-          "post_time": "21:45",
-          "bet_type": "位置Q",
-          "horses": [
-            "10 明德輝煌",
-            "8 喵喵怪"
-          ],
-          "combo": "10 明德輝煌＋8 喵喵怪",
-          "stake": 20,
-          "mkt_odds": 3.1,
-          "fair_odds": 3.1,
-          "ev_pct": 0.4,
-          "reason": "主推拖第三強防冷腳",
-          "return": 63.0,
-          "hit": true
-        },
-        {
-          "race_no": 7,
-          "post_time": "21:45",
-          "bet_type": "位置",
-          "horses": [
-            "10 明德輝煌"
-          ],
-          "combo": "10 明德輝煌",
-          "stake": 20,
-          "mkt_odds": 1.4,
-          "fair_odds": 1.49,
-          "ev_pct": -6.3,
-          "reason": "正溢價單位置護航",
-          "return": 29.0,
-          "hit": true
-        },
-        {
-          "race_no": 9,
-          "post_time": "22:50",
-          "bet_type": "獨贏",
-          "horses": [
-            "5 幸運派彩"
-          ],
-          "combo": "5 幸運派彩",
-          "stake": 20,
-          "mkt_odds": 3.0,
-          "fair_odds": 3.03,
-          "ev_pct": -1.0,
-          "reason": "強結構/正溢價首選 (32.99%)",
-          "return": 56.0,
-          "hit": true
-        },
-        {
-          "race_no": 9,
-          "post_time": "22:50",
+          "race_no": 4,
+          "post_time": "14:00",
           "bet_type": "連贏",
           "horses": [
-            "5 幸運派彩",
-            "12 盈好威楓"
+            "1 超加加",
+            "4 喜豐年"
           ],
-          "combo": "5 幸運派彩＋12 盈好威楓",
-          "stake": 50,
-          "mkt_odds": 5.8,
-          "fair_odds": 6.9,
-          "ev_pct": -15.6,
+          "combo": "1 超加加＋4 喜豐年",
+          "stake": 40,
+          "mkt_odds": 10.0,
+          "fair_odds": 8.8,
+          "ev_pct": 13.2,
           "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
           "return": 0.0,
           "hit": false
         },
         {
-          "race_no": 9,
-          "post_time": "22:50",
+          "race_no": 4,
+          "post_time": "14:00",
           "bet_type": "位置Q",
           "horses": [
-            "5 幸運派彩",
-            "12 盈好威楓"
+            "1 超加加",
+            "4 喜豐年"
           ],
-          "combo": "5 幸運派彩＋12 盈好威楓",
+          "combo": "1 超加加＋4 喜豐年",
           "stake": 20,
-          "mkt_odds": 2.2,
-          "fair_odds": 3.0,
-          "ev_pct": -27.8,
+          "mkt_odds": 4.2,
+          "fair_odds": 3.6,
+          "ev_pct": 15.1,
           "reason": "位置Q三甲保護墊",
           "return": 0.0,
           "hit": false
         },
         {
-          "race_no": 9,
-          "post_time": "22:50",
+          "race_no": 4,
+          "post_time": "14:00",
           "bet_type": "位置",
           "horses": [
-            "12 盈好威楓"
+            "1 超加加"
           ],
-          "combo": "12 盈好威楓",
+          "combo": "1 超加加",
           "stake": 20,
-          "mkt_odds": 1.9,
-          "fair_odds": 2.0,
-          "ev_pct": -5.2,
+          "mkt_odds": 1.6,
+          "fair_odds": 1.53,
+          "ev_pct": 4.8,
           "reason": "正溢價單位置 (EV>=+2%)",
-          "return": 0.0,
-          "hit": false
+          "return": 33.0,
+          "hit": true
         },
         {
-          "race_no": 9,
-          "post_time": "22:50",
+          "race_no": 6,
+          "post_time": "15:00",
+          "bet_type": "獨贏",
+          "horses": [
+            "1 八玲瓏"
+          ],
+          "combo": "1 八玲瓏",
+          "stake": 20,
+          "mkt_odds": 3.6,
+          "fair_odds": 3.31,
+          "ev_pct": 8.7,
+          "reason": "強結構/正溢價首選 (30.21%)",
+          "return": 72.0,
+          "hit": true
+        },
+        {
+          "race_no": 6,
+          "post_time": "15:00",
+          "bet_type": "連贏",
+          "horses": [
+            "1 八玲瓏",
+            "7 太康銘耀"
+          ],
+          "combo": "1 八玲瓏＋7 太康銘耀",
+          "stake": 40,
+          "mkt_odds": 9.2,
+          "fair_odds": 7.8,
+          "ev_pct": 17.4,
+          "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
+          "return": 368.0,
+          "hit": true
+        },
+        {
+          "race_no": 6,
+          "post_time": "15:00",
+          "bet_type": "位置Q",
+          "horses": [
+            "1 八玲瓏",
+            "7 太康銘耀"
+          ],
+          "combo": "1 八玲瓏＋7 太康銘耀",
+          "stake": 20,
+          "mkt_odds": 4.1,
+          "fair_odds": 3.4,
+          "ev_pct": 21.8,
+          "reason": "位置Q三甲保護墊",
+          "return": 82.0,
+          "hit": true
+        },
+        {
+          "race_no": 6,
+          "post_time": "15:00",
+          "bet_type": "位置",
+          "horses": [
+            "1 八玲瓏"
+          ],
+          "combo": "1 八玲瓏",
+          "stake": 10,
+          "mkt_odds": 1.5,
+          "fair_odds": 1.47,
+          "ev_pct": 1.7,
+          "reason": "正溢價單位置 (EV>=+2%)",
+          "return": 15.0,
+          "hit": true
+        },
+        {
+          "race_no": 6,
+          "post_time": "15:00",
           "bet_type": "三重彩",
           "horses": [
-            "5 幸運派彩",
-            "12 盈好威楓",
-            "4 極光之子",
-            "2 包裝福星"
+            "1 八玲瓏",
+            "7 太康銘耀",
+            "6 非凡節拍",
+            "10 溫暖旋風"
           ],
-          "combo": "膽 5 幸運派彩 拖 12,4,2（6注×$5）",
+          "combo": "膽 1 八玲瓏 拖 7,6,10（6注×$5）",
           "stake": 30,
           "unit_stake": 5,
-          "banker_no": 5,
+          "banker_no": 1,
           "leg_nos": [
-            12,
-            4,
-            2
+            7,
+            6,
+            10
           ],
           "mkt_odds": null,
           "fair_odds": null,
           "ev_pct": null,
-          "reason": "🔥 多寶強膽 (32.99%) 1膽拖3腳靈活玩",
-          "return": 0.0,
-          "hit": false
+          "reason": "🔥 多寶強膽 (30.21%) 1膽拖3腳靈活玩",
+          "return": 380.5,
+          "hit": true
         },
         {
-          "race_no": 9,
-          "post_time": "22:50",
+          "race_no": 6,
+          "post_time": "15:00",
           "bet_type": "四連環",
           "horses": [
-            "5 幸運派彩",
-            "12 盈好威楓",
-            "4 極光之子",
-            "2 包裝福星"
+            "1 八玲瓏",
+            "7 太康銘耀",
+            "6 非凡節拍",
+            "10 溫暖旋風"
           ],
-          "combo": "5,12,4,2 四匹複式單注",
+          "combo": "1,7,6,10 四匹複式單注",
           "stake": 10,
           "unit_stake": 10,
           "box_nos": [
-            2,
-            4,
-            5,
-            12
+            1,
+            6,
+            7,
+            10
           ],
           "mkt_odds": null,
           "fair_odds": null,
           "ev_pct": null,
-          "reason": "🎯 多寶四強佔 67.4% 勝率，$10 四連環",
+          "reason": "🎯 多寶四強佔 69.5% 勝率，$10 四連環",
+          "return": 400.0,
+          "hit": true
+        },
+        {
+          "race_no": 9,
+          "post_time": "16:35",
+          "bet_type": "連贏",
+          "horses": [
+            "5 牽旺富星",
+            "3 幸運多彩"
+          ],
+          "combo": "5 牽旺富星＋3 幸運多彩",
+          "stake": 50,
+          "mkt_odds": 9.3,
+          "fair_odds": 9.7,
+          "ev_pct": -4.6,
+          "reason": "clear 低磨損連贏主軸 (gap 11.33pp)",
           "return": 0.0,
           "hit": false
+        },
+        {
+          "race_no": 9,
+          "post_time": "16:35",
+          "bet_type": "位置Q",
+          "horses": [
+            "5 牽旺富星",
+            "3 幸運多彩"
+          ],
+          "combo": "5 牽旺富星＋3 幸運多彩",
+          "stake": 50,
+          "mkt_odds": 4.0,
+          "fair_odds": 4.0,
+          "ev_pct": 0.7,
+          "reason": "clear 位置Q高命中鎖利",
+          "return": 0.0,
+          "hit": false
+        },
+        {
+          "race_no": 9,
+          "post_time": "16:35",
+          "bet_type": "位置",
+          "horses": [
+            "5 牽旺富星"
+          ],
+          "combo": "5 牽旺富星",
+          "stake": 20,
+          "mkt_odds": 1.5,
+          "fair_odds": 1.58,
+          "ev_pct": -4.8,
+          "reason": "正溢價單位置 (EV>=+2%)",
+          "return": 34.0,
+          "hit": true
         }
       ]
     },
     "diagnostics": {
-      "all_races_top1_hits": 3,
-      "all_races_top1_pct": 33.3,
+      "all_races_top1_hits": 1,
+      "all_races_top1_pct": 10.0,
       "staked_races_count": 4,
-      "staked_top1_hits": 3,
-      "avg_top3_overlap": 1.56,
-      "model_log_loss": 1.9684,
-      "market_log_loss": 2.004,
+      "staked_top1_hits": 1,
+      "avg_top3_overlap": 1.3,
+      "model_log_loss": 2.5362,
+      "market_log_loss": 2.6058,
       "gate_highlights": [
-        "R1 五班過濾閘生效：成功避開五班冷門賽果（頭馬 #11 精算特殊 12.0倍）。",
-        "R2 假大熱基本面警示：#1 北斗福星 純模型僅 9.28%（最終跑第 3），Edge 自動扣 18 分並禁買單 W。",
-        "R6 臨場回飛否決閘生效：首選 #3 莊家班 回飛 +25.8% 倒灶（僅跑第 3），成功免輸！"
+        "R1 五班過濾閘生效：成功避開五班冷門賽果（頭馬 #9 牛精豪情 10.0倍）。",
+        "R2 五班過濾閘生效：成功避開五班冷門賽果（頭馬 #3 我最好 12.0倍）。",
+        "R9 假大熱基本面警示：#5 牽旺富星 純模型僅 6.37%（最終跑第 2），Edge 自動扣 18 分並禁買單 W。"
       ]
     },
     "backtest_gate": {
       "verdict_code": "KEEP_V10_1_PROD",
       "verdict_title": "✅ 雙季回測確認：維持 v10.1 現行生產版（無需為單日波動再改參數）",
-      "verdict_summary": "v10.1 已較舊版 v10.0 於兩季 107 期（1002 場）大幅提升 +9.28pp ROI（總 ROI -2.33%，2026/27 今季 ROI +6.29% 正回報）；其餘挑戰者未能同時喺兩季勝出，嚴守防過擬合紀律唔亂改。",
-      "oos_meetings": 107,
-      "oos_races": 1002,
-      "v10_1_vs_v10_0_roi_gain_pp": 9.28,
+      "verdict_summary": "v10.1 已較舊版 v10.0 於兩季 108 期（1012 場）大幅提升 +8.63pp ROI（總 ROI -1.00%，2026/27 今季 ROI +10.51% 正回報）；其餘挑戰者未能同時喺兩季勝出，嚴守防過擬合紀律唔亂改。",
+      "oos_meetings": 108,
+      "oos_races": 1012,
+      "v10_1_vs_v10_0_roi_gain_pp": 8.63,
       "variants": [
         {
           "label": "現行生產版 v10.1（新馬6仗修正＋無多寶禁25%高水池＋假大熱扣分＋單位置EV>=+2%門檻）",
           "code": "v10.1_prod",
-          "total_meetings": 107,
-          "total_races": 1002,
-          "total_stake": 53500.0,
-          "total_return": 52252.5,
-          "total_pnl": -1247.5,
-          "total_roi_pct": -2.33,
-          "win_day_pct": 39.3,
-          "log_loss": 2.0964,
+          "total_meetings": 108,
+          "total_races": 1012,
+          "total_stake": 54000.0,
+          "total_return": 53459.5,
+          "total_pnl": -540.5,
+          "total_roi_pct": -1.0,
+          "win_day_pct": 39.8,
+          "log_loss": 2.1008,
           "seasons": {
             "2025/26": {
               "meetings": 76,
@@ -38299,197 +38815,229 @@ window.GWM_LATEST_BUNDLE = {
               "top1_hit_pct": 28.15
             },
             "2026/27": {
-              "meetings": 31,
-              "races": 291,
-              "stake": 15500.0,
-              "return": 16474.5,
-              "pnl": 974.5,
-              "roi_pct": 6.29,
-              "win_day_pct": 45.2,
-              "log_loss": 2.1358,
-              "top1_hit_pct": 27.08
+              "meetings": 32,
+              "races": 301,
+              "stake": 16000.0,
+              "return": 17681.5,
+              "pnl": 1681.5,
+              "roi_pct": 10.51,
+              "win_day_pct": 46.9,
+              "log_loss": 2.1493,
+              "top1_hit_pct": 26.51
             }
           },
           "target_day": {
-            "racedate": "2026-12-23",
+            "racedate": "2026-12-26",
             "season": "2026/27",
             "stake": 500.0,
-            "return": 346.5,
-            "pnl": -153.5,
-            "roi_pct": -30.7,
+            "return": 1207.0,
+            "pnl": 707.0,
+            "roi_pct": 141.4,
             "stake_races": [
-              2,
+              3,
               4,
-              7,
+              6,
               9
             ],
             "tickets": [
               {
-                "race_no": 2,
-                "post_time": "19:10",
-                "bet_type": "連贏",
-                "horses": [
-                  "1 北斗福星",
-                  "6 加州熱浪"
-                ],
-                "combo": "1 北斗福星＋6 加州熱浪",
-                "stake": 50,
-                "mkt_odds": 10.0,
-                "fair_odds": 9.8,
-                "ev_pct": 1.9,
-                "reason": "clear 低磨損連贏主軸 (gap 11.75pp)",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 2,
-                "post_time": "19:10",
+                "race_no": 3,
+                "post_time": "13:30",
                 "bet_type": "位置Q",
                 "horses": [
-                  "1 北斗福星",
-                  "6 加州熱浪"
+                  "2 紫荊傳令",
+                  "8 昭易搵"
                 ],
-                "combo": "1 北斗福星＋6 加州熱浪",
-                "stake": 50,
-                "mkt_odds": 4.2,
-                "fair_odds": 3.9,
-                "ev_pct": 6.4,
-                "reason": "clear 位置Q高命中鎖利",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 4,
-                "post_time": "20:10",
-                "bet_type": "連贏",
-                "horses": [
-                  "9 天寶威威",
-                  "12 快樂共濟"
-                ],
-                "combo": "9 天寶威威＋12 快樂共濟",
-                "stake": 60,
-                "mkt_odds": 5.6,
-                "fair_odds": 5.7,
-                "ev_pct": -1.6,
-                "reason": "clear 主推低水轉連贏核心 (42.6%+14.9%)",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 4,
-                "post_time": "20:10",
-                "bet_type": "位置Q",
-                "horses": [
-                  "9 天寶威威",
-                  "12 快樂共濟"
-                ],
-                "combo": "9 天寶威威＋12 快樂共濟",
-                "stake": 70,
-                "mkt_odds": 2.6,
-                "fair_odds": 2.6,
-                "ev_pct": 1.2,
-                "reason": "位置Q雙重三甲保險（防一冠一季全失）",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 7,
-                "post_time": "21:45",
-                "bet_type": "位置Q",
-                "horses": [
-                  "10 明德輝煌",
-                  "7 烈焰光芒"
-                ],
-                "combo": "10 明德輝煌＋7 烈焰光芒",
-                "stake": 70,
-                "mkt_odds": 3.2,
-                "fair_odds": 2.5,
-                "ev_pct": 27.4,
-                "reason": "moderate 雙強位置Q核心",
-                "return": 227.5,
+                "combo": "2 紫荊傳令＋8 昭易搵",
+                "stake": 110,
+                "mkt_odds": 1.8,
+                "fair_odds": 1.8,
+                "ev_pct": 1.1,
+                "reason": "🐋 大戶位置膽 #2 (歷史入圍40.7%) 配首選",
+                "return": 198.0,
                 "hit": true
               },
               {
-                "race_no": 7,
-                "post_time": "21:45",
-                "bet_type": "連贏",
-                "horses": [
-                  "10 明德輝煌",
-                  "7 烈焰光芒"
-                ],
-                "combo": "10 明德輝煌＋7 烈焰光芒",
-                "stake": 30,
-                "mkt_odds": 7.4,
-                "fair_odds": 5.8,
-                "ev_pct": 27.2,
-                "reason": "moderate 連贏增值",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 7,
-                "post_time": "21:45",
+                "race_no": 3,
+                "post_time": "13:30",
                 "bet_type": "位置Q",
                 "horses": [
-                  "10 明德輝煌",
-                  "8 喵喵怪"
+                  "2 紫荊傳令",
+                  "3 勇謀神駒"
                 ],
-                "combo": "10 明德輝煌＋8 喵喵怪",
+                "combo": "2 紫荊傳令＋3 勇謀神駒",
                 "stake": 20,
-                "mkt_odds": 3.1,
-                "fair_odds": 3.1,
-                "ev_pct": 1.0,
-                "reason": "主推拖第三強防冷腳",
-                "return": 63.0,
+                "mkt_odds": 2.2,
+                "fair_odds": 2.4,
+                "ev_pct": -8.9,
+                "reason": "🐋 大戶位置膽拖第三強防冷",
+                "return": 45.0,
                 "hit": true
               },
               {
-                "race_no": 9,
-                "post_time": "22:50",
+                "race_no": 3,
+                "post_time": "13:30",
+                "bet_type": "連贏",
+                "horses": [
+                  "8 昭易搵",
+                  "2 紫荊傳令"
+                ],
+                "combo": "8 昭易搵＋2 紫荊傳令",
+                "stake": 20,
+                "mkt_odds": 3.6,
+                "fair_odds": 3.6,
+                "ev_pct": 0.2,
+                "reason": "低磨損連贏進攻",
+                "return": 0.0,
+                "hit": false
+              },
+              {
+                "race_no": 4,
+                "post_time": "14:00",
                 "bet_type": "獨贏",
                 "horses": [
-                  "5 幸運派彩"
+                  "1 超加加"
                 ],
-                "combo": "5 幸運派彩",
+                "combo": "1 超加加",
                 "stake": 20,
-                "mkt_odds": 3.0,
-                "fair_odds": 3.04,
-                "ev_pct": -1.3,
-                "reason": "強結構/正溢價首選 (32.89%)",
-                "return": 56.0,
-                "hit": true
+                "mkt_odds": 3.8,
+                "fair_odds": 3.61,
+                "ev_pct": 5.4,
+                "reason": "強結構/正溢價首選 (27.73%)",
+                "return": 0.0,
+                "hit": false
               },
               {
-                "race_no": 9,
-                "post_time": "22:50",
+                "race_no": 4,
+                "post_time": "14:00",
                 "bet_type": "連贏",
                 "horses": [
-                  "5 幸運派彩",
-                  "12 盈好威楓"
+                  "1 超加加",
+                  "4 喜豐年"
                 ],
-                "combo": "5 幸運派彩＋12 盈好威楓",
-                "stake": 90,
-                "mkt_odds": 5.8,
-                "fair_odds": 6.9,
-                "ev_pct": -16.2,
+                "combo": "1 超加加＋4 喜豐年",
+                "stake": 60,
+                "mkt_odds": 10.0,
+                "fair_odds": 8.6,
+                "ev_pct": 15.7,
                 "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
                 "return": 0.0,
                 "hit": false
               },
               {
-                "race_no": 9,
-                "post_time": "22:50",
+                "race_no": 4,
+                "post_time": "14:00",
                 "bet_type": "位置Q",
                 "horses": [
-                  "5 幸運派彩",
-                  "12 盈好威楓"
+                  "1 超加加",
+                  "4 喜豐年"
                 ],
-                "combo": "5 幸運派彩＋12 盈好威楓",
-                "stake": 40,
-                "mkt_odds": 2.2,
-                "fair_odds": 3.1,
-                "ev_pct": -28.2,
+                "combo": "1 超加加＋4 喜豐年",
+                "stake": 20,
+                "mkt_odds": 4.2,
+                "fair_odds": 3.6,
+                "ev_pct": 17.1,
                 "reason": "位置Q三甲保護墊",
+                "return": 0.0,
+                "hit": false
+              },
+              {
+                "race_no": 4,
+                "post_time": "14:00",
+                "bet_type": "位置",
+                "horses": [
+                  "1 超加加"
+                ],
+                "combo": "1 超加加",
+                "stake": 20,
+                "mkt_odds": 1.6,
+                "fair_odds": 1.54,
+                "ev_pct": 3.7,
+                "reason": "正溢價單位置 (EV>=+2%)",
+                "return": 33.0,
+                "hit": true
+              },
+              {
+                "race_no": 6,
+                "post_time": "15:00",
+                "bet_type": "獨贏",
+                "horses": [
+                  "1 八玲瓏"
+                ],
+                "combo": "1 八玲瓏",
+                "stake": 20,
+                "mkt_odds": 3.6,
+                "fair_odds": 3.33,
+                "ev_pct": 8.2,
+                "reason": "強結構/正溢價首選 (30.05%)",
+                "return": 72.0,
+                "hit": true
+              },
+              {
+                "race_no": 6,
+                "post_time": "15:00",
+                "bet_type": "連贏",
+                "horses": [
+                  "1 八玲瓏",
+                  "7 太康銘耀"
+                ],
+                "combo": "1 八玲瓏＋7 太康銘耀",
+                "stake": 80,
+                "mkt_odds": 9.2,
+                "fair_odds": 7.9,
+                "ev_pct": 16.1,
+                "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
+                "return": 736.0,
+                "hit": true
+              },
+              {
+                "race_no": 6,
+                "post_time": "15:00",
+                "bet_type": "位置Q",
+                "horses": [
+                  "1 八玲瓏",
+                  "7 太康銘耀"
+                ],
+                "combo": "1 八玲瓏＋7 太康銘耀",
+                "stake": 30,
+                "mkt_odds": 4.1,
+                "fair_odds": 3.4,
+                "ev_pct": 20.6,
+                "reason": "位置Q三甲保護墊",
+                "return": 123.0,
+                "hit": true
+              },
+              {
+                "race_no": 9,
+                "post_time": "16:35",
+                "bet_type": "連贏",
+                "horses": [
+                  "5 牽旺富星",
+                  "3 幸運多彩"
+                ],
+                "combo": "5 牽旺富星＋3 幸運多彩",
+                "stake": 50,
+                "mkt_odds": 9.3,
+                "fair_odds": 9.8,
+                "ev_pct": -5.6,
+                "reason": "clear 低磨損連贏主軸 (gap 11.28pp)",
+                "return": 0.0,
+                "hit": false
+              },
+              {
+                "race_no": 9,
+                "post_time": "16:35",
+                "bet_type": "位置Q",
+                "horses": [
+                  "5 牽旺富星",
+                  "3 幸運多彩"
+                ],
+                "combo": "5 牽旺富星＋3 幸運多彩",
+                "stake": 50,
+                "mkt_odds": 4.0,
+                "fair_odds": 4.0,
+                "ev_pct": -0.2,
+                "reason": "clear 位置Q高命中鎖利",
                 "return": 0.0,
                 "hit": false
               }
@@ -38499,14 +39047,14 @@ window.GWM_LATEST_BUNDLE = {
         {
           "label": "舊版基準 v10.0（未修新馬6仗Bug＋常規買三/四重彩＋無假大熱/單位置門檻）",
           "code": "v10.0_legacy",
-          "total_meetings": 107,
-          "total_races": 1002,
-          "total_stake": 53500.0,
-          "total_return": 47290.5,
-          "total_pnl": -6209.5,
-          "total_roi_pct": -11.61,
-          "win_day_pct": 35.5,
-          "log_loss": 2.0969,
+          "total_meetings": 108,
+          "total_races": 1012,
+          "total_stake": 54000.0,
+          "total_return": 48799.5,
+          "total_pnl": -5200.5,
+          "total_roi_pct": -9.63,
+          "win_day_pct": 36.1,
+          "log_loss": 2.1013,
           "seasons": {
             "2025/26": {
               "meetings": 76,
@@ -38520,176 +39068,143 @@ window.GWM_LATEST_BUNDLE = {
               "top1_hit_pct": 28.15
             },
             "2026/27": {
-              "meetings": 31,
-              "races": 291,
-              "stake": 15500.0,
-              "return": 14063.6,
-              "pnl": -1436.4,
-              "roi_pct": -9.27,
-              "win_day_pct": 45.2,
-              "log_loss": 2.1362,
-              "top1_hit_pct": 26.74
+              "meetings": 32,
+              "races": 301,
+              "stake": 16000.0,
+              "return": 15572.6,
+              "pnl": -427.4,
+              "roi_pct": -2.67,
+              "win_day_pct": 46.9,
+              "log_loss": 2.1499,
+              "top1_hit_pct": 26.17
             }
           },
           "target_day": {
-            "racedate": "2026-12-23",
+            "racedate": "2026-12-26",
             "season": "2026/27",
             "stake": 500.0,
-            "return": 278.0,
-            "pnl": -222.0,
-            "roi_pct": -44.4,
+            "return": 1509.0,
+            "pnl": 1009.0,
+            "roi_pct": 201.8,
             "stake_races": [
-              2,
+              3,
               4,
-              7,
+              6,
               9
             ],
             "tickets": [
               {
-                "race_no": 2,
-                "post_time": "19:10",
-                "bet_type": "連贏",
-                "horses": [
-                  "1 北斗福星",
-                  "6 加州熱浪"
-                ],
-                "combo": "1 北斗福星＋6 加州熱浪",
-                "stake": 50,
-                "mkt_odds": 10.0,
-                "fair_odds": 9.6,
-                "ev_pct": 3.9,
-                "reason": "clear 低磨損連贏主軸 (gap 10.68pp)",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 2,
-                "post_time": "19:10",
+                "race_no": 3,
+                "post_time": "13:30",
                 "bet_type": "位置Q",
                 "horses": [
-                  "1 北斗福星",
-                  "6 加州熱浪"
+                  "2 紫荊傳令",
+                  "8 昭易搵"
                 ],
-                "combo": "1 北斗福星＋6 加州熱浪",
-                "stake": 50,
-                "mkt_odds": 4.2,
-                "fair_odds": 3.9,
-                "ev_pct": 8.0,
-                "reason": "clear 位置Q高命中鎖利",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 2,
-                "post_time": "19:10",
-                "bet_type": "位置",
-                "horses": [
-                  "6 加州熱浪"
-                ],
-                "combo": "6 加州熱浪",
-                "stake": 20,
-                "mkt_odds": 2.0,
-                "fair_odds": 2.17,
-                "ev_pct": -8.0,
-                "reason": "正溢價單位置 (EV>=+2%)",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 4,
-                "post_time": "20:10",
-                "bet_type": "連贏",
-                "horses": [
-                  "9 天寶威威",
-                  "12 快樂共濟"
-                ],
-                "combo": "9 天寶威威＋12 快樂共濟",
-                "stake": 30,
-                "mkt_odds": 5.6,
-                "fair_odds": 6.2,
-                "ev_pct": -10.4,
-                "reason": "clear 主推低水轉連贏核心 (39.24%+15.2%)",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 4,
-                "post_time": "20:10",
-                "bet_type": "位置Q",
-                "horses": [
-                  "9 天寶威威",
-                  "12 快樂共濟"
-                ],
-                "combo": "9 天寶威威＋12 快樂共濟",
-                "stake": 30,
-                "mkt_odds": 2.6,
-                "fair_odds": 2.7,
-                "ev_pct": -5.2,
-                "reason": "位置Q雙重三甲保險（防一冠一季全失）",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 4,
-                "post_time": "20:10",
-                "bet_type": "位置",
-                "horses": [
-                  "12 快樂共濟"
-                ],
-                "combo": "12 快樂共濟",
-                "stake": 10,
+                "combo": "2 紫荊傳令＋8 昭易搵",
+                "stake": 40,
                 "mkt_odds": 1.8,
-                "fair_odds": 2.05,
-                "ev_pct": -12.0,
-                "reason": "Soft-cover 次選正溢價位置",
+                "fair_odds": 1.8,
+                "ev_pct": 1.1,
+                "reason": "🐋 大戶位置膽 #2 (歷史入圍40.7%) 配首選",
+                "return": 72.0,
+                "hit": true
+              },
+              {
+                "race_no": 3,
+                "post_time": "13:30",
+                "bet_type": "位置Q",
+                "horses": [
+                  "2 紫荊傳令",
+                  "3 勇謀神駒"
+                ],
+                "combo": "2 紫荊傳令＋3 勇謀神駒",
+                "stake": 10,
+                "mkt_odds": 2.2,
+                "fair_odds": 2.4,
+                "ev_pct": -8.9,
+                "reason": "🐋 大戶位置膽拖第三強防冷",
+                "return": 22.5,
+                "hit": true
+              },
+              {
+                "race_no": 3,
+                "post_time": "13:30",
+                "bet_type": "連贏",
+                "horses": [
+                  "8 昭易搵",
+                  "2 紫荊傳令"
+                ],
+                "combo": "8 昭易搵＋2 紫荊傳令",
+                "stake": 20,
+                "mkt_odds": 3.6,
+                "fair_odds": 3.6,
+                "ev_pct": 0.2,
+                "reason": "低磨損連贏進攻",
                 "return": 0.0,
                 "hit": false
               },
               {
-                "race_no": 4,
-                "post_time": "20:10",
+                "race_no": 3,
+                "post_time": "13:30",
+                "bet_type": "位置",
+                "horses": [
+                  "8 昭易搵"
+                ],
+                "combo": "8 昭易搵",
+                "stake": 20,
+                "mkt_odds": 1.5,
+                "fair_odds": 1.51,
+                "ev_pct": -0.6,
+                "reason": "正溢價穩健位置",
+                "return": 30.0,
+                "hit": true
+              },
+              {
+                "race_no": 3,
+                "post_time": "13:30",
                 "bet_type": "三重彩",
                 "horses": [
-                  "9 天寶威威",
-                  "12 快樂共濟",
-                  "11 朗日雪峰",
-                  "6 醒先生"
+                  "2 紫荊傳令",
+                  "8 昭易搵",
+                  "3 勇謀神駒",
+                  "4 奔放"
                 ],
-                "combo": "膽 9 天寶威威 拖 12,11,6（6注×$6）",
+                "combo": "膽 2 紫荊傳令 拖 8,3,4（6注×$6）",
                 "stake": 36,
                 "unit_stake": 6,
-                "banker_no": 9,
+                "banker_no": 2,
                 "leg_nos": [
-                  12,
-                  11,
-                  6
+                  8,
+                  3,
+                  4
                 ],
                 "mkt_odds": null,
                 "fair_odds": null,
                 "ev_pct": null,
-                "reason": "🔥 多寶強膽 (39.24%) 1膽拖3腳靈活玩",
+                "reason": "🔥 多寶強膽 (45.0%) 1膽拖3腳靈活玩",
                 "return": 0.0,
                 "hit": false
               },
               {
-                "race_no": 4,
-                "post_time": "20:10",
+                "race_no": 3,
+                "post_time": "13:30",
                 "bet_type": "四重彩",
                 "horses": [
-                  "9 天寶威威",
-                  "12 快樂共濟",
-                  "11 朗日雪峰",
-                  "6 醒先生",
-                  "1 首飾悟空"
+                  "2 紫荊傳令",
+                  "8 昭易搵",
+                  "3 勇謀神駒",
+                  "4 奔放",
+                  "1 安騁"
                 ],
-                "combo": "膽 9 天寶威威 拖 12,11,6,1（24注×$1）",
+                "combo": "膽 2 紫荊傳令 拖 8,3,4,1（24注×$1）",
                 "stake": 24,
                 "unit_stake": 1,
-                "banker_no": 9,
+                "banker_no": 2,
                 "leg_nos": [
-                  12,
-                  11,
-                  6,
+                  8,
+                  3,
+                  4,
                   1
                 ],
                 "mkt_odds": null,
@@ -38700,189 +39215,238 @@ window.GWM_LATEST_BUNDLE = {
                 "hit": false
               },
               {
-                "race_no": 7,
-                "post_time": "21:45",
-                "bet_type": "位置Q",
+                "race_no": 4,
+                "post_time": "14:00",
+                "bet_type": "獨贏",
                 "horses": [
-                  "10 明德輝煌",
-                  "7 烈焰光芒"
+                  "1 超加加"
                 ],
-                "combo": "10 明德輝煌＋7 烈焰光芒",
-                "stake": 40,
-                "mkt_odds": 3.2,
-                "fair_odds": 2.6,
-                "ev_pct": 23.1,
-                "reason": "moderate 雙強位置Q核心",
-                "return": 130.0,
-                "hit": true
-              },
-              {
-                "race_no": 7,
-                "post_time": "21:45",
-                "bet_type": "連贏",
-                "horses": [
-                  "10 明德輝煌",
-                  "7 烈焰光芒"
-                ],
-                "combo": "10 明德輝煌＋7 烈焰光芒",
+                "combo": "1 超加加",
                 "stake": 20,
-                "mkt_odds": 7.4,
-                "fair_odds": 6.1,
-                "ev_pct": 21.4,
-                "reason": "moderate 連贏增值",
+                "mkt_odds": 3.8,
+                "fair_odds": 3.55,
+                "ev_pct": 7.2,
+                "reason": "強結構/正溢價首選 (28.2%)",
                 "return": 0.0,
                 "hit": false
               },
               {
-                "race_no": 7,
-                "post_time": "21:45",
-                "bet_type": "位置Q",
-                "horses": [
-                  "10 明德輝煌",
-                  "8 喵喵怪"
-                ],
-                "combo": "10 明德輝煌＋8 喵喵怪",
-                "stake": 20,
-                "mkt_odds": 3.1,
-                "fair_odds": 3.1,
-                "ev_pct": 0.4,
-                "reason": "主推拖第三強防冷腳",
-                "return": 63.0,
-                "hit": true
-              },
-              {
-                "race_no": 7,
-                "post_time": "21:45",
-                "bet_type": "位置",
-                "horses": [
-                  "10 明德輝煌"
-                ],
-                "combo": "10 明德輝煌",
-                "stake": 20,
-                "mkt_odds": 1.4,
-                "fair_odds": 1.49,
-                "ev_pct": -6.3,
-                "reason": "正溢價單位置護航",
-                "return": 29.0,
-                "hit": true
-              },
-              {
-                "race_no": 9,
-                "post_time": "22:50",
-                "bet_type": "獨贏",
-                "horses": [
-                  "5 幸運派彩"
-                ],
-                "combo": "5 幸運派彩",
-                "stake": 20,
-                "mkt_odds": 3.0,
-                "fair_odds": 3.03,
-                "ev_pct": -1.0,
-                "reason": "強結構/正溢價首選 (32.99%)",
-                "return": 56.0,
-                "hit": true
-              },
-              {
-                "race_no": 9,
-                "post_time": "22:50",
+                "race_no": 4,
+                "post_time": "14:00",
                 "bet_type": "連贏",
                 "horses": [
-                  "5 幸運派彩",
-                  "12 盈好威楓"
+                  "1 超加加",
+                  "4 喜豐年"
                 ],
-                "combo": "5 幸運派彩＋12 盈好威楓",
-                "stake": 50,
-                "mkt_odds": 5.8,
-                "fair_odds": 6.9,
-                "ev_pct": -15.6,
+                "combo": "1 超加加＋4 喜豐年",
+                "stake": 40,
+                "mkt_odds": 10.0,
+                "fair_odds": 8.8,
+                "ev_pct": 13.2,
                 "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
                 "return": 0.0,
                 "hit": false
               },
               {
-                "race_no": 9,
-                "post_time": "22:50",
+                "race_no": 4,
+                "post_time": "14:00",
                 "bet_type": "位置Q",
                 "horses": [
-                  "5 幸運派彩",
-                  "12 盈好威楓"
+                  "1 超加加",
+                  "4 喜豐年"
                 ],
-                "combo": "5 幸運派彩＋12 盈好威楓",
+                "combo": "1 超加加＋4 喜豐年",
                 "stake": 20,
-                "mkt_odds": 2.2,
-                "fair_odds": 3.0,
-                "ev_pct": -27.8,
+                "mkt_odds": 4.2,
+                "fair_odds": 3.6,
+                "ev_pct": 15.1,
                 "reason": "位置Q三甲保護墊",
                 "return": 0.0,
                 "hit": false
               },
               {
-                "race_no": 9,
-                "post_time": "22:50",
+                "race_no": 4,
+                "post_time": "14:00",
                 "bet_type": "位置",
                 "horses": [
-                  "12 盈好威楓"
+                  "1 超加加"
                 ],
-                "combo": "12 盈好威楓",
+                "combo": "1 超加加",
                 "stake": 20,
-                "mkt_odds": 1.9,
-                "fair_odds": 2.0,
-                "ev_pct": -5.2,
+                "mkt_odds": 1.6,
+                "fair_odds": 1.53,
+                "ev_pct": 4.8,
                 "reason": "正溢價單位置 (EV>=+2%)",
-                "return": 0.0,
-                "hit": false
+                "return": 33.0,
+                "hit": true
               },
               {
-                "race_no": 9,
-                "post_time": "22:50",
+                "race_no": 6,
+                "post_time": "15:00",
+                "bet_type": "獨贏",
+                "horses": [
+                  "1 八玲瓏"
+                ],
+                "combo": "1 八玲瓏",
+                "stake": 20,
+                "mkt_odds": 3.6,
+                "fair_odds": 3.31,
+                "ev_pct": 8.7,
+                "reason": "強結構/正溢價首選 (30.21%)",
+                "return": 72.0,
+                "hit": true
+              },
+              {
+                "race_no": 6,
+                "post_time": "15:00",
+                "bet_type": "連贏",
+                "horses": [
+                  "1 八玲瓏",
+                  "7 太康銘耀"
+                ],
+                "combo": "1 八玲瓏＋7 太康銘耀",
+                "stake": 40,
+                "mkt_odds": 9.2,
+                "fair_odds": 7.8,
+                "ev_pct": 17.4,
+                "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
+                "return": 368.0,
+                "hit": true
+              },
+              {
+                "race_no": 6,
+                "post_time": "15:00",
+                "bet_type": "位置Q",
+                "horses": [
+                  "1 八玲瓏",
+                  "7 太康銘耀"
+                ],
+                "combo": "1 八玲瓏＋7 太康銘耀",
+                "stake": 20,
+                "mkt_odds": 4.1,
+                "fair_odds": 3.4,
+                "ev_pct": 21.8,
+                "reason": "位置Q三甲保護墊",
+                "return": 82.0,
+                "hit": true
+              },
+              {
+                "race_no": 6,
+                "post_time": "15:00",
+                "bet_type": "位置",
+                "horses": [
+                  "1 八玲瓏"
+                ],
+                "combo": "1 八玲瓏",
+                "stake": 10,
+                "mkt_odds": 1.5,
+                "fair_odds": 1.47,
+                "ev_pct": 1.7,
+                "reason": "正溢價單位置 (EV>=+2%)",
+                "return": 15.0,
+                "hit": true
+              },
+              {
+                "race_no": 6,
+                "post_time": "15:00",
                 "bet_type": "三重彩",
                 "horses": [
-                  "5 幸運派彩",
-                  "12 盈好威楓",
-                  "4 極光之子",
-                  "2 包裝福星"
+                  "1 八玲瓏",
+                  "7 太康銘耀",
+                  "6 非凡節拍",
+                  "10 溫暖旋風"
                 ],
-                "combo": "膽 5 幸運派彩 拖 12,4,2（6注×$5）",
+                "combo": "膽 1 八玲瓏 拖 7,6,10（6注×$5）",
                 "stake": 30,
                 "unit_stake": 5,
-                "banker_no": 5,
+                "banker_no": 1,
                 "leg_nos": [
-                  12,
-                  4,
-                  2
+                  7,
+                  6,
+                  10
                 ],
                 "mkt_odds": null,
                 "fair_odds": null,
                 "ev_pct": null,
-                "reason": "🔥 多寶強膽 (32.99%) 1膽拖3腳靈活玩",
-                "return": 0.0,
-                "hit": false
+                "reason": "🔥 多寶強膽 (30.21%) 1膽拖3腳靈活玩",
+                "return": 380.5,
+                "hit": true
               },
               {
-                "race_no": 9,
-                "post_time": "22:50",
+                "race_no": 6,
+                "post_time": "15:00",
                 "bet_type": "四連環",
                 "horses": [
-                  "5 幸運派彩",
-                  "12 盈好威楓",
-                  "4 極光之子",
-                  "2 包裝福星"
+                  "1 八玲瓏",
+                  "7 太康銘耀",
+                  "6 非凡節拍",
+                  "10 溫暖旋風"
                 ],
-                "combo": "5,12,4,2 四匹複式單注",
+                "combo": "1,7,6,10 四匹複式單注",
                 "stake": 10,
                 "unit_stake": 10,
                 "box_nos": [
-                  2,
-                  4,
-                  5,
-                  12
+                  1,
+                  6,
+                  7,
+                  10
                 ],
                 "mkt_odds": null,
                 "fair_odds": null,
                 "ev_pct": null,
-                "reason": "🎯 多寶四強佔 67.4% 勝率，$10 四連環",
+                "reason": "🎯 多寶四強佔 69.5% 勝率，$10 四連環",
+                "return": 400.0,
+                "hit": true
+              },
+              {
+                "race_no": 9,
+                "post_time": "16:35",
+                "bet_type": "連贏",
+                "horses": [
+                  "5 牽旺富星",
+                  "3 幸運多彩"
+                ],
+                "combo": "5 牽旺富星＋3 幸運多彩",
+                "stake": 50,
+                "mkt_odds": 9.3,
+                "fair_odds": 9.7,
+                "ev_pct": -4.6,
+                "reason": "clear 低磨損連贏主軸 (gap 11.33pp)",
                 "return": 0.0,
                 "hit": false
+              },
+              {
+                "race_no": 9,
+                "post_time": "16:35",
+                "bet_type": "位置Q",
+                "horses": [
+                  "5 牽旺富星",
+                  "3 幸運多彩"
+                ],
+                "combo": "5 牽旺富星＋3 幸運多彩",
+                "stake": 50,
+                "mkt_odds": 4.0,
+                "fair_odds": 4.0,
+                "ev_pct": 0.7,
+                "reason": "clear 位置Q高命中鎖利",
+                "return": 0.0,
+                "hit": false
+              },
+              {
+                "race_no": 9,
+                "post_time": "16:35",
+                "bet_type": "位置",
+                "horses": [
+                  "5 牽旺富星"
+                ],
+                "combo": "5 牽旺富星",
+                "stake": 20,
+                "mkt_odds": 1.5,
+                "fair_odds": 1.58,
+                "ev_pct": -4.8,
+                "reason": "正溢價單位置 (EV>=+2%)",
+                "return": 34.0,
+                "hit": true
               }
             ]
           }
@@ -38890,14 +39454,14 @@ window.GWM_LATEST_BUNDLE = {
         {
           "label": "挑戰者 A：clear 場連贏比重微調至 55%（Q 55% / QP 45%）",
           "code": "challenger_qin_tilt55",
-          "total_meetings": 107,
-          "total_races": 1002,
-          "total_stake": 53500.0,
-          "total_return": 52444.5,
-          "total_pnl": -1055.5,
-          "total_roi_pct": -1.97,
-          "win_day_pct": 40.2,
-          "log_loss": 2.0964,
+          "total_meetings": 108,
+          "total_races": 1012,
+          "total_stake": 54000.0,
+          "total_return": 53651.5,
+          "total_pnl": -348.5,
+          "total_roi_pct": -0.65,
+          "win_day_pct": 40.7,
+          "log_loss": 2.1008,
           "seasons": {
             "2025/26": {
               "meetings": 76,
@@ -38911,197 +39475,229 @@ window.GWM_LATEST_BUNDLE = {
               "top1_hit_pct": 28.15
             },
             "2026/27": {
-              "meetings": 31,
-              "races": 291,
-              "stake": 15500.0,
-              "return": 16684.0,
-              "pnl": 1184.0,
-              "roi_pct": 7.64,
-              "win_day_pct": 45.2,
-              "log_loss": 2.1358,
-              "top1_hit_pct": 27.08
+              "meetings": 32,
+              "races": 301,
+              "stake": 16000.0,
+              "return": 17891.0,
+              "pnl": 1891.0,
+              "roi_pct": 11.82,
+              "win_day_pct": 46.9,
+              "log_loss": 2.1493,
+              "top1_hit_pct": 26.51
             }
           },
           "target_day": {
-            "racedate": "2026-12-23",
+            "racedate": "2026-12-26",
             "season": "2026/27",
             "stake": 500.0,
-            "return": 346.5,
-            "pnl": -153.5,
-            "roi_pct": -30.7,
+            "return": 1207.0,
+            "pnl": 707.0,
+            "roi_pct": 141.4,
             "stake_races": [
-              2,
+              3,
               4,
-              7,
+              6,
               9
             ],
             "tickets": [
               {
-                "race_no": 2,
-                "post_time": "19:10",
-                "bet_type": "連贏",
-                "horses": [
-                  "1 北斗福星",
-                  "6 加州熱浪"
-                ],
-                "combo": "1 北斗福星＋6 加州熱浪",
-                "stake": 60,
-                "mkt_odds": 10.0,
-                "fair_odds": 9.8,
-                "ev_pct": 1.9,
-                "reason": "clear 低磨損連贏主軸 (gap 11.75pp)",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 2,
-                "post_time": "19:10",
+                "race_no": 3,
+                "post_time": "13:30",
                 "bet_type": "位置Q",
                 "horses": [
-                  "1 北斗福星",
-                  "6 加州熱浪"
+                  "2 紫荊傳令",
+                  "8 昭易搵"
                 ],
-                "combo": "1 北斗福星＋6 加州熱浪",
-                "stake": 40,
-                "mkt_odds": 4.2,
-                "fair_odds": 3.9,
-                "ev_pct": 6.4,
-                "reason": "clear 位置Q高命中鎖利",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 4,
-                "post_time": "20:10",
-                "bet_type": "連贏",
-                "horses": [
-                  "9 天寶威威",
-                  "12 快樂共濟"
-                ],
-                "combo": "9 天寶威威＋12 快樂共濟",
-                "stake": 70,
-                "mkt_odds": 5.6,
-                "fair_odds": 5.7,
-                "ev_pct": -1.6,
-                "reason": "clear 主推低水轉連贏核心 (42.6%+14.9%)",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 4,
-                "post_time": "20:10",
-                "bet_type": "位置Q",
-                "horses": [
-                  "9 天寶威威",
-                  "12 快樂共濟"
-                ],
-                "combo": "9 天寶威威＋12 快樂共濟",
-                "stake": 60,
-                "mkt_odds": 2.6,
-                "fair_odds": 2.6,
-                "ev_pct": 1.2,
-                "reason": "位置Q雙重三甲保險（防一冠一季全失）",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 7,
-                "post_time": "21:45",
-                "bet_type": "位置Q",
-                "horses": [
-                  "10 明德輝煌",
-                  "7 烈焰光芒"
-                ],
-                "combo": "10 明德輝煌＋7 烈焰光芒",
-                "stake": 70,
-                "mkt_odds": 3.2,
-                "fair_odds": 2.5,
-                "ev_pct": 27.4,
-                "reason": "moderate 雙強位置Q核心",
-                "return": 227.5,
+                "combo": "2 紫荊傳令＋8 昭易搵",
+                "stake": 110,
+                "mkt_odds": 1.8,
+                "fair_odds": 1.8,
+                "ev_pct": 1.1,
+                "reason": "🐋 大戶位置膽 #2 (歷史入圍40.7%) 配首選",
+                "return": 198.0,
                 "hit": true
               },
               {
-                "race_no": 7,
-                "post_time": "21:45",
-                "bet_type": "連贏",
-                "horses": [
-                  "10 明德輝煌",
-                  "7 烈焰光芒"
-                ],
-                "combo": "10 明德輝煌＋7 烈焰光芒",
-                "stake": 30,
-                "mkt_odds": 7.4,
-                "fair_odds": 5.8,
-                "ev_pct": 27.2,
-                "reason": "moderate 連贏增值",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 7,
-                "post_time": "21:45",
+                "race_no": 3,
+                "post_time": "13:30",
                 "bet_type": "位置Q",
                 "horses": [
-                  "10 明德輝煌",
-                  "8 喵喵怪"
+                  "2 紫荊傳令",
+                  "3 勇謀神駒"
                 ],
-                "combo": "10 明德輝煌＋8 喵喵怪",
+                "combo": "2 紫荊傳令＋3 勇謀神駒",
                 "stake": 20,
-                "mkt_odds": 3.1,
-                "fair_odds": 3.1,
-                "ev_pct": 1.0,
-                "reason": "主推拖第三強防冷腳",
-                "return": 63.0,
+                "mkt_odds": 2.2,
+                "fair_odds": 2.4,
+                "ev_pct": -8.9,
+                "reason": "🐋 大戶位置膽拖第三強防冷",
+                "return": 45.0,
                 "hit": true
               },
               {
-                "race_no": 9,
-                "post_time": "22:50",
+                "race_no": 3,
+                "post_time": "13:30",
+                "bet_type": "連贏",
+                "horses": [
+                  "8 昭易搵",
+                  "2 紫荊傳令"
+                ],
+                "combo": "8 昭易搵＋2 紫荊傳令",
+                "stake": 20,
+                "mkt_odds": 3.6,
+                "fair_odds": 3.6,
+                "ev_pct": 0.2,
+                "reason": "低磨損連贏進攻",
+                "return": 0.0,
+                "hit": false
+              },
+              {
+                "race_no": 4,
+                "post_time": "14:00",
                 "bet_type": "獨贏",
                 "horses": [
-                  "5 幸運派彩"
+                  "1 超加加"
                 ],
-                "combo": "5 幸運派彩",
+                "combo": "1 超加加",
                 "stake": 20,
-                "mkt_odds": 3.0,
-                "fair_odds": 3.04,
-                "ev_pct": -1.3,
-                "reason": "強結構/正溢價首選 (32.89%)",
-                "return": 56.0,
-                "hit": true
+                "mkt_odds": 3.8,
+                "fair_odds": 3.61,
+                "ev_pct": 5.4,
+                "reason": "強結構/正溢價首選 (27.73%)",
+                "return": 0.0,
+                "hit": false
               },
               {
-                "race_no": 9,
-                "post_time": "22:50",
+                "race_no": 4,
+                "post_time": "14:00",
                 "bet_type": "連贏",
                 "horses": [
-                  "5 幸運派彩",
-                  "12 盈好威楓"
+                  "1 超加加",
+                  "4 喜豐年"
                 ],
-                "combo": "5 幸運派彩＋12 盈好威楓",
-                "stake": 90,
-                "mkt_odds": 5.8,
-                "fair_odds": 6.9,
-                "ev_pct": -16.2,
+                "combo": "1 超加加＋4 喜豐年",
+                "stake": 60,
+                "mkt_odds": 10.0,
+                "fair_odds": 8.6,
+                "ev_pct": 15.7,
                 "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
                 "return": 0.0,
                 "hit": false
               },
               {
-                "race_no": 9,
-                "post_time": "22:50",
+                "race_no": 4,
+                "post_time": "14:00",
                 "bet_type": "位置Q",
                 "horses": [
-                  "5 幸運派彩",
-                  "12 盈好威楓"
+                  "1 超加加",
+                  "4 喜豐年"
                 ],
-                "combo": "5 幸運派彩＋12 盈好威楓",
-                "stake": 40,
-                "mkt_odds": 2.2,
-                "fair_odds": 3.1,
-                "ev_pct": -28.2,
+                "combo": "1 超加加＋4 喜豐年",
+                "stake": 20,
+                "mkt_odds": 4.2,
+                "fair_odds": 3.6,
+                "ev_pct": 17.1,
                 "reason": "位置Q三甲保護墊",
+                "return": 0.0,
+                "hit": false
+              },
+              {
+                "race_no": 4,
+                "post_time": "14:00",
+                "bet_type": "位置",
+                "horses": [
+                  "1 超加加"
+                ],
+                "combo": "1 超加加",
+                "stake": 20,
+                "mkt_odds": 1.6,
+                "fair_odds": 1.54,
+                "ev_pct": 3.7,
+                "reason": "正溢價單位置 (EV>=+2%)",
+                "return": 33.0,
+                "hit": true
+              },
+              {
+                "race_no": 6,
+                "post_time": "15:00",
+                "bet_type": "獨贏",
+                "horses": [
+                  "1 八玲瓏"
+                ],
+                "combo": "1 八玲瓏",
+                "stake": 20,
+                "mkt_odds": 3.6,
+                "fair_odds": 3.33,
+                "ev_pct": 8.2,
+                "reason": "強結構/正溢價首選 (30.05%)",
+                "return": 72.0,
+                "hit": true
+              },
+              {
+                "race_no": 6,
+                "post_time": "15:00",
+                "bet_type": "連贏",
+                "horses": [
+                  "1 八玲瓏",
+                  "7 太康銘耀"
+                ],
+                "combo": "1 八玲瓏＋7 太康銘耀",
+                "stake": 80,
+                "mkt_odds": 9.2,
+                "fair_odds": 7.9,
+                "ev_pct": 16.1,
+                "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
+                "return": 736.0,
+                "hit": true
+              },
+              {
+                "race_no": 6,
+                "post_time": "15:00",
+                "bet_type": "位置Q",
+                "horses": [
+                  "1 八玲瓏",
+                  "7 太康銘耀"
+                ],
+                "combo": "1 八玲瓏＋7 太康銘耀",
+                "stake": 30,
+                "mkt_odds": 4.1,
+                "fair_odds": 3.4,
+                "ev_pct": 20.6,
+                "reason": "位置Q三甲保護墊",
+                "return": 123.0,
+                "hit": true
+              },
+              {
+                "race_no": 9,
+                "post_time": "16:35",
+                "bet_type": "連贏",
+                "horses": [
+                  "5 牽旺富星",
+                  "3 幸運多彩"
+                ],
+                "combo": "5 牽旺富星＋3 幸運多彩",
+                "stake": 60,
+                "mkt_odds": 9.3,
+                "fair_odds": 9.8,
+                "ev_pct": -5.6,
+                "reason": "clear 低磨損連贏主軸 (gap 11.28pp)",
+                "return": 0.0,
+                "hit": false
+              },
+              {
+                "race_no": 9,
+                "post_time": "16:35",
+                "bet_type": "位置Q",
+                "horses": [
+                  "5 牽旺富星",
+                  "3 幸運多彩"
+                ],
+                "combo": "5 牽旺富星＋3 幸運多彩",
+                "stake": 40,
+                "mkt_odds": 4.0,
+                "fair_odds": 4.0,
+                "ev_pct": -0.2,
+                "reason": "clear 位置Q高命中鎖利",
                 "return": 0.0,
                 "hit": false
               }
@@ -39111,14 +39707,14 @@ window.GWM_LATEST_BUNDLE = {
         {
           "label": "挑戰者 B：提高第 3–4 注場門檻（GWM Edge >= 38 先落注）",
           "code": "challenger_edge_floor38",
-          "total_meetings": 107,
-          "total_races": 1002,
-          "total_stake": 53500.0,
-          "total_return": 52029.0,
-          "total_pnl": -1471.0,
-          "total_roi_pct": -2.75,
-          "win_day_pct": 40.2,
-          "log_loss": 2.0964,
+          "total_meetings": 108,
+          "total_races": 1012,
+          "total_stake": 54000.0,
+          "total_return": 53236.0,
+          "total_pnl": -764.0,
+          "total_roi_pct": -1.41,
+          "win_day_pct": 40.7,
+          "log_loss": 2.1008,
           "seasons": {
             "2025/26": {
               "meetings": 76,
@@ -39132,110 +39728,229 @@ window.GWM_LATEST_BUNDLE = {
               "top1_hit_pct": 28.15
             },
             "2026/27": {
-              "meetings": 31,
-              "races": 291,
-              "stake": 15500.0,
-              "return": 15862.5,
-              "pnl": 362.5,
-              "roi_pct": 2.34,
-              "win_day_pct": 41.9,
-              "log_loss": 2.1358,
-              "top1_hit_pct": 27.08
+              "meetings": 32,
+              "races": 301,
+              "stake": 16000.0,
+              "return": 17069.5,
+              "pnl": 1069.5,
+              "roi_pct": 6.68,
+              "win_day_pct": 43.8,
+              "log_loss": 2.1493,
+              "top1_hit_pct": 26.51
             }
           },
           "target_day": {
-            "racedate": "2026-12-23",
+            "racedate": "2026-12-26",
             "season": "2026/27",
             "stake": 500.0,
-            "return": 56.0,
-            "pnl": -444.0,
-            "roi_pct": -88.8,
+            "return": 1207.0,
+            "pnl": 707.0,
+            "roi_pct": 141.4,
             "stake_races": [
+              3,
               4,
+              6,
               9
             ],
             "tickets": [
               {
-                "race_no": 4,
-                "post_time": "20:10",
-                "bet_type": "連贏",
-                "horses": [
-                  "9 天寶威威",
-                  "12 快樂共濟"
-                ],
-                "combo": "9 天寶威威＋12 快樂共濟",
-                "stake": 120,
-                "mkt_odds": 5.6,
-                "fair_odds": 5.7,
-                "ev_pct": -1.6,
-                "reason": "clear 主推低水轉連贏核心 (42.6%+14.9%)",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 4,
-                "post_time": "20:10",
+                "race_no": 3,
+                "post_time": "13:30",
                 "bet_type": "位置Q",
                 "horses": [
-                  "9 天寶威威",
-                  "12 快樂共濟"
+                  "2 紫荊傳令",
+                  "8 昭易搵"
                 ],
-                "combo": "9 天寶威威＋12 快樂共濟",
-                "stake": 120,
-                "mkt_odds": 2.6,
-                "fair_odds": 2.6,
-                "ev_pct": 1.2,
-                "reason": "位置Q雙重三甲保險（防一冠一季全失）",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 9,
-                "post_time": "22:50",
-                "bet_type": "獨贏",
-                "horses": [
-                  "5 幸運派彩"
-                ],
-                "combo": "5 幸運派彩",
-                "stake": 20,
-                "mkt_odds": 3.0,
-                "fair_odds": 3.04,
-                "ev_pct": -1.3,
-                "reason": "強結構/正溢價首選 (32.89%)",
-                "return": 56.0,
+                "combo": "2 紫荊傳令＋8 昭易搵",
+                "stake": 110,
+                "mkt_odds": 1.8,
+                "fair_odds": 1.8,
+                "ev_pct": 1.1,
+                "reason": "🐋 大戶位置膽 #2 (歷史入圍40.7%) 配首選",
+                "return": 198.0,
                 "hit": true
               },
               {
-                "race_no": 9,
-                "post_time": "22:50",
+                "race_no": 3,
+                "post_time": "13:30",
+                "bet_type": "位置Q",
+                "horses": [
+                  "2 紫荊傳令",
+                  "3 勇謀神駒"
+                ],
+                "combo": "2 紫荊傳令＋3 勇謀神駒",
+                "stake": 20,
+                "mkt_odds": 2.2,
+                "fair_odds": 2.4,
+                "ev_pct": -8.9,
+                "reason": "🐋 大戶位置膽拖第三強防冷",
+                "return": 45.0,
+                "hit": true
+              },
+              {
+                "race_no": 3,
+                "post_time": "13:30",
                 "bet_type": "連贏",
                 "horses": [
-                  "5 幸運派彩",
-                  "12 盈好威楓"
+                  "8 昭易搵",
+                  "2 紫荊傳令"
                 ],
-                "combo": "5 幸運派彩＋12 盈好威楓",
-                "stake": 160,
-                "mkt_odds": 5.8,
-                "fair_odds": 6.9,
-                "ev_pct": -16.2,
+                "combo": "8 昭易搵＋2 紫荊傳令",
+                "stake": 20,
+                "mkt_odds": 3.6,
+                "fair_odds": 3.6,
+                "ev_pct": 0.2,
+                "reason": "低磨損連贏進攻",
+                "return": 0.0,
+                "hit": false
+              },
+              {
+                "race_no": 4,
+                "post_time": "14:00",
+                "bet_type": "獨贏",
+                "horses": [
+                  "1 超加加"
+                ],
+                "combo": "1 超加加",
+                "stake": 20,
+                "mkt_odds": 3.8,
+                "fair_odds": 3.61,
+                "ev_pct": 5.4,
+                "reason": "強結構/正溢價首選 (27.73%)",
+                "return": 0.0,
+                "hit": false
+              },
+              {
+                "race_no": 4,
+                "post_time": "14:00",
+                "bet_type": "連贏",
+                "horses": [
+                  "1 超加加",
+                  "4 喜豐年"
+                ],
+                "combo": "1 超加加＋4 喜豐年",
+                "stake": 60,
+                "mkt_odds": 10.0,
+                "fair_odds": 8.6,
+                "ev_pct": 15.7,
                 "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
                 "return": 0.0,
                 "hit": false
               },
               {
-                "race_no": 9,
-                "post_time": "22:50",
+                "race_no": 4,
+                "post_time": "14:00",
                 "bet_type": "位置Q",
                 "horses": [
-                  "5 幸運派彩",
-                  "12 盈好威楓"
+                  "1 超加加",
+                  "4 喜豐年"
                 ],
-                "combo": "5 幸運派彩＋12 盈好威楓",
-                "stake": 80,
-                "mkt_odds": 2.2,
-                "fair_odds": 3.1,
-                "ev_pct": -28.2,
+                "combo": "1 超加加＋4 喜豐年",
+                "stake": 20,
+                "mkt_odds": 4.2,
+                "fair_odds": 3.6,
+                "ev_pct": 17.1,
                 "reason": "位置Q三甲保護墊",
+                "return": 0.0,
+                "hit": false
+              },
+              {
+                "race_no": 4,
+                "post_time": "14:00",
+                "bet_type": "位置",
+                "horses": [
+                  "1 超加加"
+                ],
+                "combo": "1 超加加",
+                "stake": 20,
+                "mkt_odds": 1.6,
+                "fair_odds": 1.54,
+                "ev_pct": 3.7,
+                "reason": "正溢價單位置 (EV>=+2%)",
+                "return": 33.0,
+                "hit": true
+              },
+              {
+                "race_no": 6,
+                "post_time": "15:00",
+                "bet_type": "獨贏",
+                "horses": [
+                  "1 八玲瓏"
+                ],
+                "combo": "1 八玲瓏",
+                "stake": 20,
+                "mkt_odds": 3.6,
+                "fair_odds": 3.33,
+                "ev_pct": 8.2,
+                "reason": "強結構/正溢價首選 (30.05%)",
+                "return": 72.0,
+                "hit": true
+              },
+              {
+                "race_no": 6,
+                "post_time": "15:00",
+                "bet_type": "連贏",
+                "horses": [
+                  "1 八玲瓏",
+                  "7 太康銘耀"
+                ],
+                "combo": "1 八玲瓏＋7 太康銘耀",
+                "stake": 80,
+                "mkt_odds": 9.2,
+                "fair_odds": 7.9,
+                "ev_pct": 16.1,
+                "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
+                "return": 736.0,
+                "hit": true
+              },
+              {
+                "race_no": 6,
+                "post_time": "15:00",
+                "bet_type": "位置Q",
+                "horses": [
+                  "1 八玲瓏",
+                  "7 太康銘耀"
+                ],
+                "combo": "1 八玲瓏＋7 太康銘耀",
+                "stake": 30,
+                "mkt_odds": 4.1,
+                "fair_odds": 3.4,
+                "ev_pct": 20.6,
+                "reason": "位置Q三甲保護墊",
+                "return": 123.0,
+                "hit": true
+              },
+              {
+                "race_no": 9,
+                "post_time": "16:35",
+                "bet_type": "連贏",
+                "horses": [
+                  "5 牽旺富星",
+                  "3 幸運多彩"
+                ],
+                "combo": "5 牽旺富星＋3 幸運多彩",
+                "stake": 50,
+                "mkt_odds": 9.3,
+                "fair_odds": 9.8,
+                "ev_pct": -5.6,
+                "reason": "clear 低磨損連贏主軸 (gap 11.28pp)",
+                "return": 0.0,
+                "hit": false
+              },
+              {
+                "race_no": 9,
+                "post_time": "16:35",
+                "bet_type": "位置Q",
+                "horses": [
+                  "5 牽旺富星",
+                  "3 幸運多彩"
+                ],
+                "combo": "5 牽旺富星＋3 幸運多彩",
+                "stake": 50,
+                "mkt_odds": 4.0,
+                "fair_odds": 4.0,
+                "ev_pct": -0.2,
+                "reason": "clear 位置Q高命中鎖利",
                 "return": 0.0,
                 "hit": false
               }
@@ -39245,14 +39960,14 @@ window.GWM_LATEST_BUNDLE = {
         {
           "label": "挑戰者 C：放寬單位置 EV 門檻（P >= 1.45 即買）",
           "code": "challenger_relaxed_place",
-          "total_meetings": 107,
-          "total_races": 1002,
-          "total_stake": 53500.0,
-          "total_return": 51884.0,
-          "total_pnl": -1616.0,
-          "total_roi_pct": -3.02,
-          "win_day_pct": 39.3,
-          "log_loss": 2.0964,
+          "total_meetings": 108,
+          "total_races": 1012,
+          "total_stake": 54000.0,
+          "total_return": 52962.0,
+          "total_pnl": -1038.0,
+          "total_roi_pct": -1.92,
+          "win_day_pct": 39.8,
+          "log_loss": 2.1008,
           "seasons": {
             "2025/26": {
               "meetings": 76,
@@ -39266,263 +39981,279 @@ window.GWM_LATEST_BUNDLE = {
               "top1_hit_pct": 28.15
             },
             "2026/27": {
-              "meetings": 31,
-              "races": 291,
-              "stake": 15500.0,
-              "return": 16149.0,
-              "pnl": 649.0,
-              "roi_pct": 4.19,
-              "win_day_pct": 45.2,
-              "log_loss": 2.1358,
-              "top1_hit_pct": 27.08
+              "meetings": 32,
+              "races": 301,
+              "stake": 16000.0,
+              "return": 17227.0,
+              "pnl": 1227.0,
+              "roi_pct": 7.67,
+              "win_day_pct": 46.9,
+              "log_loss": 2.1493,
+              "top1_hit_pct": 26.51
             }
           },
           "target_day": {
-            "racedate": "2026-12-23",
+            "racedate": "2026-12-26",
             "season": "2026/27",
             "stake": 500.0,
-            "return": 339.5,
-            "pnl": -160.5,
-            "roi_pct": -32.1,
+            "return": 1078.0,
+            "pnl": 578.0,
+            "roi_pct": 115.6,
             "stake_races": [
-              2,
+              3,
               4,
-              7,
+              6,
               9
             ],
             "tickets": [
               {
-                "race_no": 2,
-                "post_time": "19:10",
-                "bet_type": "連贏",
-                "horses": [
-                  "1 北斗福星",
-                  "6 加州熱浪"
-                ],
-                "combo": "1 北斗福星＋6 加州熱浪",
-                "stake": 40,
-                "mkt_odds": 10.0,
-                "fair_odds": 9.8,
-                "ev_pct": 1.9,
-                "reason": "clear 低磨損連贏主軸 (gap 11.75pp)",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 2,
-                "post_time": "19:10",
+                "race_no": 3,
+                "post_time": "13:30",
                 "bet_type": "位置Q",
                 "horses": [
-                  "1 北斗福星",
-                  "6 加州熱浪"
+                  "2 紫荊傳令",
+                  "8 昭易搵"
                 ],
-                "combo": "1 北斗福星＋6 加州熱浪",
-                "stake": 40,
-                "mkt_odds": 4.2,
-                "fair_odds": 3.9,
-                "ev_pct": 6.4,
-                "reason": "clear 位置Q高命中鎖利",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 2,
-                "post_time": "19:10",
-                "bet_type": "位置",
-                "horses": [
-                  "1 北斗福星"
-                ],
-                "combo": "1 北斗福星",
-                "stake": 20,
-                "mkt_odds": 1.4,
-                "fair_odds": 1.56,
-                "ev_pct": -10.2,
-                "reason": "正溢價單位置 (EV>=+2%)",
-                "return": 29.0,
-                "hit": true
-              },
-              {
-                "race_no": 4,
-                "post_time": "20:10",
-                "bet_type": "連贏",
-                "horses": [
-                  "9 天寶威威",
-                  "12 快樂共濟"
-                ],
-                "combo": "9 天寶威威＋12 快樂共濟",
-                "stake": 50,
-                "mkt_odds": 5.6,
-                "fair_odds": 5.7,
-                "ev_pct": -1.6,
-                "reason": "clear 主推低水轉連贏核心 (42.6%+14.9%)",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 4,
-                "post_time": "20:10",
-                "bet_type": "位置Q",
-                "horses": [
-                  "9 天寶威威",
-                  "12 快樂共濟"
-                ],
-                "combo": "9 天寶威威＋12 快樂共濟",
-                "stake": 60,
-                "mkt_odds": 2.6,
-                "fair_odds": 2.6,
-                "ev_pct": 1.2,
-                "reason": "位置Q雙重三甲保險（防一冠一季全失）",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 4,
-                "post_time": "20:10",
-                "bet_type": "位置",
-                "horses": [
-                  "12 快樂共濟"
-                ],
-                "combo": "12 快樂共濟",
-                "stake": 20,
+                "combo": "2 紫荊傳令＋8 昭易搵",
+                "stake": 80,
                 "mkt_odds": 1.8,
-                "fair_odds": 2.02,
-                "ev_pct": -10.7,
-                "reason": "Soft-cover 次選正溢價位置",
-                "return": 0.0,
-                "hit": false
-              },
-              {
-                "race_no": 7,
-                "post_time": "21:45",
-                "bet_type": "位置Q",
-                "horses": [
-                  "10 明德輝煌",
-                  "7 烈焰光芒"
-                ],
-                "combo": "10 明德輝煌＋7 烈焰光芒",
-                "stake": 50,
-                "mkt_odds": 3.2,
-                "fair_odds": 2.5,
-                "ev_pct": 27.4,
-                "reason": "moderate 雙強位置Q核心",
-                "return": 162.5,
+                "fair_odds": 1.8,
+                "ev_pct": 1.1,
+                "reason": "🐋 大戶位置膽 #2 (歷史入圍40.7%) 配首選",
+                "return": 144.0,
                 "hit": true
               },
               {
-                "race_no": 7,
-                "post_time": "21:45",
+                "race_no": 3,
+                "post_time": "13:30",
+                "bet_type": "位置Q",
+                "horses": [
+                  "2 紫荊傳令",
+                  "3 勇謀神駒"
+                ],
+                "combo": "2 紫荊傳令＋3 勇謀神駒",
+                "stake": 20,
+                "mkt_odds": 2.2,
+                "fair_odds": 2.4,
+                "ev_pct": -8.9,
+                "reason": "🐋 大戶位置膽拖第三強防冷",
+                "return": 45.0,
+                "hit": true
+              },
+              {
+                "race_no": 3,
+                "post_time": "13:30",
                 "bet_type": "連贏",
                 "horses": [
-                  "10 明德輝煌",
-                  "7 烈焰光芒"
+                  "8 昭易搵",
+                  "2 紫荊傳令"
                 ],
-                "combo": "10 明德輝煌＋7 烈焰光芒",
-                "stake": 30,
-                "mkt_odds": 7.4,
-                "fair_odds": 5.8,
-                "ev_pct": 27.2,
-                "reason": "moderate 連贏增值",
+                "combo": "8 昭易搵＋2 紫荊傳令",
+                "stake": 20,
+                "mkt_odds": 3.6,
+                "fair_odds": 3.6,
+                "ev_pct": 0.2,
+                "reason": "低磨損連贏進攻",
                 "return": 0.0,
                 "hit": false
               },
               {
-                "race_no": 7,
-                "post_time": "21:45",
-                "bet_type": "位置Q",
-                "horses": [
-                  "10 明德輝煌",
-                  "8 喵喵怪"
-                ],
-                "combo": "10 明德輝煌＋8 喵喵怪",
-                "stake": 20,
-                "mkt_odds": 3.1,
-                "fair_odds": 3.1,
-                "ev_pct": 1.0,
-                "reason": "主推拖第三強防冷腳",
-                "return": 63.0,
-                "hit": true
-              },
-              {
-                "race_no": 7,
-                "post_time": "21:45",
+                "race_no": 3,
+                "post_time": "13:30",
                 "bet_type": "位置",
                 "horses": [
-                  "10 明德輝煌"
+                  "8 昭易搵"
                 ],
-                "combo": "10 明德輝煌",
-                "stake": 20,
-                "mkt_odds": 1.4,
-                "fair_odds": 1.47,
-                "ev_pct": -5.0,
-                "reason": "正溢價單位置護航",
-                "return": 29.0,
+                "combo": "8 昭易搵",
+                "stake": 30,
+                "mkt_odds": 1.5,
+                "fair_odds": 1.51,
+                "ev_pct": -0.6,
+                "reason": "正溢價穩健位置",
+                "return": 45.0,
                 "hit": true
               },
               {
-                "race_no": 9,
-                "post_time": "22:50",
+                "race_no": 4,
+                "post_time": "14:00",
                 "bet_type": "獨贏",
                 "horses": [
-                  "5 幸運派彩"
+                  "1 超加加"
                 ],
-                "combo": "5 幸運派彩",
+                "combo": "1 超加加",
                 "stake": 20,
-                "mkt_odds": 3.0,
-                "fair_odds": 3.04,
-                "ev_pct": -1.3,
-                "reason": "強結構/正溢價首選 (32.89%)",
-                "return": 56.0,
-                "hit": true
+                "mkt_odds": 3.8,
+                "fair_odds": 3.61,
+                "ev_pct": 5.4,
+                "reason": "強結構/正溢價首選 (27.73%)",
+                "return": 0.0,
+                "hit": false
               },
               {
-                "race_no": 9,
-                "post_time": "22:50",
+                "race_no": 4,
+                "post_time": "14:00",
                 "bet_type": "連贏",
                 "horses": [
-                  "5 幸運派彩",
-                  "12 盈好威楓"
+                  "1 超加加",
+                  "4 喜豐年"
                 ],
-                "combo": "5 幸運派彩＋12 盈好威楓",
-                "stake": 80,
-                "mkt_odds": 5.8,
-                "fair_odds": 6.9,
-                "ev_pct": -16.2,
+                "combo": "1 超加加＋4 喜豐年",
+                "stake": 60,
+                "mkt_odds": 10.0,
+                "fair_odds": 8.6,
+                "ev_pct": 15.7,
                 "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
                 "return": 0.0,
                 "hit": false
               },
               {
-                "race_no": 9,
-                "post_time": "22:50",
+                "race_no": 4,
+                "post_time": "14:00",
                 "bet_type": "位置Q",
                 "horses": [
-                  "5 幸運派彩",
-                  "12 盈好威楓"
+                  "1 超加加",
+                  "4 喜豐年"
                 ],
-                "combo": "5 幸運派彩＋12 盈好威楓",
-                "stake": 30,
-                "mkt_odds": 2.2,
-                "fair_odds": 3.1,
-                "ev_pct": -28.2,
+                "combo": "1 超加加＋4 喜豐年",
+                "stake": 20,
+                "mkt_odds": 4.2,
+                "fair_odds": 3.6,
+                "ev_pct": 17.1,
                 "reason": "位置Q三甲保護墊",
                 "return": 0.0,
                 "hit": false
               },
               {
-                "race_no": 9,
-                "post_time": "22:50",
+                "race_no": 4,
+                "post_time": "14:00",
                 "bet_type": "位置",
                 "horses": [
-                  "12 盈好威楓"
+                  "1 超加加"
                 ],
-                "combo": "12 盈好威楓",
+                "combo": "1 超加加",
                 "stake": 20,
-                "mkt_odds": 1.9,
-                "fair_odds": 2.01,
-                "ev_pct": -5.5,
+                "mkt_odds": 1.6,
+                "fair_odds": 1.54,
+                "ev_pct": 3.7,
                 "reason": "正溢價單位置 (EV>=+2%)",
+                "return": 33.0,
+                "hit": true
+              },
+              {
+                "race_no": 6,
+                "post_time": "15:00",
+                "bet_type": "獨贏",
+                "horses": [
+                  "1 八玲瓏"
+                ],
+                "combo": "1 八玲瓏",
+                "stake": 20,
+                "mkt_odds": 3.6,
+                "fair_odds": 3.33,
+                "ev_pct": 8.2,
+                "reason": "強結構/正溢價首選 (30.05%)",
+                "return": 72.0,
+                "hit": true
+              },
+              {
+                "race_no": 6,
+                "post_time": "15:00",
+                "bet_type": "連贏",
+                "horses": [
+                  "1 八玲瓏",
+                  "7 太康銘耀"
+                ],
+                "combo": "1 八玲瓏＋7 太康銘耀",
+                "stake": 60,
+                "mkt_odds": 9.2,
+                "fair_odds": 7.9,
+                "ev_pct": 16.1,
+                "reason": "低磨損連贏主軸 (-4.3% 池磨損)",
+                "return": 552.0,
+                "hit": true
+              },
+              {
+                "race_no": 6,
+                "post_time": "15:00",
+                "bet_type": "位置Q",
+                "horses": [
+                  "1 八玲瓏",
+                  "7 太康銘耀"
+                ],
+                "combo": "1 八玲瓏＋7 太康銘耀",
+                "stake": 30,
+                "mkt_odds": 4.1,
+                "fair_odds": 3.4,
+                "ev_pct": 20.6,
+                "reason": "位置Q三甲保護墊",
+                "return": 123.0,
+                "hit": true
+              },
+              {
+                "race_no": 6,
+                "post_time": "15:00",
+                "bet_type": "位置",
+                "horses": [
+                  "1 八玲瓏"
+                ],
+                "combo": "1 八玲瓏",
+                "stake": 20,
+                "mkt_odds": 1.5,
+                "fair_odds": 1.48,
+                "ev_pct": 1.3,
+                "reason": "正溢價單位置 (EV>=+2%)",
+                "return": 30.0,
+                "hit": true
+              },
+              {
+                "race_no": 9,
+                "post_time": "16:35",
+                "bet_type": "連贏",
+                "horses": [
+                  "5 牽旺富星",
+                  "3 幸運多彩"
+                ],
+                "combo": "5 牽旺富星＋3 幸運多彩",
+                "stake": 40,
+                "mkt_odds": 9.3,
+                "fair_odds": 9.8,
+                "ev_pct": -5.6,
+                "reason": "clear 低磨損連贏主軸 (gap 11.28pp)",
                 "return": 0.0,
                 "hit": false
+              },
+              {
+                "race_no": 9,
+                "post_time": "16:35",
+                "bet_type": "位置Q",
+                "horses": [
+                  "5 牽旺富星",
+                  "3 幸運多彩"
+                ],
+                "combo": "5 牽旺富星＋3 幸運多彩",
+                "stake": 40,
+                "mkt_odds": 4.0,
+                "fair_odds": 4.0,
+                "ev_pct": -0.2,
+                "reason": "clear 位置Q高命中鎖利",
+                "return": 0.0,
+                "hit": false
+              },
+              {
+                "race_no": 9,
+                "post_time": "16:35",
+                "bet_type": "位置",
+                "horses": [
+                  "5 牽旺富星"
+                ],
+                "combo": "5 牽旺富星",
+                "stake": 20,
+                "mkt_odds": 1.5,
+                "fair_odds": 1.58,
+                "ev_pct": -5.2,
+                "reason": "正溢價單位置 (EV>=+2%)",
+                "return": 34.0,
+                "hit": true
               }
             ]
           }
@@ -39533,174 +40264,178 @@ window.GWM_LATEST_BUNDLE = {
       {
         "race_no": 1,
         "class_ch": "第五班",
-        "distance": 1650,
-        "shape": "moderate",
-        "edge_score": -4.62,
+        "distance": 1200,
+        "shape": "clear",
+        "edge_score": 20.69,
         "edge_notes": [
           "五班高雜訊(-35)"
         ],
         "is_staked_v10_1": false,
         "v10_top3": [
           {
+            "no": 2,
+            "name": "萬里雲",
+            "p_v10_pct": 29.41,
+            "p_model_pct": 13.52,
+            "win_odds": 3.2,
+            "actual_pos": 6
+          },
+          {
+            "no": 7,
+            "name": "海鑽石",
+            "p_v10_pct": 13.72,
+            "p_model_pct": 13.5,
+            "win_odds": 6.4,
+            "actual_pos": 8
+          },
+          {
             "no": 6,
-            "name": "鑽得勝",
-            "p_v10_pct": 25.53,
-            "p_model_pct": 16.5,
-            "win_odds": 3.7,
-            "actual_pos": 11
-          },
-          {
-            "no": 9,
-            "name": "銳一",
-            "p_v10_pct": 20.15,
-            "p_model_pct": 16.85,
-            "win_odds": 4.6,
+            "name": "錶之無限",
+            "p_v10_pct": 11.48,
+            "p_model_pct": 17.61,
+            "win_odds": 7.8,
             "actual_pos": 5
-          },
-          {
-            "no": 8,
-            "name": "萬事勝利",
-            "p_v10_pct": 11.83,
-            "p_model_pct": 15.85,
-            "win_odds": 7.4,
-            "actual_pos": 2
           }
         ],
         "actual_top3": [
           {
             "pos": 1,
             "dead_heat": false,
-            "no": 11,
-            "name": "精算特殊",
-            "win_odds": 12.0,
+            "no": 9,
+            "name": "牛精豪情",
+            "win_odds": 10.0,
             "v10_rank": 6,
-            "pure_model_rank": 10
+            "pure_model_rank": 5
           },
           {
             "pos": 2,
             "dead_heat": false,
-            "no": 8,
-            "name": "萬事勝利",
-            "win_odds": 7.4,
-            "v10_rank": 3,
-            "pure_model_rank": 3
+            "no": 14,
+            "name": "紅旺繽紛",
+            "win_odds": 29.0,
+            "v10_rank": 10,
+            "pure_model_rank": 6
           },
           {
             "pos": 3,
             "dead_heat": false,
-            "no": 1,
-            "name": "富裕君子",
-            "win_odds": 6.9,
-            "v10_rank": 5,
-            "pure_model_rank": 8
+            "no": 13,
+            "name": "快樂寶寶",
+            "win_odds": 21.0,
+            "v10_rank": 8,
+            "pure_model_rank": 7
           }
         ],
         "top1_hit": false,
-        "top3_hits_count": 1,
-        "qin_div": "8-11:$466.0",
-        "qpl_div": "8-11:$140.0, 1-11:$166.0, 1-8:$110.5"
+        "top3_hits_count": 0,
+        "qin_div": "9-14:$1148.0",
+        "qpl_div": "9-14:$285.0, 9-13:$237.0, 13-14:$422.5"
       },
       {
         "race_no": 2,
-        "class_ch": "第四班",
-        "distance": 1650,
+        "class_ch": "第五班",
+        "distance": 1800,
         "shape": "clear",
-        "edge_score": 33.75,
+        "edge_score": 32.23,
         "edge_notes": [
-          "假大熱基本面弱(-18)"
+          "五班高雜訊(-35)",
+          "連贏正溢價+27.1%(+8)"
         ],
-        "is_staked_v10_1": true,
+        "is_staked_v10_1": false,
         "v10_top3": [
           {
-            "no": 1,
-            "name": "北斗福星",
-            "p_v10_pct": 27.17,
-            "p_model_pct": 9.28,
-            "win_odds": 3.1,
-            "actual_pos": 3
-          },
-          {
             "no": 6,
-            "name": "加州熱浪",
-            "p_v10_pct": 15.42,
-            "p_model_pct": 7.13,
-            "win_odds": 5.0,
-            "actual_pos": 10
+            "name": "東方魅影",
+            "p_v10_pct": 35.54,
+            "p_model_pct": 47.01,
+            "win_odds": 3.2,
+            "actual_pos": 4
           },
           {
-            "no": 7,
-            "name": "頑童",
-            "p_v10_pct": 14.35,
-            "p_model_pct": 23.15,
-            "win_odds": 7.0,
-            "actual_pos": 4
+            "no": 11,
+            "name": "知恩圖報",
+            "p_v10_pct": 16.31,
+            "p_model_pct": 5.94,
+            "win_odds": 4.9,
+            "actual_pos": 5
+          },
+          {
+            "no": 12,
+            "name": "怪獸叉燒",
+            "p_v10_pct": 8.31,
+            "p_model_pct": 5.27,
+            "win_odds": 8.9,
+            "actual_pos": 3
           }
         ],
         "actual_top3": [
           {
             "pos": 1,
             "dead_heat": false,
-            "no": 12,
-            "name": "總統輝煌",
-            "win_odds": 10.0,
-            "v10_rank": 5,
-            "pure_model_rank": 6
+            "no": 3,
+            "name": "我最好",
+            "win_odds": 12.0,
+            "v10_rank": 4,
+            "pure_model_rank": 2
           },
           {
             "pos": 2,
             "dead_heat": false,
             "no": 2,
-            "name": "三寶進財",
-            "win_odds": 18.0,
-            "v10_rank": 8,
+            "name": "光輝歲月",
+            "win_odds": 13.0,
+            "v10_rank": 6,
             "pure_model_rank": 4
           },
           {
             "pos": 3,
             "dead_heat": false,
-            "no": 1,
-            "name": "北斗福星",
-            "win_odds": 3.1,
-            "v10_rank": 1,
-            "pure_model_rank": 3
+            "no": 12,
+            "name": "怪獸叉燒",
+            "win_odds": 8.9,
+            "v10_rank": 3,
+            "pure_model_rank": 5
           }
         ],
         "top1_hit": false,
         "top3_hits_count": 1,
-        "qin_div": "2-12:$925.5",
-        "qpl_div": "2-12:$255.0, 1-12:$64.0, 1-2:$99.5"
+        "qin_div": "2-3:$821.5",
+        "qpl_div": "2-3:$253.0, 3-12:$172.0, 2-12:$178.5"
       },
       {
         "race_no": 3,
-        "class_ch": "第三班",
-        "distance": 2200,
-        "shape": "flat",
-        "edge_score": 10.0,
-        "edge_notes": [],
-        "is_staked_v10_1": false,
+        "class_ch": "第二班",
+        "distance": 2000,
+        "shape": "clear",
+        "edge_score": 78.0,
+        "edge_notes": [
+          "二班高勝率大熱(+12)",
+          "首選黃金檔位(+6)"
+        ],
+        "is_staked_v10_1": true,
         "v10_top3": [
           {
-            "no": 12,
-            "name": "捷威",
-            "p_v10_pct": 29.98,
-            "p_model_pct": 11.46,
-            "win_odds": 2.9,
+            "no": 2,
+            "name": "紫荊傳令",
+            "p_v10_pct": 45.0,
+            "p_model_pct": 55.78,
+            "win_odds": 1.6,
             "actual_pos": 2
           },
           {
-            "no": 10,
-            "name": "幸運威龍",
-            "p_v10_pct": 28.35,
-            "p_model_pct": 31.57,
-            "win_odds": 3.6,
-            "actual_pos": 4
+            "no": 8,
+            "name": "昭易搵",
+            "p_v10_pct": 21.15,
+            "p_model_pct": 6.73,
+            "win_odds": 4.8,
+            "actual_pos": 3
           },
           {
-            "no": 2,
-            "name": "好實力",
-            "p_v10_pct": 15.68,
-            "p_model_pct": 14.05,
-            "win_odds": 5.4,
+            "no": 3,
+            "name": "勇謀神駒",
+            "p_v10_pct": 13.19,
+            "p_model_pct": 13.25,
+            "win_odds": 7.6,
             "actual_pos": 1
           }
         ],
@@ -39708,206 +40443,419 @@ window.GWM_LATEST_BUNDLE = {
           {
             "pos": 1,
             "dead_heat": false,
-            "no": 2,
-            "name": "好實力",
-            "win_odds": 5.4,
+            "no": 3,
+            "name": "勇謀神駒",
+            "win_odds": 7.6,
             "v10_rank": 3,
             "pure_model_rank": 2
           },
           {
             "pos": 2,
             "dead_heat": false,
-            "no": 12,
-            "name": "捷威",
-            "win_odds": 2.9,
+            "no": 2,
+            "name": "紫荊傳令",
+            "win_odds": 1.6,
             "v10_rank": 1,
-            "pure_model_rank": 3
+            "pure_model_rank": 1
           },
           {
             "pos": 3,
             "dead_heat": false,
-            "no": 1,
-            "name": "展雄志",
-            "win_odds": 23.0,
-            "v10_rank": 6,
-            "pure_model_rank": 6
+            "no": 8,
+            "name": "昭易搵",
+            "win_odds": 4.8,
+            "v10_rank": 2,
+            "pure_model_rank": 4
           }
         ],
         "top1_hit": false,
-        "top3_hits_count": 2,
-        "qin_div": "2-12:$77.5",
-        "qpl_div": "2-12:$31.5, 1-2:$146.5, 1-12:$119.0"
+        "top3_hits_count": 3,
+        "qin_div": "2-3:$49.5",
+        "qpl_div": "2-3:$22.5, 3-8:$35.5, 2-8:$18.0"
       },
       {
         "race_no": 4,
         "class_ch": "第四班",
-        "distance": 1200,
+        "distance": 1650,
         "shape": "clear",
-        "edge_score": 60.0,
-        "edge_notes": [],
+        "edge_score": 58.69,
+        "edge_notes": [
+          "連贏正溢價+15.7%(+8)"
+        ],
         "is_staked_v10_1": true,
         "v10_top3": [
           {
-            "no": 9,
-            "name": "天寶威威",
-            "p_v10_pct": 42.6,
-            "p_model_pct": 21.94,
-            "win_odds": 2.3,
-            "actual_pos": 1
-          },
-          {
-            "no": 12,
-            "name": "快樂共濟",
-            "p_v10_pct": 14.9,
-            "p_model_pct": 12.95,
-            "win_odds": 5.5,
-            "actual_pos": 8
-          },
-          {
-            "no": 11,
-            "name": "朗日雪峰",
-            "p_v10_pct": 11.69,
-            "p_model_pct": 8.6,
-            "win_odds": 6.3,
-            "actual_pos": 5
-          }
-        ],
-        "actual_top3": [
-          {
-            "pos": 1,
-            "dead_heat": false,
-            "no": 9,
-            "name": "天寶威威",
-            "win_odds": 2.3,
-            "v10_rank": 1,
-            "pure_model_rank": 1
-          },
-          {
-            "pos": 2,
-            "dead_heat": false,
             "no": 1,
-            "name": "首飾悟空",
-            "win_odds": 9.3,
-            "v10_rank": 5,
-            "pure_model_rank": 2
-          },
-          {
-            "pos": 3,
-            "dead_heat": false,
-            "no": 6,
-            "name": "醒先生",
-            "win_odds": 7.6,
-            "v10_rank": 4,
-            "pure_model_rank": 6
-          }
-        ],
-        "top1_hit": true,
-        "top3_hits_count": 1,
-        "qin_div": "1-9:$113.5",
-        "qpl_div": "1-9:$45.5, 6-9:$42.0, 1-6:$103.0"
-      },
-      {
-        "race_no": 5,
-        "class_ch": "第四班",
-        "distance": 1650,
-        "shape": "flat",
-        "edge_score": 10.0,
-        "edge_notes": [],
-        "is_staked_v10_1": false,
-        "v10_top3": [
-          {
-            "no": 5,
-            "name": "有情有義",
-            "p_v10_pct": 20.8,
-            "p_model_pct": 9.33,
-            "win_odds": 4.0,
+            "name": "超加加",
+            "p_v10_pct": 27.73,
+            "p_model_pct": 26.57,
+            "win_odds": 3.8,
             "actual_pos": 2
           },
           {
-            "no": 1,
-            "name": "部族高手",
-            "p_v10_pct": 19.81,
-            "p_model_pct": 12.69,
-            "win_odds": 4.5,
-            "actual_pos": 7
+            "no": 4,
+            "name": "喜豐年",
+            "p_v10_pct": 17.04,
+            "p_model_pct": 9.68,
+            "win_odds": 4.8,
+            "actual_pos": 5
           },
           {
-            "no": 6,
-            "name": "步風雷",
-            "p_v10_pct": 17.37,
-            "p_model_pct": 20.52,
-            "win_odds": 5.7,
-            "actual_pos": 1
+            "no": 13,
+            "name": "林寶精神",
+            "p_v10_pct": 14.93,
+            "p_model_pct": 10.1,
+            "win_odds": 5.5,
+            "actual_pos": 3
           }
         ],
         "actual_top3": [
           {
             "pos": 1,
             "dead_heat": false,
-            "no": 6,
-            "name": "步風雷",
-            "win_odds": 5.7,
-            "v10_rank": 3,
-            "pure_model_rank": 1
+            "no": 7,
+            "name": "喜駿昇星",
+            "win_odds": 12.0,
+            "v10_rank": 6,
+            "pure_model_rank": 6
           },
           {
             "pos": 2,
             "dead_heat": false,
-            "no": 5,
-            "name": "有情有義",
-            "win_odds": 4.0,
+            "no": 1,
+            "name": "超加加",
+            "win_odds": 3.8,
             "v10_rank": 1,
-            "pure_model_rank": 5
+            "pure_model_rank": 1
           },
           {
             "pos": 3,
             "dead_heat": false,
-            "no": 10,
-            "name": "巴閉仔",
-            "win_odds": 10.0,
-            "v10_rank": 5,
-            "pure_model_rank": 7
+            "no": 13,
+            "name": "林寶精神",
+            "win_odds": 5.5,
+            "v10_rank": 3,
+            "pure_model_rank": 3
           }
         ],
         "top1_hit": false,
         "top3_hits_count": 2,
-        "qin_div": "5-6:$125.0",
-        "qpl_div": "5-6:$47.5, 6-10:$99.0, 5-10:$67.5"
+        "qin_div": "1-7:$291.5",
+        "qpl_div": "1-7:$105.0, 7-13:$107.5, 1-13:$45.0"
+      },
+      {
+        "race_no": 5,
+        "class_ch": "第四班",
+        "distance": 1200,
+        "shape": "flat",
+        "edge_score": 18.0,
+        "edge_notes": [
+          "四班質新馬首選(+8)"
+        ],
+        "is_staked_v10_1": false,
+        "v10_top3": [
+          {
+            "no": 12,
+            "name": "皇龍天將",
+            "p_v10_pct": 16.49,
+            "p_model_pct": 15.72,
+            "win_odds": 5.7,
+            "actual_pos": 5
+          },
+          {
+            "no": 4,
+            "name": "錶之萬里",
+            "p_v10_pct": 16.03,
+            "p_model_pct": 6.05,
+            "win_odds": 4.7,
+            "actual_pos": 2
+          },
+          {
+            "no": 2,
+            "name": "晨曦鳳凰",
+            "p_v10_pct": 14.15,
+            "p_model_pct": 15.7,
+            "win_odds": 6.6,
+            "actual_pos": 7
+          }
+        ],
+        "actual_top3": [
+          {
+            "pos": 1,
+            "dead_heat": false,
+            "no": 14,
+            "name": "神箭",
+            "win_odds": 7.4,
+            "v10_rank": 5,
+            "pure_model_rank": 5
+          },
+          {
+            "pos": 2,
+            "dead_heat": false,
+            "no": 4,
+            "name": "錶之萬里",
+            "win_odds": 4.7,
+            "v10_rank": 2,
+            "pure_model_rank": 7
+          },
+          {
+            "pos": 3,
+            "dead_heat": false,
+            "no": 9,
+            "name": "王者無雙",
+            "win_odds": 9.9,
+            "v10_rank": 7,
+            "pure_model_rank": 6
+          }
+        ],
+        "top1_hit": false,
+        "top3_hits_count": 1,
+        "qin_div": "4-14:$194.0",
+        "qpl_div": "4-14:$74.0, 9-14:$119.0, 4-9:$95.5"
       },
       {
         "race_no": 6,
         "class_ch": "第四班",
         "distance": 1200,
         "shape": "clear",
-        "edge_score": 33.27,
+        "edge_score": 69.06,
         "edge_notes": [
-          "連贏正溢價+33.7%(+8)",
-          "🚨首選回飛>+15%(-30)"
+          "四班質新馬首選(+8)",
+          "連贏正溢價+16.1%(+8)"
+        ],
+        "is_staked_v10_1": true,
+        "v10_top3": [
+          {
+            "no": 1,
+            "name": "八玲瓏",
+            "p_v10_pct": 30.05,
+            "p_model_pct": 25.62,
+            "win_odds": 3.6,
+            "actual_pos": 1
+          },
+          {
+            "no": 7,
+            "name": "太康銘耀",
+            "p_v10_pct": 16.99,
+            "p_model_pct": 5.7,
+            "win_odds": 4.4,
+            "actual_pos": 2
+          },
+          {
+            "no": 6,
+            "name": "非凡節拍",
+            "p_v10_pct": 13.32,
+            "p_model_pct": 11.26,
+            "win_odds": 6.5,
+            "actual_pos": 3
+          }
+        ],
+        "actual_top3": [
+          {
+            "pos": 1,
+            "dead_heat": false,
+            "no": 1,
+            "name": "八玲瓏",
+            "win_odds": 3.6,
+            "v10_rank": 1,
+            "pure_model_rank": 1
+          },
+          {
+            "pos": 2,
+            "dead_heat": false,
+            "no": 7,
+            "name": "太康銘耀",
+            "win_odds": 4.4,
+            "v10_rank": 2,
+            "pure_model_rank": 6
+          },
+          {
+            "pos": 3,
+            "dead_heat": false,
+            "no": 6,
+            "name": "非凡節拍",
+            "win_odds": 6.5,
+            "v10_rank": 3,
+            "pure_model_rank": 2
+          }
+        ],
+        "top1_hit": true,
+        "top3_hits_count": 3,
+        "qin_div": "1-7:$92.0",
+        "qpl_div": "1-7:$41.0, 1-6:$49.0, 6-7:$59.5"
+      },
+      {
+        "race_no": 7,
+        "class_ch": "第三班",
+        "distance": 1650,
+        "shape": "moderate",
+        "edge_score": 18.45,
+        "edge_notes": [
+          "主連贏過熱-46.2%(-10)"
         ],
         "is_staked_v10_1": false,
         "v10_top3": [
           {
-            "no": 3,
-            "name": "莊家班",
-            "p_v10_pct": 29.51,
-            "p_model_pct": 32.9,
-            "win_odds": 3.9,
+            "no": 7,
+            "name": "安泰",
+            "p_v10_pct": 15.98,
+            "p_model_pct": 4.77,
+            "win_odds": 5.0,
+            "actual_pos": 7
+          },
+          {
+            "no": 2,
+            "name": "滿心星",
+            "p_v10_pct": 12.53,
+            "p_model_pct": 15.24,
+            "win_odds": 7.6,
+            "actual_pos": 4
+          },
+          {
+            "no": 5,
+            "name": "泰坦",
+            "p_v10_pct": 9.88,
+            "p_model_pct": 5.53,
+            "win_odds": 8.0,
+            "actual_pos": 3
+          }
+        ],
+        "actual_top3": [
+          {
+            "pos": 1,
+            "dead_heat": false,
+            "no": 9,
+            "name": "榮利雙收",
+            "win_odds": 20.0,
+            "v10_rank": 11,
+            "pure_model_rank": 4
+          },
+          {
+            "pos": 2,
+            "dead_heat": false,
+            "no": 10,
+            "name": "暴風之子",
+            "win_odds": 11.0,
+            "v10_rank": 6,
+            "pure_model_rank": 2
+          },
+          {
+            "pos": 3,
+            "dead_heat": false,
+            "no": 5,
+            "name": "泰坦",
+            "win_odds": 8.0,
+            "v10_rank": 3,
+            "pure_model_rank": 8
+          }
+        ],
+        "top1_hit": false,
+        "top3_hits_count": 1,
+        "qin_div": "9-10:$670.5",
+        "qpl_div": "9-10:$183.5, 5-9:$204.5, 5-10:$90.5"
+      },
+      {
+        "race_no": 8,
+        "class_ch": "第三班",
+        "distance": 1000,
+        "shape": "moderate",
+        "edge_score": 30.97,
+        "edge_notes": [],
+        "is_staked_v10_1": false,
+        "v10_top3": [
+          {
+            "no": 4,
+            "name": "阿米之光",
+            "p_v10_pct": 20.79,
+            "p_model_pct": 3.07,
+            "win_odds": 3.6,
             "actual_pos": 3
           },
           {
             "no": 5,
-            "name": "勝於藍",
-            "p_v10_pct": 14.24,
-            "p_model_pct": 8.26,
-            "win_odds": 5.7,
+            "name": "㩒住贏",
+            "p_v10_pct": 14.82,
+            "p_model_pct": 15.14,
+            "win_odds": 6.4,
             "actual_pos": 8
           },
           {
-            "no": 9,
-            "name": "奇異歡星",
-            "p_v10_pct": 12.69,
-            "p_model_pct": 3.73,
-            "win_odds": 5.3,
+            "no": 1,
+            "name": "好好戀愛",
+            "p_v10_pct": 14.25,
+            "p_model_pct": 10.05,
+            "win_odds": 6.2,
+            "actual_pos": 7
+          }
+        ],
+        "actual_top3": [
+          {
+            "pos": 1,
+            "dead_heat": false,
+            "no": 3,
+            "name": "領創優勢",
+            "win_odds": 22.0,
+            "v10_rank": 8,
+            "pure_model_rank": 14
+          },
+          {
+            "pos": 2,
+            "dead_heat": false,
+            "no": 11,
+            "name": "青春飛馳",
+            "win_odds": 30.0,
+            "v10_rank": 10,
+            "pure_model_rank": 8
+          },
+          {
+            "pos": 3,
+            "dead_heat": false,
+            "no": 4,
+            "name": "阿米之光",
+            "win_odds": 3.6,
+            "v10_rank": 1,
+            "pure_model_rank": 11
+          }
+        ],
+        "top1_hit": false,
+        "top3_hits_count": 1,
+        "qin_div": "3-11:$702.0",
+        "qpl_div": "3-11:$190.5, 3-4:$69.5, 4-11:$206.5"
+      },
+      {
+        "race_no": 9,
+        "class_ch": "第四班",
+        "distance": 1400,
+        "shape": "clear",
+        "edge_score": 41.28,
+        "edge_notes": [
+          "四班質新馬首選(+8)",
+          "假大熱基本面弱(-18)"
+        ],
+        "is_staked_v10_1": true,
+        "v10_top3": [
+          {
+            "no": 5,
+            "name": "牽旺富星",
+            "p_v10_pct": 26.9,
+            "p_model_pct": 6.37,
+            "win_odds": 3.0,
+            "actual_pos": 2
+          },
+          {
+            "no": 3,
+            "name": "幸運多彩",
+            "p_v10_pct": 15.62,
+            "p_model_pct": 6.78,
+            "win_odds": 5.1,
+            "actual_pos": 9
+          },
+          {
+            "no": 1,
+            "name": "八仟好運",
+            "p_v10_pct": 15.39,
+            "p_model_pct": 10.38,
+            "win_odds": 5.7,
             "actual_pos": 6
           }
         ],
@@ -39915,244 +40863,378 @@ window.GWM_LATEST_BUNDLE = {
           {
             "pos": 1,
             "dead_heat": false,
-            "no": 8,
-            "name": "鋼鐵安防",
-            "win_odds": 18.0,
-            "v10_rank": 9,
-            "pure_model_rank": 3
+            "no": 2,
+            "name": "彪形勇將",
+            "win_odds": 15.0,
+            "v10_rank": 6,
+            "pure_model_rank": 1
           },
           {
             "pos": 2,
             "dead_heat": false,
-            "no": 1,
-            "name": "非凡時刻",
-            "win_odds": 14.0,
-            "v10_rank": 6,
-            "pure_model_rank": 2
+            "no": 5,
+            "name": "牽旺富星",
+            "win_odds": 3.0,
+            "v10_rank": 1,
+            "pure_model_rank": 8
           },
           {
             "pos": 3,
             "dead_heat": false,
-            "no": 3,
-            "name": "莊家班",
-            "win_odds": 3.9,
-            "v10_rank": 1,
-            "pure_model_rank": 1
+            "no": 14,
+            "name": "準希望",
+            "win_odds": 17.0,
+            "v10_rank": 7,
+            "pure_model_rank": 3
           }
         ],
         "top1_hit": false,
         "top3_hits_count": 1,
-        "qin_div": "1-8:$1156.0",
-        "qpl_div": "1-8:$348.5, 3-8:$104.0, 1-3:$95.0"
+        "qin_div": "2-5:$288.5",
+        "qpl_div": "2-5:$100.5, 2-14:$182.0, 5-14:$62.0"
       },
       {
-        "race_no": 7,
+        "race_no": 10,
         "class_ch": "第三班",
         "distance": 1200,
-        "shape": "moderate",
-        "edge_score": 36.42,
+        "shape": "clear",
+        "edge_score": 39.07,
         "edge_notes": [
-          "連贏正溢價+27.2%(+8)"
+          "主連贏過熱-34.1%(-10)"
         ],
-        "is_staked_v10_1": true,
-        "v10_top3": [
-          {
-            "no": 10,
-            "name": "明德輝煌",
-            "p_v10_pct": 27.71,
-            "p_model_pct": 36.83,
-            "win_odds": 3.8,
-            "actual_pos": 1
-          },
-          {
-            "no": 7,
-            "name": "烈焰光芒",
-            "p_v10_pct": 24.29,
-            "p_model_pct": 17.7,
-            "win_odds": 3.8,
-            "actual_pos": 3
-          },
-          {
-            "no": 8,
-            "name": "喵喵怪",
-            "p_v10_pct": 18.25,
-            "p_model_pct": 15.01,
-            "win_odds": 4.8,
-            "actual_pos": 2
-          }
-        ],
-        "actual_top3": [
-          {
-            "pos": 1,
-            "dead_heat": false,
-            "no": 10,
-            "name": "明德輝煌",
-            "win_odds": 3.8,
-            "v10_rank": 1,
-            "pure_model_rank": 1
-          },
-          {
-            "pos": 2,
-            "dead_heat": false,
-            "no": 8,
-            "name": "喵喵怪",
-            "win_odds": 4.8,
-            "v10_rank": 3,
-            "pure_model_rank": 3
-          },
-          {
-            "pos": 3,
-            "dead_heat": false,
-            "no": 7,
-            "name": "烈焰光芒",
-            "win_odds": 3.8,
-            "v10_rank": 2,
-            "pure_model_rank": 2
-          }
-        ],
-        "top1_hit": true,
-        "top3_hits_count": 3,
-        "qin_div": "8-10:$81.5",
-        "qpl_div": "8-10:$31.5, 7-10:$32.5, 7-8:$33.0"
-      },
-      {
-        "race_no": 8,
-        "class_ch": "第三班",
-        "distance": 1200,
-        "shape": "flat",
-        "edge_score": 10.0,
-        "edge_notes": [],
         "is_staked_v10_1": false,
         "v10_top3": [
           {
-            "no": 4,
-            "name": "利高八斗",
-            "p_v10_pct": 29.98,
-            "p_model_pct": 19.28,
-            "win_odds": 3.1,
-            "actual_pos": 4
-          },
-          {
-            "no": 2,
-            "name": "粵港資駒",
-            "p_v10_pct": 28.85,
-            "p_model_pct": 22.84,
-            "win_odds": 3.3,
-            "actual_pos": 3
-          },
-          {
             "no": 1,
-            "name": "驕陽雄心",
-            "p_v10_pct": 15.39,
-            "p_model_pct": 9.98,
-            "win_odds": 5.1,
-            "actual_pos": 1
+            "name": "重新出發",
+            "p_v10_pct": 27.37,
+            "p_model_pct": 9.99,
+            "win_odds": 3.3,
+            "actual_pos": 9
+          },
+          {
+            "no": 5,
+            "name": "環保巨星",
+            "p_v10_pct": 18.3,
+            "p_model_pct": 10.38,
+            "win_odds": 4.8,
+            "actual_pos": 11
+          },
+          {
+            "no": 13,
+            "name": "輝煌猛將",
+            "p_v10_pct": 13.03,
+            "p_model_pct": 8.18,
+            "win_odds": 6.3,
+            "actual_pos": 13
           }
         ],
         "actual_top3": [
           {
             "pos": 1,
-            "dead_heat": true,
-            "no": 1,
-            "name": "驕陽雄心",
-            "win_odds": 5.1,
-            "v10_rank": 3,
-            "pure_model_rank": 4
-          },
-          {
-            "pos": 1,
-            "dead_heat": true,
-            "no": 9,
-            "name": "假面勇士",
-            "win_odds": 9.4,
-            "v10_rank": 5,
-            "pure_model_rank": 5
-          },
-          {
-            "pos": 3,
             "dead_heat": false,
-            "no": 2,
-            "name": "粵港資駒",
-            "win_odds": 3.3,
-            "v10_rank": 2,
+            "no": 4,
+            "name": "開心指數",
+            "win_odds": 8.9,
+            "v10_rank": 4,
             "pure_model_rank": 1
-          }
-        ],
-        "top1_hit": false,
-        "top3_hits_count": 2,
-        "qin_div": "1-9:$256.0",
-        "qpl_div": "1-9:$74.0, 1-2:$31.0, 2-9:$56.0"
-      },
-      {
-        "race_no": 9,
-        "class_ch": "第二班",
-        "distance": 1650,
-        "shape": "clear",
-        "edge_score": 67.55,
-        "edge_notes": [
-          "二班高勝率大熱(+12)"
-        ],
-        "is_staked_v10_1": true,
-        "v10_top3": [
-          {
-            "no": 5,
-            "name": "幸運派彩",
-            "p_v10_pct": 32.89,
-            "p_model_pct": 17.44,
-            "win_odds": 3.0,
-            "actual_pos": 1
-          },
-          {
-            "no": 12,
-            "name": "盈好威楓",
-            "p_v10_pct": 17.34,
-            "p_model_pct": 26.82,
-            "win_odds": 5.5,
-            "actual_pos": 4
-          },
-          {
-            "no": 4,
-            "name": "極光之子",
-            "p_v10_pct": 9.23,
-            "p_model_pct": 8.86,
-            "win_odds": 8.4,
-            "actual_pos": 5
-          }
-        ],
-        "actual_top3": [
-          {
-            "pos": 1,
-            "dead_heat": false,
-            "no": 5,
-            "name": "幸運派彩",
-            "win_odds": 3.0,
-            "v10_rank": 1,
-            "pure_model_rank": 2
           },
           {
             "pos": 2,
             "dead_heat": false,
-            "no": 8,
-            "name": "一起美麗",
-            "win_odds": 34.0,
-            "v10_rank": 10,
-            "pure_model_rank": 12
+            "no": 14,
+            "name": "客家福星",
+            "win_odds": 26.0,
+            "v10_rank": 9,
+            "pure_model_rank": 11
           },
           {
             "pos": 3,
             "dead_heat": false,
-            "no": 9,
-            "name": "觀眾之力",
-            "win_odds": 12.0,
-            "v10_rank": 7,
-            "pure_model_rank": 6
+            "no": 7,
+            "name": "睿明途嘉",
+            "win_odds": 83.0,
+            "v10_rank": 14,
+            "pure_model_rank": 14
           }
         ],
-        "top1_hit": true,
-        "top3_hits_count": 1,
-        "qin_div": "5-8:$326.5",
-        "qpl_div": "5-8:$102.5, 5-9:$55.5, 8-9:$326.5"
+        "top1_hit": false,
+        "top3_hits_count": 0,
+        "qin_div": "4-14:$435.5",
+        "qpl_div": "4-14:$131.0, 4-7:$2640.0, 7-14:$3633.0"
       }
     ]
+  },
+  "settled_divs_by_race": {
+    "1": {
+      "獨贏": {
+        "9": 102.0
+      },
+      "位置": {
+        "9": 27.5,
+        "14": 69.5,
+        "13": 56.0
+      },
+      "連贏": {
+        "9-14": 1148.0
+      },
+      "位置Q": {
+        "9-14": 285.0,
+        "9-13": 237.0,
+        "13-14": 422.5
+      },
+      "三重彩": {
+        "9,14,13": 17431.0
+      },
+      "四連環": {
+        "9,12,13,14": 10946.0
+      },
+      "四重彩": {
+        "9,14,13,12": 243002.0
+      }
+    },
+    "2": {
+      "獨贏": {
+        "3": 125.0
+      },
+      "位置": {
+        "3": 41.5,
+        "2": 39.5,
+        "12": 26.0
+      },
+      "連贏": {
+        "2-3": 821.5
+      },
+      "位置Q": {
+        "2-3": 253.0,
+        "3-12": 172.0,
+        "2-12": 178.5
+      },
+      "三重彩": {
+        "3,2,12": 10423.0
+      },
+      "四連環": {
+        "2,3,6,12": 1252.0
+      },
+      "四重彩": {
+        "3,2,12,6": 39181.0
+      }
+    },
+    "3": {
+      "獨贏": {
+        "3": 76.0
+      },
+      "位置": {
+        "3": 17.5,
+        "2": 10.5,
+        "8": 15.0
+      },
+      "連贏": {
+        "2-3": 49.5
+      },
+      "位置Q": {
+        "2-3": 22.5,
+        "3-8": 35.5,
+        "2-8": 18.0
+      },
+      "三重彩": {
+        "3,2,8": 474.0
+      },
+      "四連環": {
+        "2,3,7,8": 111.0
+      },
+      "四重彩": {
+        "3,2,8,7": 2135.0
+      }
+    },
+    "4": {
+      "獨贏": {
+        "7": 121.5
+      },
+      "位置": {
+        "7": 35.0,
+        "1": 16.5,
+        "13": 18.0
+      },
+      "連贏": {
+        "1-7": 291.5
+      },
+      "位置Q": {
+        "1-7": 105.0,
+        "7-13": 107.5,
+        "1-13": 45.0
+      },
+      "三重彩": {
+        "7,1,13": 2829.0
+      },
+      "四連環": {
+        "1,7,10,13": 887.0
+      },
+      "四重彩": {
+        "7,1,13,10": 23773.0
+      }
+    },
+    "5": {
+      "獨贏": {
+        "14": 74.5
+      },
+      "位置": {
+        "14": 25.5,
+        "4": 21.0,
+        "9": 28.0
+      },
+      "連贏": {
+        "4-14": 194.0
+      },
+      "位置Q": {
+        "4-14": 74.0,
+        "9-14": 119.0,
+        "4-9": 95.5
+      },
+      "三重彩": {
+        "14,4,9": 3904.0
+      },
+      "四連環": {
+        "3,4,9,14": 1126.0
+      },
+      "四重彩": {
+        "14,4,9,3": 24903.0
+      }
+    },
+    "6": {
+      "獨贏": {
+        "1": 36.0
+      },
+      "位置": {
+        "1": 15.0,
+        "7": 19.0,
+        "6": 23.0
+      },
+      "連贏": {
+        "1-7": 92.0
+      },
+      "位置Q": {
+        "1-7": 41.0,
+        "1-6": 49.0,
+        "6-7": 59.5
+      },
+      "三重彩": {
+        "1,7,6": 761.0
+      },
+      "四連環": {
+        "1,6,7,10": 400.0
+      },
+      "四重彩": {
+        "1,7,6,10": 6315.0
+      }
+    },
+    "7": {
+      "獨贏": {
+        "9": 123.5
+      },
+      "位置": {
+        "9": 39.0,
+        "10": 24.0,
+        "5": 24.5
+      },
+      "連贏": {
+        "9-10": 670.5
+      },
+      "位置Q": {
+        "9-10": 183.5,
+        "5-9": 204.5,
+        "5-10": 90.5
+      },
+      "三重彩": {
+        "9,10,5": 12888.0
+      },
+      "四連環": {
+        "2,5,9,10": 2228.0
+      },
+      "四重彩": {
+        "9,10,5,2": 70756.0
+      }
+    },
+    "8": {
+      "獨贏": {
+        "3": 68.0
+      },
+      "位置": {
+        "3": 23.5,
+        "11": 51.5,
+        "4": 20.5
+      },
+      "連贏": {
+        "3-11": 702.0
+      },
+      "位置Q": {
+        "3-11": 190.5,
+        "3-4": 69.5,
+        "4-11": 206.5
+      },
+      "三重彩": {
+        "3,11,4": 6602.0
+      },
+      "四連環": {
+        "2,3,4,11": 1193.0
+      },
+      "四重彩": {
+        "3,11,4,2": 33240.0
+      }
+    },
+    "9": {
+      "獨贏": {
+        "2": 166.5
+      },
+      "位置": {
+        "2": 42.0,
+        "5": 17.0,
+        "14": 28.5
+      },
+      "連贏": {
+        "2-5": 288.5
+      },
+      "位置Q": {
+        "2-5": 100.5,
+        "2-14": 182.0,
+        "5-14": 62.0
+      },
+      "三重彩": {
+        "2,5,14": 7328.0
+      },
+      "四連環": {
+        "2,5,10,14": 19170.0
+      },
+      "四重彩": {
+        "2,5,14,10": 479534.0
+      }
+    },
+    "10": {
+      "獨贏": {
+        "4": 60.0
+      },
+      "位置": {
+        "4": 19.5,
+        "14": 37.5,
+        "7": 526.0
+      },
+      "連贏": {
+        "4-14": 435.5
+      },
+      "位置Q": {
+        "4-14": 131.0,
+        "4-7": 2640.0,
+        "7-14": 3633.0
+      },
+      "三重彩": {
+        "4,14,7": 96464.0
+      },
+      "四連環": {
+        "2,4,7,14": 94253.0
+      },
+      "四重彩": {
+        "4,14,7,2": 1053415.0
+      }
+    }
   }
 };
