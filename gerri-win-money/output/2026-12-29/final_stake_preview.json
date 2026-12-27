@@ -1,0 +1,184 @@
+{
+  "algo": "gerri_win_money_v10.1",
+  "mode": "preview",
+  "remaining_only": false,
+  "completed_races": [],
+  "budget": 100,
+  "stakes_total": 100,
+  "stake_races": [
+    3,
+    5,
+    6,
+    7
+  ],
+  "watch_races": [
+    1,
+    2,
+    4,
+    8,
+    9
+  ],
+  "race_budgets": {
+    "3": 20,
+    "5": 30,
+    "6": 20,
+    "7": 30
+  },
+  "exotic_strategy": {
+    "qpl": {
+      "play_today": true,
+      "races": [
+        3,
+        5,
+        6,
+        7
+      ],
+      "total_stake": 60,
+      "verdict": "✅ 今日主力出擊 位置Q",
+      "summary": "鎖定 R3/R5/R6/R7（共 HK$60）— 低磨損三甲回血核心底盤"
+    },
+    "tce": {
+      "play_today": false,
+      "races": [],
+      "total_stake": 0,
+      "verdict": "⛔ 無多寶跳過 三重彩（免 25% 抽水）",
+      "summary": "v10.1 雙季回測鐵律：無三重彩多寶時保留 100% 彈藥於連贏／位置Q（省回 +7.7pp ROI）"
+    },
+    "qtt_ff": {
+      "play_today": false,
+      "races": [],
+      "total_stake": 0,
+      "verdict": "⛔ 無多寶跳過 四重彩（免 25% 抽水）",
+      "summary": "v10.1 雙季回測鐵律：無四重彩／四連環多寶時嚴禁落注（避開歷史 -41% 至 -70% 高抽水陷阱）"
+    }
+  },
+  "stakes": [
+    {
+      "race_no": 3,
+      "post_time": "19:40",
+      "bet_type": "連贏",
+      "horses": [
+        "8 領航多福",
+        "7 老鼠斑"
+      ],
+      "combo": "8 領航多福＋7 老鼠斑",
+      "stake": 10,
+      "mkt_odds": null,
+      "fair_odds": 8.1,
+      "ev_pct": null,
+      "reason": "早盤預覽連贏主軸"
+    },
+    {
+      "race_no": 3,
+      "post_time": "19:40",
+      "bet_type": "位置Q",
+      "horses": [
+        "8 領航多福",
+        "7 老鼠斑"
+      ],
+      "combo": "8 領航多福＋7 老鼠斑",
+      "stake": 10,
+      "mkt_odds": null,
+      "fair_odds": 3.5,
+      "ev_pct": null,
+      "reason": "早盤預覽位置Q保險"
+    },
+    {
+      "race_no": 5,
+      "post_time": "20:40",
+      "bet_type": "連贏",
+      "horses": [
+        "2 鄉村威龍",
+        "11 馬運高"
+      ],
+      "combo": "2 鄉村威龍＋11 馬運高",
+      "stake": 10,
+      "mkt_odds": null,
+      "fair_odds": 4.9,
+      "ev_pct": null,
+      "reason": "早盤預覽連贏主軸"
+    },
+    {
+      "race_no": 5,
+      "post_time": "20:40",
+      "bet_type": "位置Q",
+      "horses": [
+        "2 鄉村威龍",
+        "11 馬運高"
+      ],
+      "combo": "2 鄉村威龍＋11 馬運高",
+      "stake": 20,
+      "mkt_odds": null,
+      "fair_odds": 2.3,
+      "ev_pct": null,
+      "reason": "早盤預覽位置Q保險"
+    },
+    {
+      "race_no": 6,
+      "post_time": "21:10",
+      "bet_type": "連贏",
+      "horses": [
+        "8 領袖勁力",
+        "2 靖哥哥"
+      ],
+      "combo": "8 領袖勁力＋2 靖哥哥",
+      "stake": 10,
+      "mkt_odds": null,
+      "fair_odds": 3.6,
+      "ev_pct": null,
+      "reason": "早盤預覽連贏主軸"
+    },
+    {
+      "race_no": 6,
+      "post_time": "21:10",
+      "bet_type": "位置Q",
+      "horses": [
+        "8 領袖勁力",
+        "2 靖哥哥"
+      ],
+      "combo": "8 領袖勁力＋2 靖哥哥",
+      "stake": 10,
+      "mkt_odds": null,
+      "fair_odds": 1.9,
+      "ev_pct": null,
+      "reason": "早盤預覽位置Q保險"
+    },
+    {
+      "race_no": 7,
+      "post_time": "21:45",
+      "bet_type": "連贏",
+      "horses": [
+        "12 卓越蒨鋒",
+        "7 金錢遊戲"
+      ],
+      "combo": "12 卓越蒨鋒＋7 金錢遊戲",
+      "stake": 10,
+      "mkt_odds": null,
+      "fair_odds": 14.6,
+      "ev_pct": null,
+      "reason": "早盤預覽連贏主軸"
+    },
+    {
+      "race_no": 7,
+      "post_time": "21:45",
+      "bet_type": "位置Q",
+      "horses": [
+        "12 卓越蒨鋒",
+        "7 金錢遊戲"
+      ],
+      "combo": "12 卓越蒨鋒＋7 金錢遊戲",
+      "stake": 20,
+      "mkt_odds": null,
+      "fair_odds": 5.7,
+      "ev_pct": null,
+      "reason": "早盤預覽位置Q保險"
+    }
+  ],
+  "counter_logs": [],
+  "v9_comparison_races": [
+    5,
+    7,
+    1,
+    3
+  ]
+}
