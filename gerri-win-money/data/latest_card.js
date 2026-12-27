@@ -1,5 +1,5 @@
 window.GWM_LATEST_BUNDLE = {
-  "generated_at": "2026-12-28T01:21:13+08:00",
+  "generated_at": "2026-12-28T03:44:48+08:00",
   "algo": "gerri_win_money_v10.1",
   "meeting": {
     "racedate": "2026-12-29",
@@ -12,13 +12,13 @@ window.GWM_LATEST_BUNDLE = {
     "going_summary": "好地",
     "weather": {
       "source": "HKO rhrread Open Data API",
-      "fetched_at": "2026-12-28T01:21:12+08:00",
-      "venue_temp_c": 10,
-      "hko_temp_c": 12,
-      "rh_pct": 43,
+      "fetched_at": "2026-12-28T03:44:47+08:00",
+      "venue_temp_c": 13,
+      "hko_temp_c": 13,
+      "rh_pct": 42,
       "rain_mm": 0.0,
       "impact": "neutral",
-      "summary": "跑馬地 10°C ／ RH 43% ／ 灣仔雨量 0.0mm"
+      "summary": "跑馬地 13°C ／ RH 42% ／ 灣仔雨量 0.0mm"
     },
     "races": [
       {
