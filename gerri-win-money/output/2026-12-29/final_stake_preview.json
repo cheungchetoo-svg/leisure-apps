@@ -63,9 +63,9 @@
       ],
       "combo": "2 鄉村威龍＋1 星球勇士",
       "stake": 10,
-      "mkt_odds": 8.3,
-      "fair_odds": 9.6,
-      "ev_pct": -13.9,
+      "mkt_odds": 8.5,
+      "fair_odds": 9.8,
+      "ev_pct": -13.2,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -78,9 +78,9 @@
       ],
       "combo": "2 鄉村威龍＋1 星球勇士",
       "stake": 20,
-      "mkt_odds": 3.5,
+      "mkt_odds": 3.6,
       "fair_odds": 4.0,
-      "ev_pct": -11.5,
+      "ev_pct": -10.2,
       "reason": "早盤預覽位置Q保險"
     },
     {
@@ -94,8 +94,8 @@
       "combo": "2 靖哥哥＋8 領袖勁力",
       "stake": 10,
       "mkt_odds": 6.4,
-      "fair_odds": 10.9,
-      "ev_pct": -41.5,
+      "fair_odds": 11.0,
+      "ev_pct": -41.7,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -108,9 +108,9 @@
       ],
       "combo": "2 靖哥哥＋8 領袖勁力",
       "stake": 10,
-      "mkt_odds": 2.5,
+      "mkt_odds": 2.6,
       "fair_odds": 4.5,
-      "ev_pct": -44.9,
+      "ev_pct": -42.8,
       "reason": "早盤預覽位置Q保險"
     },
     {
@@ -125,7 +125,7 @@
       "stake": 10,
       "mkt_odds": 4.1,
       "fair_odds": 6.7,
-      "ev_pct": -38.5,
+      "ev_pct": -39.1,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -138,9 +138,9 @@
       ],
       "combo": "7 金錢遊戲＋3 風將",
       "stake": 10,
-      "mkt_odds": 1.8,
+      "mkt_odds": 1.9,
       "fair_odds": 3.0,
-      "ev_pct": -39.7,
+      "ev_pct": -36.9,
       "reason": "早盤預覽位置Q保險"
     },
     {
@@ -154,8 +154,8 @@
       "combo": "5 何方來聲＋1 俏眼光",
       "stake": 10,
       "mkt_odds": 8.1,
-      "fair_odds": 10.0,
-      "ev_pct": -19.0,
+      "fair_odds": 10.1,
+      "ev_pct": -19.8,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -169,8 +169,8 @@
       "combo": "5 何方來聲＋1 俏眼光",
       "stake": 20,
       "mkt_odds": 3.7,
-      "fair_odds": 4.2,
-      "ev_pct": -12.4,
+      "fair_odds": 4.3,
+      "ev_pct": -13.1,
       "reason": "早盤預覽位置Q保險"
     }
   ],
