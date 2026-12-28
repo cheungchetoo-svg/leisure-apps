@@ -6,36 +6,36 @@
   "budget": 100,
   "stakes_total": 100,
   "stake_races": [
-    3,
     5,
     6,
-    7
+    7,
+    8
   ],
   "watch_races": [
     1,
     2,
+    3,
     4,
-    8,
     9
   ],
   "race_budgets": {
-    "3": 20,
     "5": 30,
     "6": 20,
-    "7": 30
+    "7": 20,
+    "8": 30
   },
   "exotic_strategy": {
     "qpl": {
       "play_today": true,
       "races": [
-        3,
         5,
         6,
-        7
+        7,
+        8
       ],
       "total_stake": 60,
       "verdict": "✅ 今日主力出擊 位置Q",
-      "summary": "鎖定 R3/R5/R6/R7（共 HK$60）— 低磨損三甲回血核心底盤"
+      "summary": "鎖定 R5/R6/R7/R8（共 HK$60）— 低磨損三甲回血核心底盤"
     },
     "tce": {
       "play_today": false,
@@ -54,48 +54,18 @@
   },
   "stakes": [
     {
-      "race_no": 3,
-      "post_time": "19:40",
-      "bet_type": "連贏",
-      "horses": [
-        "8 領航多福",
-        "7 老鼠斑"
-      ],
-      "combo": "8 領航多福＋7 老鼠斑",
-      "stake": 10,
-      "mkt_odds": null,
-      "fair_odds": 8.1,
-      "ev_pct": null,
-      "reason": "早盤預覽連贏主軸"
-    },
-    {
-      "race_no": 3,
-      "post_time": "19:40",
-      "bet_type": "位置Q",
-      "horses": [
-        "8 領航多福",
-        "7 老鼠斑"
-      ],
-      "combo": "8 領航多福＋7 老鼠斑",
-      "stake": 10,
-      "mkt_odds": null,
-      "fair_odds": 3.5,
-      "ev_pct": null,
-      "reason": "早盤預覽位置Q保險"
-    },
-    {
       "race_no": 5,
       "post_time": "20:40",
       "bet_type": "連贏",
       "horses": [
         "2 鄉村威龍",
-        "11 馬運高"
+        "1 星球勇士"
       ],
-      "combo": "2 鄉村威龍＋11 馬運高",
+      "combo": "2 鄉村威龍＋1 星球勇士",
       "stake": 10,
-      "mkt_odds": null,
-      "fair_odds": 4.9,
-      "ev_pct": null,
+      "mkt_odds": 8.3,
+      "fair_odds": 9.6,
+      "ev_pct": -13.9,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -104,13 +74,13 @@
       "bet_type": "位置Q",
       "horses": [
         "2 鄉村威龍",
-        "11 馬運高"
+        "1 星球勇士"
       ],
-      "combo": "2 鄉村威龍＋11 馬運高",
+      "combo": "2 鄉村威龍＋1 星球勇士",
       "stake": 20,
-      "mkt_odds": null,
-      "fair_odds": 2.3,
-      "ev_pct": null,
+      "mkt_odds": 3.5,
+      "fair_odds": 4.0,
+      "ev_pct": -11.5,
       "reason": "早盤預覽位置Q保險"
     },
     {
@@ -118,14 +88,14 @@
       "post_time": "21:10",
       "bet_type": "連贏",
       "horses": [
-        "8 領袖勁力",
-        "2 靖哥哥"
+        "2 靖哥哥",
+        "8 領袖勁力"
       ],
-      "combo": "8 領袖勁力＋2 靖哥哥",
+      "combo": "2 靖哥哥＋8 領袖勁力",
       "stake": 10,
-      "mkt_odds": null,
-      "fair_odds": 3.6,
-      "ev_pct": null,
+      "mkt_odds": 6.4,
+      "fair_odds": 10.9,
+      "ev_pct": -41.5,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -133,14 +103,14 @@
       "post_time": "21:10",
       "bet_type": "位置Q",
       "horses": [
-        "8 領袖勁力",
-        "2 靖哥哥"
+        "2 靖哥哥",
+        "8 領袖勁力"
       ],
-      "combo": "8 領袖勁力＋2 靖哥哥",
+      "combo": "2 靖哥哥＋8 領袖勁力",
       "stake": 10,
-      "mkt_odds": null,
-      "fair_odds": 1.9,
-      "ev_pct": null,
+      "mkt_odds": 2.5,
+      "fair_odds": 4.5,
+      "ev_pct": -44.9,
       "reason": "早盤預覽位置Q保險"
     },
     {
@@ -148,14 +118,14 @@
       "post_time": "21:45",
       "bet_type": "連贏",
       "horses": [
-        "12 卓越蒨鋒",
-        "7 金錢遊戲"
+        "7 金錢遊戲",
+        "3 風將"
       ],
-      "combo": "12 卓越蒨鋒＋7 金錢遊戲",
+      "combo": "7 金錢遊戲＋3 風將",
       "stake": 10,
-      "mkt_odds": null,
-      "fair_odds": 14.6,
-      "ev_pct": null,
+      "mkt_odds": 4.1,
+      "fair_odds": 6.7,
+      "ev_pct": -38.5,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -163,22 +133,52 @@
       "post_time": "21:45",
       "bet_type": "位置Q",
       "horses": [
-        "12 卓越蒨鋒",
-        "7 金錢遊戲"
+        "7 金錢遊戲",
+        "3 風將"
       ],
-      "combo": "12 卓越蒨鋒＋7 金錢遊戲",
+      "combo": "7 金錢遊戲＋3 風將",
+      "stake": 10,
+      "mkt_odds": 1.8,
+      "fair_odds": 3.0,
+      "ev_pct": -39.7,
+      "reason": "早盤預覽位置Q保險"
+    },
+    {
+      "race_no": 8,
+      "post_time": "22:15",
+      "bet_type": "連贏",
+      "horses": [
+        "5 何方來聲",
+        "1 俏眼光"
+      ],
+      "combo": "5 何方來聲＋1 俏眼光",
+      "stake": 10,
+      "mkt_odds": 8.1,
+      "fair_odds": 10.0,
+      "ev_pct": -19.0,
+      "reason": "早盤預覽連贏主軸"
+    },
+    {
+      "race_no": 8,
+      "post_time": "22:15",
+      "bet_type": "位置Q",
+      "horses": [
+        "5 何方來聲",
+        "1 俏眼光"
+      ],
+      "combo": "5 何方來聲＋1 俏眼光",
       "stake": 20,
-      "mkt_odds": null,
-      "fair_odds": 5.7,
-      "ev_pct": null,
+      "mkt_odds": 3.7,
+      "fair_odds": 4.2,
+      "ev_pct": -12.4,
       "reason": "早盤預覽位置Q保險"
     }
   ],
   "counter_logs": [],
   "v9_comparison_races": [
-    5,
-    7,
-    1,
-    3
+    8,
+    2,
+    6,
+    1
   ]
 }

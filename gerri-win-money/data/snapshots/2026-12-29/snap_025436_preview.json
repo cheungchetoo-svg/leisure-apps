@@ -1,0 +1,456 @@
+{
+  "ts": "2026-12-29T02:54:36.936118+08:00",
+  "tag": "preview",
+  "races": {
+    "1": {
+      "1": {
+        "win_odds": 5.3,
+        "place_odds": 2.2
+      },
+      "2": {
+        "win_odds": 9.0,
+        "place_odds": 3.3
+      },
+      "3": {
+        "win_odds": 46.0,
+        "place_odds": 9.7
+      },
+      "4": {
+        "win_odds": 11.0,
+        "place_odds": 3.5
+      },
+      "5": {
+        "win_odds": 7.7,
+        "place_odds": 2.3
+      },
+      "6": {
+        "win_odds": 14.0,
+        "place_odds": 4.3
+      },
+      "7": {
+        "win_odds": 8.5,
+        "place_odds": 2.2
+      },
+      "8": {
+        "win_odds": 3.1,
+        "place_odds": 1.4
+      },
+      "9": {
+        "win_odds": 16.0,
+        "place_odds": 4.8
+      },
+      "10": {
+        "win_odds": 22.0,
+        "place_odds": 6.3
+      },
+      "11": {
+        "win_odds": 44.0,
+        "place_odds": 9.4
+      },
+      "12": {
+        "win_odds": 22.0,
+        "place_odds": 5.0
+      }
+    },
+    "2": {
+      "1": {
+        "win_odds": 3.1,
+        "place_odds": 1.6
+      },
+      "2": {
+        "win_odds": 6.5,
+        "place_odds": 2.5
+      },
+      "3": {
+        "win_odds": 9.0,
+        "place_odds": 3.0
+      },
+      "4": {
+        "win_odds": 21.0,
+        "place_odds": 5.0
+      },
+      "5": {
+        "win_odds": 19.0,
+        "place_odds": 3.8
+      },
+      "6": {
+        "win_odds": 13.0,
+        "place_odds": 3.6
+      },
+      "7": {
+        "win_odds": 13.0,
+        "place_odds": 4.5
+      },
+      "8": {
+        "win_odds": 9.6,
+        "place_odds": 3.5
+      },
+      "9": {
+        "win_odds": 9.7,
+        "place_odds": 3.1
+      },
+      "10": {
+        "win_odds": 12.0,
+        "place_odds": 4.4
+      },
+      "11": {
+        "win_odds": 17.0,
+        "place_odds": 3.6
+      },
+      "12": {
+        "win_odds": 22.0,
+        "place_odds": 4.0
+      }
+    },
+    "3": {
+      "1": {
+        "win_odds": 17.0,
+        "place_odds": 5.2
+      },
+      "2": {
+        "win_odds": 35.0,
+        "place_odds": 7.2
+      },
+      "3": {
+        "win_odds": 4.3,
+        "place_odds": 2.2
+      },
+      "4": {
+        "win_odds": 22.0,
+        "place_odds": 5.4
+      },
+      "5": {
+        "win_odds": 13.0,
+        "place_odds": 3.7
+      },
+      "6": {
+        "win_odds": 12.0,
+        "place_odds": 3.5
+      },
+      "7": {
+        "win_odds": 11.0,
+        "place_odds": 3.8
+      },
+      "8": {
+        "win_odds": 7.6,
+        "place_odds": 2.0
+      },
+      "9": {
+        "win_odds": 5.0,
+        "place_odds": 2.4
+      },
+      "10": {
+        "win_odds": 13.0,
+        "place_odds": 4.6
+      },
+      "11": {
+        "win_odds": 21.0,
+        "place_odds": 5.5
+      },
+      "12": {
+        "win_odds": 6.2,
+        "place_odds": 1.8
+      }
+    },
+    "4": {
+      "1": {
+        "win_odds": 12.0,
+        "place_odds": 3.8
+      },
+      "2": {
+        "win_odds": 28.0,
+        "place_odds": 6.6
+      },
+      "3": {
+        "win_odds": 6.6,
+        "place_odds": 2.6
+      },
+      "4": {
+        "win_odds": 5.9,
+        "place_odds": 1.7
+      },
+      "5": {
+        "win_odds": 22.0,
+        "place_odds": 6.1
+      },
+      "6": {
+        "win_odds": 4.6,
+        "place_odds": 2.2
+      },
+      "7": {
+        "win_odds": 49.0,
+        "place_odds": 9.2
+      },
+      "8": {
+        "win_odds": 6.7,
+        "place_odds": 2.5
+      },
+      "9": {
+        "win_odds": 7.2,
+        "place_odds": 2.8
+      },
+      "10": {
+        "win_odds": 14.0,
+        "place_odds": 3.3
+      },
+      "11": {
+        "win_odds": 15.0,
+        "place_odds": 4.0
+      },
+      "12": {
+        "win_odds": 13.0,
+        "place_odds": 4.3
+      }
+    },
+    "5": {
+      "1": {
+        "win_odds": 6.2,
+        "place_odds": 2.9
+      },
+      "2": {
+        "win_odds": 4.1,
+        "place_odds": 1.4
+      },
+      "3": {
+        "win_odds": 10.0,
+        "place_odds": 2.8
+      },
+      "4": {
+        "win_odds": 47.0,
+        "place_odds": 9.6
+      },
+      "5": {
+        "win_odds": 7.2,
+        "place_odds": 3.4
+      },
+      "6": {
+        "win_odds": 10.0,
+        "place_odds": 3.3
+      },
+      "7": {
+        "win_odds": 14.0,
+        "place_odds": 3.8
+      },
+      "8": {
+        "win_odds": 5.8,
+        "place_odds": 2.1
+      },
+      "9": {
+        "win_odds": 32.0,
+        "place_odds": 6.7
+      },
+      "10": {
+        "win_odds": 38.0,
+        "place_odds": 7.4
+      },
+      "11": {
+        "win_odds": 10.0,
+        "place_odds": 3.5
+      },
+      "12": {
+        "win_odds": 16.0,
+        "place_odds": 4.4
+      }
+    },
+    "6": {
+      "1": {
+        "win_odds": 10.0,
+        "place_odds": 3.2
+      },
+      "2": {
+        "win_odds": 4.0,
+        "place_odds": 2.0
+      },
+      "3": {
+        "win_odds": 11.0,
+        "place_odds": 3.9
+      },
+      "4": {
+        "win_odds": 15.0,
+        "place_odds": 4.3
+      },
+      "5": {
+        "win_odds": 16.0,
+        "place_odds": 4.6
+      },
+      "6": {
+        "win_odds": 11.0,
+        "place_odds": 4.0
+      },
+      "7": {
+        "win_odds": 10.0,
+        "place_odds": 3.0
+      },
+      "8": {
+        "win_odds": 8.8,
+        "place_odds": 2.4
+      },
+      "9": {
+        "win_odds": 22.0,
+        "place_odds": 5.1
+      },
+      "10": {
+        "win_odds": 6.3,
+        "place_odds": 2.9
+      },
+      "11": {
+        "win_odds": 14.0,
+        "place_odds": 3.9
+      },
+      "12": {
+        "win_odds": 10.0,
+        "place_odds": 2.8
+      }
+    },
+    "7": {
+      "1": {
+        "win_odds": 21.0,
+        "place_odds": 4.4
+      },
+      "2": {
+        "win_odds": 21.0,
+        "place_odds": 5.0
+      },
+      "3": {
+        "win_odds": 4.6,
+        "place_odds": 2.0
+      },
+      "4": {
+        "win_odds": 13.0,
+        "place_odds": 4.0
+      },
+      "5": {
+        "win_odds": 7.8,
+        "place_odds": 2.8
+      },
+      "6": {
+        "win_odds": 11.0,
+        "place_odds": 3.5
+      },
+      "7": {
+        "win_odds": 3.0,
+        "place_odds": 1.6
+      },
+      "8": {
+        "win_odds": 15.0,
+        "place_odds": 3.5
+      },
+      "9": {
+        "win_odds": 26.0,
+        "place_odds": 4.8
+      },
+      "10": {
+        "win_odds": 11.0,
+        "place_odds": 3.3
+      },
+      "11": {
+        "win_odds": 39.0,
+        "place_odds": 7.6
+      },
+      "12": {
+        "win_odds": 13.0,
+        "place_odds": 3.3
+      }
+    },
+    "8": {
+      "1": {
+        "win_odds": 6.2,
+        "place_odds": 2.5
+      },
+      "2": {
+        "win_odds": 15.0,
+        "place_odds": 4.2
+      },
+      "3": {
+        "win_odds": 12.0,
+        "place_odds": 3.6
+      },
+      "4": {
+        "win_odds": 14.0,
+        "place_odds": 4.1
+      },
+      "5": {
+        "win_odds": 3.0,
+        "place_odds": 1.6
+      },
+      "6": {
+        "win_odds": 16.0,
+        "place_odds": 3.9
+      },
+      "7": {
+        "win_odds": 14.0,
+        "place_odds": 3.6
+      },
+      "8": {
+        "win_odds": 12.0,
+        "place_odds": 3.2
+      },
+      "9": {
+        "win_odds": 25.0,
+        "place_odds": 5.4
+      },
+      "10": {
+        "win_odds": 10.0,
+        "place_odds": 2.8
+      },
+      "11": {
+        "win_odds": 14.0,
+        "place_odds": 3.8
+      },
+      "12": {
+        "win_odds": 11.0,
+        "place_odds": 4.1
+      }
+    },
+    "9": {
+      "1": {
+        "win_odds": 8.6,
+        "place_odds": 3.6
+      },
+      "2": {
+        "win_odds": 7.3,
+        "place_odds": 3.2
+      },
+      "3": {
+        "win_odds": 9.5,
+        "place_odds": 3.6
+      },
+      "4": {
+        "win_odds": 12.0,
+        "place_odds": 4.6
+      },
+      "5": {
+        "win_odds": 11.0,
+        "place_odds": 1.9
+      },
+      "6": {
+        "win_odds": 17.0,
+        "place_odds": 6.7
+      },
+      "7": {
+        "win_odds": 13.0,
+        "place_odds": 4.7
+      },
+      "8": {
+        "win_odds": 5.7,
+        "place_odds": 1.7
+      },
+      "9": {
+        "win_odds": 6.8,
+        "place_odds": 2.6
+      },
+      "10": {
+        "win_odds": 7.7,
+        "place_odds": 2.8
+      },
+      "11": {
+        "win_odds": 15.0,
+        "place_odds": 4.8
+      },
+      "12": {
+        "win_odds": 26.0,
+        "place_odds": 6.4
+      }
+    }
+  }
+}
