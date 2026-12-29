@@ -1,10 +1,13 @@
 {
-  "algo": "gerri_win_money_v10.1",
+  "algo": "gerri_win_money_v10.2",
   "mode": "preview",
+  "dynamic_cap": true,
+  "max_budget": 100,
   "remaining_only": false,
   "completed_races": [],
   "budget": 100,
   "stakes_total": 100,
+  "unspent_saved": 0,
   "stake_races": [
     5,
     6,
@@ -42,14 +45,14 @@
       "races": [],
       "total_stake": 0,
       "verdict": "⛔ 無多寶跳過 三重彩（免 25% 抽水）",
-      "summary": "v10.1 雙季回測鐵律：無三重彩多寶時保留 100% 彈藥於連贏／位置Q（省回 +7.7pp ROI）"
+      "summary": "雙季回測鐵律：無三重彩多寶時保留 100% 彈藥於連贏／位置Q"
     },
     "qtt_ff": {
       "play_today": false,
       "races": [],
       "total_stake": 0,
       "verdict": "⛔ 無多寶跳過 四重彩（免 25% 抽水）",
-      "summary": "v10.1 雙季回測鐵律：無四重彩／四連環多寶時嚴禁落注（避開歷史 -41% 至 -70% 高抽水陷阱）"
+      "summary": "雙季回測鐵律：無四重彩／四連環多寶時嚴禁落注（避開 25% 高抽水陷阱）"
     }
   },
   "stakes": [
@@ -59,13 +62,13 @@
       "bet_type": "連贏",
       "horses": [
         "2 鄉村威龍",
-        "1 星球勇士"
+        "8 路路勁"
       ],
-      "combo": "2 鄉村威龍＋1 星球勇士",
+      "combo": "2 鄉村威龍＋8 路路勁",
       "stake": 10,
-      "mkt_odds": 7.5,
+      "mkt_odds": 8.1,
       "fair_odds": 9.9,
-      "ev_pct": -24.6,
+      "ev_pct": -18.2,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -74,13 +77,13 @@
       "bet_type": "位置Q",
       "horses": [
         "2 鄉村威龍",
-        "1 星球勇士"
+        "8 路路勁"
       ],
-      "combo": "2 鄉村威龍＋1 星球勇士",
+      "combo": "2 鄉村威龍＋8 路路勁",
       "stake": 20,
-      "mkt_odds": 3.1,
+      "mkt_odds": 3.5,
       "fair_odds": 4.1,
-      "ev_pct": -23.5,
+      "ev_pct": -14.3,
       "reason": "早盤預覽位置Q保險"
     },
     {
@@ -93,9 +96,9 @@
       ],
       "combo": "2 靖哥哥＋8 領袖勁力",
       "stake": 10,
-      "mkt_odds": 6.2,
-      "fair_odds": 10.9,
-      "ev_pct": -43.0,
+      "mkt_odds": 6.0,
+      "fair_odds": 8.7,
+      "ev_pct": -31.1,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -108,9 +111,9 @@
       ],
       "combo": "2 靖哥哥＋8 領袖勁力",
       "stake": 10,
-      "mkt_odds": 2.4,
-      "fair_odds": 4.5,
-      "ev_pct": -46.8,
+      "mkt_odds": 2.0,
+      "fair_odds": 3.8,
+      "ev_pct": -47.1,
       "reason": "早盤預覽位置Q保險"
     },
     {
@@ -123,9 +126,9 @@
       ],
       "combo": "7 金錢遊戲＋3 風將",
       "stake": 10,
-      "mkt_odds": 3.9,
-      "fair_odds": 6.8,
-      "ev_pct": -42.6,
+      "mkt_odds": 4.2,
+      "fair_odds": 5.6,
+      "ev_pct": -25.1,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -138,9 +141,9 @@
       ],
       "combo": "7 金錢遊戲＋3 風將",
       "stake": 10,
-      "mkt_odds": 1.7,
-      "fair_odds": 3.0,
-      "ev_pct": -43.9,
+      "mkt_odds": 1.9,
+      "fair_odds": 2.6,
+      "ev_pct": -27.0,
       "reason": "早盤預覽位置Q保險"
     },
     {
@@ -153,9 +156,9 @@
       ],
       "combo": "5 何方來聲＋1 俏眼光",
       "stake": 10,
-      "mkt_odds": 8.2,
-      "fair_odds": 10.1,
-      "ev_pct": -18.7,
+      "mkt_odds": 8.0,
+      "fair_odds": 9.2,
+      "ev_pct": -12.7,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -169,16 +172,16 @@
       "combo": "5 何方來聲＋1 俏眼光",
       "stake": 20,
       "mkt_odds": 3.7,
-      "fair_odds": 4.3,
-      "ev_pct": -13.0,
+      "fair_odds": 3.9,
+      "ev_pct": -5.5,
       "reason": "早盤預覽位置Q保險"
     }
   ],
   "counter_logs": [],
   "v9_comparison_races": [
     8,
-    2,
     6,
-    1
+    2,
+    7
   ]
 }
