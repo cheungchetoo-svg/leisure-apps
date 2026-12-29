@@ -23,13 +23,14 @@ import tempfile
 import threading
 import time
 
-APP_DIR = pathlib.Path("/Users/aaron/Documents/antigravity/programmer/sync-and-ops/credit-card-tracker")
+APP_DIR = pathlib.Path(os.environ.get("PENGUIN_DATA_DIR", "/Users/aaron/Documents/antigravity/programmer/sync-and-ops/credit-card-tracker"))
+STATIC_DIR = pathlib.Path(os.environ.get("PENGUIN_STATIC_DIR", str(APP_DIR)))
 DB_FILE = APP_DIR / "penguin_db.json"
 INIT_JS = APP_DIR / "initial_data.js"
 WEBHOOK_INFO = APP_DIR / "webhook_info.json"
-INDEX_HTML = APP_DIR / "Index.html"
+INDEX_HTML = (STATIC_DIR / "Index.html") if (STATIC_DIR / "Index.html").exists() else (APP_DIR / "Index.html")
 PREVIEW_HTML = APP_DIR / "preview.html"
-STATUS_FILE = pathlib.Path("/Users/aaron/.gemini/antigravity/penguin_phone_tunnel.json")
+STATUS_FILE = pathlib.Path(os.environ.get("PENGUIN_TUNNEL_STATUS", "/Users/aaron/.gemini/antigravity/penguin_phone_tunnel.json"))
 GSHEET_ID = os.environ.get("KOUPEN_GSHEET_ID", "")
 PORT = int(os.environ.get("PENGUIN_PORT", "8795"))
 
@@ -164,17 +165,30 @@ def clean_and_categorize(raw_m: str, rules: list, preset_cat: str = "", preset_c
             clean = "Apple App Store / iCloud"
 
     if "DCC FEE-NON-HK MERCHANT" in u: clean = "1% 跨境港幣手續費 (CBF/DCC)"
+    elif "APPLE.COM/BILL" in u:
+        ch = "Apple 帳單" if ch == "Apple Pay 拍卡" else ch
+        clean = "Apple App Store / iCloud"
     elif "UBER *ONE" in u or "UBER ONE" in u: clean = "Uber One 會員月費"
     elif "UBER" in u or "UBR PENDING" in u:
         clean = "Uber 差額退款" if is_return else ("Uber 乘車 (預授權)" if "PENDING" in u else "Uber 乘車")
     elif "OCTOPUS" in u:
+        ch = "八達通 AAVS"
         clean = "八達通增值 (Apple Pay)" if "APPLEPAY" in u else "八達通自動增值 (Octopus AAVS)"
     elif "PAYME" in u: clean = "PayMe 錢包增值"
     elif "WECHAT PAY" in u: clean = "WeChat Pay HK 商戶退款" if is_return else "WeChat Pay HK 商戶消費"
     elif re.search(r"ALIPAYHK[\s\*]+ALIPAY\b", u): clean = "AlipayHK 轉帳 / 商戶付款"
+    elif "TRIP.COM" in u or "TRIP COM" in u: clean = "Trip.com 機酒預訂"
+    elif "MINISTRY OF VILLAS" in u: clean = "Ministry of Villas (北海道別墅住宿)"
     elif "CHOW TAI FOOK" in u: clean = "周大福 Chow Tai Fook"
     elif "SUKIYA" in u: clean = "Sukiya すき家"
     elif "GENKI SUSHI" in u: clean = "元氣壽司 Genki Sushi"
+    elif "SEN RYO" in u or "SEN-RYO" in u: clean = "千両 sen-ryo"
+    elif "SUSHIRO" in u: clean = "壽司郎 Sushiro"
+    elif "PIZZA HUT" in u: clean = "Pizza Hut 必勝客"
+    elif "INNODUCTION" in u: clean = "牛角集團 (Innoduction / Kabu)"
+    elif "FOODVILLE" in u: clean = "Foodville 將軍澳餐飲"
+    elif "TAMSSHOP" in u or "TAMJAI" in u: clean = "譚仔 / TamsShop"
+    elif "SAKA SAKA" in u: clean = "Saka Saka Limited"
     elif "YATA SUPERMARKET" in u or "YATA " in u: clean = "一田超市 YATA"
     elif "FOOD PANDA" in u or "FOODPANDA" in u: clean = "foodpanda 外賣"
     elif "MCDONALD" in u: clean = "McDonald's 麥當勞"
@@ -189,13 +203,23 @@ def clean_and_categorize(raw_m: str, rules: list, preset_cat: str = "", preset_c
     elif "CANVAPTYLIM" in u or "CANVA" in u: clean = "Canva Pro 設計訂閱"
     elif "ADOBE" in u: clean = "Adobe Creative Cloud"
     elif "GOOGLE*ONE" in u or "GOOGLE ONE" in u: clean = "Google One 雲端月費"
+    elif "GOOGLE*CLOUD" in u: clean = "Google Cloud 雲端服務"
     elif "GOOGLE" in u: clean = "Google Play / 服務"
     elif "U7BUY" in u: clean = "U7BUY 遊戲平台"
+    elif "MARVELSNAP" in u: clean = "Marvel Snap (Xsolla 遊戲)"
+    elif "XSOLLA" in u: clean = "Xsolla 遊戲平台"
+    elif "EASYSBC" in u: clean = "EasySBC 遊戲工具訂閱"
+    elif "NAMCO" in u: clean = "NAMCO 康城娛樂"
+    elif "JUMPIN GYM" in u: clean = "美國冒險樂園 Jumpin Gym"
     elif "PLAYSTATION" in u: clean = "PlayStation Store"
     elif "NINTENDO" in u: clean = "Nintendo eShop"
     elif "NOW TV" in u: clean = "Now TV 訂閱"
     elif "SEVEN ELEVE" in u: clean = "7-Eleven 便利店"
     elif "HKTVMALL" in u or "HKTV MALL" in u: clean = "HKTVmall 網購"
+    elif "FUN TO READ" in u: clean = "Fun To Read 書店"
+    elif "HOMELESS" in u: clean = "HOMELESS 啟德家品"
+    elif "MAXSCENE" in u: clean = "Maxscene International (KPay)"
+    elif "THE PEARL" in u: clean = "The Pearl (KPay)"
     elif "HONG KONG TELE" in u or "HONG KONG T" in u: clean = "HKT 香港電訊"
     elif "KONGGUESS" in u: clean = "Kongguess 消費"
     elif "SMART PARKING" in u: clean = "Smart Parking 停車場"
@@ -214,14 +238,14 @@ def clean_and_categorize(raw_m: str, rules: list, preset_cat: str = "", preset_c
         elif "DCC FEE-NON-HK MERCHANT" in u: cat = "bills_family"
         elif "UBER *ONE" in u or "UBER ONE" in u: cat = "subscriptions"
         elif any(k in u for k in ["UBER", "UBR ", "OCTOPUS", "PARKING", "SUN HUNG KAI", "TRANSPORT DEPARTMENT", "MTR", "KMB", "TAXI", "SHELL", "ESSO"]): cat = "octopus_transport"
-        elif any(k in u for k in ["SUKIYA", "GENKI SUSHI", "FOOD PANDA", "FOODPANDA", "MCDONALD", "MOS BURGER", "PEPPER LUNCH", "TAI HING", "CAFE", "RESTAURANT", "STARBUCKS", "SUSHIRO", "TAMJAI", "KEETA"]): cat = "dining"
-        elif any(k in u for k in ["DISNEY", "NETFLIX", "SPOTIFY", "GROK", "KAHOOT", "CANVA", "ADOBE", "U7BUY", "GOOGLE", "PLAYSTATION", "NINTENDO", "APPLE.COM/BILL", "NOW TV", "YOUTUBE", "OPENAI", "CLAUDE"]): cat = "subscriptions"
-        elif any(k in u for k in ["YATA", "CHOW TAI FOOK", "HKTVMALL", "HKTV MALL", "SEVEN ELEVE", "WECHAT PAY", "ALIPAYHK*ALIPAY", "KONGGUESS", "TAOBAO", "PARKNSHOP", "WELLCOME", "UNIQLO", "AEON", "DONKI"]): cat = "shopping"
-        elif any(k in u for k in ["HONG KONG T", "CLP", "CSL", "SMARTONE", "3HK", "ZURICH", "CTF LIFE"]): cat = "bills_family"
-        elif any(k in u for k in ["CATHAY", "HK EXPRESS", "TRIP.COM", "AGODA", "HERTZ", "KLOOK", "GETYOURGUIDE"]): cat = "travel"
+        elif any(k in u for k in ["SUKIYA", "GENKI SUSHI", "SEN RYO", "SEN-RYO", "SUSHIRO", "PIZZA HUT", "INNODUCTION", "FOODVILLE", "TAMSSHOP", "SAKA SAKA", "THE PEARL", "FOOD PANDA", "FOODPANDA", "MCDONALD", "MOS BURGER", "PEPPER LUNCH", "TAI HING", "CAFE", "RESTAURANT", "STARBUCKS", "TAMJAI", "KEETA"]): cat = "dining"
+        elif any(k in u for k in ["DISNEY", "NETFLIX", "SPOTIFY", "GROK", "KAHOOT", "CANVA", "ADOBE", "U7BUY", "XSOLLA", "MARVELSNAP", "EASYSBC", "NAMCO", "JUMPIN GYM", "GOOGLE", "PLAYSTATION", "NINTENDO", "APPLE.COM/BILL", "NOW TV", "YOUTUBE", "OPENAI", "CLAUDE"]): cat = "subscriptions"
+        elif any(k in u for k in ["YATA", "CHOW TAI FOOK", "HKTVMALL", "HKTV MALL", "FUN TO READ", "HOMELESS", "SEVEN ELEVE", "WECHAT PAY", "ALIPAYHK*ALIPAY", "KONGGUESS", "TAOBAO", "PARKNSHOP", "WELLCOME", "UNIQLO", "AEON", "DONKI"]): cat = "shopping"
+        elif any(k in u for k in ["HONG KONG T", "MAXSCENE", "CLP", "CSL", "SMARTONE", "3HK", "ZURICH", "CTF LIFE"]): cat = "bills_family"
+        elif any(k in u for k in ["CATHAY", "HK EXPRESS", "TRIP.COM", "TRIP COM", "MINISTRY OF VILLAS", "AGODA", "HERTZ", "KLOOK", "GETYOURGUIDE"]): cat = "travel"
         else: cat = "other"
 
-    is_sub = any(k in u for k in ["DISNEY", "NETFLIX", "SPOTIFY", "GROK", "KAHOOT", "CANVA", "ADOBE", "UBER *ONE", "APPLE.COM/BILL", "NOW TV", "GOOGLE"])
+    is_sub = any(k in u for k in ["DISNEY", "NETFLIX", "SPOTIFY", "GROK", "KAHOOT", "CANVA", "ADOBE", "UBER *ONE", "APPLE.COM/BILL", "NOW TV", "GOOGLE", "EASYSBC", "XSOLLA", "PLAYSTATION"])
     status = "已退款" if is_return else ("預授權 (Pending)" if "PENDING" in u else "已入帳")
     return clean, ch, cat, is_sub, status
 
@@ -460,7 +484,7 @@ def parse_bank_statement_lines(lines: list) -> tuple[list, str]:
 
         # Pattern B: HSBC PDF eStatement row "08 DEC 09 DEC SUSHIRO HK 342.00" or "150.00CR"
         mb = re.match(r"^(\d{1,2})\s+([A-Za-z]{3})(?:\s+\d{1,2}\s+[A-Za-z]{3})?\s+(.+?)\s+([\d,]+\.\d{2})\s*(CR)?(?:\s*HKD)?$", ln, re.I)
-        if mb and not re.search(r"BALANCE|BROUGHT FORWARD", mb.group(3), re.I):
+        if mb and not re.search(r"BALANCE|BROUGHT FORWARD|PAYMENT\s*-\s*THANK\s*YOU", mb.group(3), re.I):
             dd = int(mb.group(1))
             mon = MONTHS.get(mb.group(2).lower()[:3], 12)
             amt = float(mb.group(4).replace(",", ""))
@@ -469,8 +493,87 @@ def parse_bank_statement_lines(lines: list) -> tuple[list, str]:
             try:
                 d_iso = datetime.date(cur_yr, mon, dd).isoformat()
                 rows.append({"date": d_iso, "merchant": mb.group(3).strip(), "amount": amt})
+                continue
             except ValueError:
                 pass
+
+    # Pattern C: Chinese HSBC HK Mobile App 交易紀錄 & 待處理 screenshots
+    if not rows and re.search(r"(交易紀錄|結賬周期|待處理|202\d年\d{1,2}月\d{1,2}日)", full_txt):
+        cur_date = ""
+        in_pending = False
+        merch_buf = []
+        pending_amt = None
+        skip_ui = re.compile(r"^(?:搜尋|全部|轉數快|結賬周期.*|銀行卡|轉賬|財富|保險|分期付款.*|\d{1,2}:\d{2}.*|5G.*|<|←)$")
+        date_hdr_re = re.compile(r"(202\d)年(\d{1,2})月(\d{1,2})日")
+        amt_re = re.compile(r"([+-])\s*([\d,]+\.\d{2})\s*(HKD|USD|JPY|EUR|GBP|AUD)\b", re.I)
+
+        def flush_row(d_str, m_parts, sign_amt, is_pend):
+            desc = re.sub(r"\s+", " ", " ".join(m_parts)).strip()
+            if not d_str or not desc or sign_amt is None:
+                return
+            if re.search(r"PAYMENT\s*-\s*THANK\s*YOU", desc, re.I):
+                return
+            sign, val, curr = sign_amt
+            if curr.upper() != "HKD":
+                return
+            amt_val = val if sign == "-" else -val
+            rows.append({
+                "date": d_str,
+                "merchant": desc,
+                "amount": amt_val,
+                "status": "預授權 (Pending)" if is_pend else "月結單已核對"
+            })
+
+        for raw_ln in lines:
+            ln = re.sub(r"\s+", " ", raw_ln).strip()
+            if not ln or skip_ui.match(ln):
+                continue
+            if ln.startswith("待處理"):
+                in_pending = True
+                merch_buf, pending_amt = [], None
+                continue
+            if ln == "交易紀錄":
+                in_pending = False
+                merch_buf, pending_amt = [], None
+                continue
+            dm = date_hdr_re.search(ln)
+            if dm and not amt_re.search(ln):
+                d_iso = f"{int(dm.group(1)):04d}-{int(dm.group(2)):02d}-{int(dm.group(3)):02d}"
+                if in_pending and pending_amt is not None and merch_buf:
+                    flush_row(d_iso, merch_buf, pending_amt, True)
+                    merch_buf, pending_amt = [], None
+                else:
+                    if cur_date and pending_amt is not None and merch_buf:
+                        flush_row(cur_date, merch_buf, pending_amt, False)
+                    cur_date = d_iso
+                    merch_buf, pending_amt = [], None
+                continue
+
+            am = amt_re.search(ln)
+            if am:
+                curr_tok = am.group(3).upper()
+                if curr_tok != "HKD" and pending_amt is not None:
+                    # Foreign currency sub-line e.g. "- 11.99 USD" beneath HKD line
+                    continue
+                if not in_pending and cur_date and pending_amt is not None and merch_buf:
+                    flush_row(cur_date, merch_buf, pending_amt, False)
+                    merch_buf = []
+                left_merch = ln[:am.start()].strip()
+                if left_merch:
+                    merch_buf.append(left_merch)
+                pending_amt = (am.group(1), float(am.group(2).replace(",", "")), curr_tok)
+            else:
+                if pending_amt is not None and not in_pending and re.match(r"^(?:APPLEPAY|SALES:|RETURN:|DCC FEE|PAYMENT)", ln, re.I):
+                    if cur_date:
+                        flush_row(cur_date, merch_buf, pending_amt, False)
+                    merch_buf = [ln]
+                    pending_amt = None
+                else:
+                    merch_buf.append(ln)
+
+        if not in_pending and cur_date and pending_amt is not None and merch_buf:
+            flush_row(cur_date, merch_buf, pending_amt, False)
+
     return rows, (detected_card or "0001")
 
 
@@ -773,30 +876,55 @@ class PenguinMobileHandler(http.server.BaseHTTPRequestHandler):
         return False
 
     def do_GET(self):
-        if self.path in ("/apple-touch-icon.png", "/apple-touch-icon-precomposed.png"):
-            ic_bytes = (APP_DIR / "penguins" / "apple_touch_icon.png").read_bytes()
+        clean_path = self.path.split("?", 1)[0]
+        if clean_path in ("/apple-touch-icon.png", "/apple-touch-icon-precomposed.png"):
+            ic_path = (APP_DIR / "penguins" / "apple_touch_icon.png")
+            if not ic_path.is_file():
+                ic_path = (STATIC_DIR / "penguins" / "apple_touch_icon.png")
+            ic_bytes = ic_path.read_bytes()
             self.send_response(200)
             self.send_header("Content-Type", "image/png")
             self.send_header("Content-Length", str(len(ic_bytes)))
             self.end_headers()
             self.wfile.write(ic_bytes)
             return
-        if self.path.startswith("/penguins/"):
-            rel = self.path.split("?", 1)[0].lstrip("/")
-            target = (APP_DIR / rel).resolve()
-            if str(target).startswith(str((APP_DIR / "penguins").resolve())) and target.is_file():
-                raw_b = target.read_bytes()
-                self.send_response(200)
-                self.send_header("Content-Type", "image/webp" if target.suffix == ".webp" else "image/png")
-                self.send_header("Cache-Control", "public, max-age=3600")
-                self.send_header("Content-Length", str(len(raw_b)))
-                self.end_headers()
-                self.wfile.write(raw_b)
-                return
+        if clean_path.startswith("/penguins/"):
+            rel = clean_path.lstrip("/")
+            for base_dir in (APP_DIR, STATIC_DIR):
+                target = (base_dir / rel).resolve()
+                if str(target).startswith(str((base_dir / "penguins").resolve())) and target.is_file():
+                    raw_b = target.read_bytes()
+                    self.send_response(200)
+                    self.send_header("Content-Type", "image/webp" if target.suffix == ".webp" else "image/png")
+                    self.send_header("Cache-Control", "public, max-age=3600")
+                    self.send_header("Content-Length", str(len(raw_b)))
+                    self.end_headers()
+                    self.wfile.write(raw_b)
+                    return
             self._send_json(404, {"error": "Not found"})
             return
-        if self.path == "/health":
+        if clean_path == "/health":
             self._send_json(200, {"ok": True})
+            return
+        # Local loopback-only direct preview (only when not forwarded through an external tunnel)
+        is_local_req = self.client_address[0] in ("127.0.0.1", "::1") and not self.headers.get("CF-Connecting-IP") and not self.headers.get("X-Forwarded-For")
+        if is_local_req and clean_path == "/initial_data.js" and INIT_JS.is_file():
+            js_b = INIT_JS.read_bytes()
+            self.send_response(200)
+            self.send_header("Content-Type", "application/javascript; charset=utf-8")
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Content-Length", str(len(js_b)))
+            self.end_headers()
+            self.wfile.write(js_b)
+            return
+        if is_local_req and clean_path in ("/preview", "/preview.html") and PREVIEW_HTML.is_file():
+            p_bytes = PREVIEW_HTML.read_bytes()
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Cache-Control", "no-store")
+            self.send_header("Content-Length", str(len(p_bytes)))
+            self.end_headers()
+            self.wfile.write(p_bytes)
             return
         # Serve Index.html shell (contains ZERO transaction data until PIN verified via /api/payload!)
         html_bytes = INDEX_HTML.read_bytes()

@@ -75,15 +75,15 @@
         day: 'Day 1 · Mon 8 Feb',
         shortDate: '8 Feb',
         cityKey: 'sapporo',
-        title: 'Arrive CTS & Sapporo（札幌行程／午餐待加）',
+        title: 'Arrive CTS & Sapporo（先頭部隊 6 人 · 札幌行程／午餐待加）',
         area: 'HKG → 新千歲 CTS → 札幌 (~55–70m)',
-        stay: 'Sapporo hotel (TBD — 待訂)',
+        stay: 'Sapporo hotel (TBD — 待訂 · 6人 / 3房，KD & Karen 2/10 會合)',
         statusKind: 'pending',
         statusLabel: '🟡 Sapporo 待排行程',
         deleted: false,
         updatedAt: ts,
         stops: [
-          { id: 'shg_s101', icon: '✈️', time: '15:00', place: 'Arrive New Chitose Airport (CTS) on HX692', note: 'HKG T2 09:15 → CTS 15:00 (Hong Kong Airlines A330-300)', url: '', done: false },
+          { id: 'shg_s101', icon: '✈️', time: '15:00', place: 'Arrive New Chitose Airport (CTS) on HX692（先頭 6 人：不含 KD & Karen）', note: 'HKG T2 09:15 → CTS 15:00 (Hong Kong Airlines A330-300 · KD & Karen 2/10 會合)', url: '', done: false },
           { id: 'shg_s102', icon: '🚗', time: '15:30', place: 'Pick up Nissan Serena 4WD & Kicks e-POWER 4WD at CTS', note: 'Nissan Rent a Car 新千歲 · Tel: 0123-27-4123 (雪胎 + ETC)', url: '', done: false },
           { id: 'shg_s103', icon: '⛄', time: 'Evening', place: 'Check in Sapporo hotel & Odori Park Snow Festival stroll', note: '第77屆札幌雪祭大通會場夜燈漫步', url: '', done: false }
         ],
@@ -97,16 +97,17 @@
         day: 'Day 2 · Tue 9 Feb',
         shortDate: '9 Feb',
         cityKey: 'otaru',
-        title: 'Sapporo → Otaru（小樽行程／晚餐待加）',
+        title: 'Sapporo → Otaru（小樽格蘭貝爾酒店 6人/3房 · 晚餐待加）',
         area: '札幌 → 小樽 (~50–60m)',
-        stay: 'Otaru hotel (TBD — 待訂)',
-        statusKind: 'pending',
-        statusLabel: '🟡 Otaru 待排行程',
+        stay: '小樽格蘭貝爾酒店 Otaru Granbell Hotel（6人/3房：不含 KD & Karen · 已付 HK$5,437.41 · 住宿稅到店付）',
+        statusKind: 'confirmed',
+        statusLabel: '🟢 小樽酒店已訂 (6人)',
         deleted: false,
         updatedAt: ts,
         stops: [
-          { id: 'shg_s201', icon: '🚗', time: '09:30', place: 'Drive Sapporo → Otaru (~50–60 min)', note: '札樽自動車道往小樽', url: '', done: false },
-          { id: 'shg_s202', icon: '🕯️', time: 'Afternoon', place: 'Sakaimachi-dori & Otaru Canal (Snow Light Path)', note: '堺町通甜點／硝子館 ＋ 17:00 小樽雪燈之路運河點燈', url: '', done: false }
+          { id: 'shg_s201', icon: '🚗', time: '09:30', place: 'Drive Sapporo → Otaru (~50–60 min)', note: '札樽自動車道往小樽（6 人同行：Aaron, Gerri, Michael, Rachel, Brose, Pearl）', url: '', done: false },
+          { id: 'shg_s203', icon: '🏨', time: '15:00', place: 'Check in 小樽格蘭貝爾酒店 (Otaru Granbell Hotel / 小樽グランベルホテル)', note: '2/9–2/10 (1晚 · 6人/3房，不含 KD & Karen) · 已付 HK$5,437.41（每對 HK$1,812.47 · 確認號 *6202 · 住宿稅到店付）', url: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('小樽グランベルホテル Otaru Granbell Hotel'), done: false },
+          { id: 'shg_s202', icon: '🕯️', time: 'Afternoon', place: 'Sakaimachi-dori & Otaru Canal (Snow Light Path)', note: '堺町通甜點／硝子館 ＋ 17:00 小樽雪燈之路運河點燈（酒店步行即達運河）', url: '', done: false }
         ],
         meals: [
           { id: 'shg_m201', type: '午餐', time: '11:00', status: 'booked', text: 'Otaru Masazushi Main 小樽政壽司本店 (1-1-1 Hanazono, Otaru)', url: 'https://maps.app.goo.gl/N91nqXBR45DpiyA97?g_st=iw' }
@@ -118,17 +119,17 @@
         day: 'Day 3 · Wed 10 Feb',
         shortDate: '10 Feb',
         cityKey: 'rusutsu',
-        title: 'Otaru → Rusutsu (Mineta Check-in)',
-        area: '小樽 → 留壽都 (~1h 40m)',
-        stay: 'Mineta, Rusutsu Resort (4BR chalet · 8 guests)',
+        title: 'Otaru → Rusutsu（KD & Karen 今日會合齊 8 人 · Mineta Check-in）',
+        area: '小樽 → 留壽都 (~1h 40m) · KD & Karen 會合',
+        stay: 'Mineta, Rusutsu Resort (4BR chalet · 齊 8 位成人入住)',
         statusKind: 'confirmed',
-        statusLabel: '🟢 住宿已確認',
+        statusLabel: '🟢 齊8人 · 住宿已確認',
         deleted: false,
         updatedAt: ts,
         stops: [
-          { id: 'shg_s301', icon: '🚗', time: 'Morning', place: 'Drive Otaru → Rusutsu (~1h 40m) & Mineta check-in', note: '入住留壽都 4 房獨立木屋別墅 Mineta', url: '', done: false },
+          { id: 'shg_s301', icon: '🚗', time: 'Morning', place: 'Check out 小樽格蘭貝爾酒店 & drive Otaru → Rusutsu (~1h 40m)', note: 'KD & Karen 今日 (10 Feb) 會合入團，齊 8 人入住留壽都 4 房獨立木屋別墅 Mineta', url: '', done: false },
           { id: 'shg_s302', icon: '🚗', time: '16:30', place: 'Return Nissan Kicks e-POWER 4WD at CTS', note: 'Res #26110802379 (CheTooAaron Cheung · ¥26,730)', url: '', done: false },
-          { id: 'shg_s303', icon: '🎿', time: 'Evening', place: 'Groceries & ski gear pickup', note: '超市補給 ＋ 領取滑雪裝備準備開滑', url: '', done: false }
+          { id: 'shg_s303', icon: '🎿', time: 'Evening', place: 'Groceries & ski gear pickup（齊 8 人）', note: '超市補給 ＋ 領取滑雪裝備準備開滑', url: '', done: false }
         ],
         meals: []
       },
@@ -261,13 +262,13 @@
   function buildDefaultTasks() {
     var ts = 1700000005000;
     return [
-      { id: 'tk-shg-01', category: 'booking', title: '[Hotel] Book Sapporo hotel for Mon, 8 Feb (預訂 2/8 札幌酒店 1 晚)', assignee: '全員', done: false, updatedAt: ts },
-      { id: 'tk-shg-02', category: 'booking', title: '[Hotel] Book Otaru hotel for Tue, 9 Feb (預訂 2/9 小樽酒店 1 晚)', assignee: '全員', done: false, updatedAt: ts },
-      { id: 'tk-shg-03', category: 'booking', title: '[Dining] Book dinners for 9 Feb (Otaru) & 10–14 Feb (Rusutsu / Niseko)', assignee: '全員', done: false, updatedAt: ts },
+      { id: 'tk-shg-01', category: 'booking', title: '[Hotel] Book Sapporo hotel for Mon, 8 Feb (預訂 2/8 札幌酒店 1 晚 · 6人/3房，不含 KD & Karen 2/10 會合)', assignee: '先頭 6 人', done: false, updatedAt: ts },
+      { id: 'tk-shg-02', category: 'booking', title: '[Hotel] ✅ 已訂 2/9 小樽格蘭貝爾酒店 Otaru Granbell Hotel (6人/3房：不含 KD & Karen · 已付 HK$5,437.41 / 每對 HK$1,812.47 · 住宿稅到店付)', assignee: '先頭 6 人', done: true, updatedAt: ts },
+      { id: 'tk-shg-03', category: 'booking', title: '[Dining] Book dinners for 9 Feb (Otaru · 6人) & 10–14 Feb (Rusutsu / Niseko · 8人)', assignee: '全員', done: false, updatedAt: ts },
       { id: 'tk-shg-04', category: 'booking', title: '[Ski] Book ski lift passes & gear rentals for all 8 guests (11–14 Feb: 2d Rusutsu + 2d Niseko)', assignee: '全員', done: false, updatedAt: ts },
       { id: 'tk-shg-05', category: 'booking', title: '[Admin] Complete Visit Japan Web + bring International Driving Permit (IDP) & physical HK license', assignee: '全員', done: false, updatedAt: ts },
       { id: 'tk-shg-06', category: 'booking', title: '[Driving] Complete Nissan Rent a Car online pre-check-in before arrival at CTS', assignee: '全員', done: false, updatedAt: ts },
-      { id: 'tk-shg-07', category: 'booking', title: '[Onsen] Bring JPY cash for Lake Toya Hikari no Uta bath tax payable on-site (準備日圓現金付入湯稅)', assignee: '全員', done: false, updatedAt: ts },
+      { id: 'tk-shg-07', category: 'booking', title: '[Tax] Bring JPY cash for Otaru Granbell accommodation tax (2/9 · 6人) & Lake Toya Hikari no Uta bath tax (2/15 · 8人) payable on-site', assignee: '全員', done: false, updatedAt: ts },
       { id: 'tk-shg-08', category: 'packing', title: '防滑防水雪靴 + 可拆式冰爪鞋套（札幌／小樽雪地防滑必備）', assignee: '全員', done: false, updatedAt: ts },
       { id: 'tk-shg-09', category: 'packing', title: '滑雪保暖洋蔥式穿搭（發熱底層 + 保暖中層 + 防水雪褸雪褲）', assignee: '全員', done: false, updatedAt: ts },
       { id: 'tk-shg-10', category: 'packing', title: '防水觸控手套、冷帽、頸巾、雪鏡 & 貼身暖包', assignee: '全員', done: false, updatedAt: ts },
@@ -496,6 +497,9 @@
     var leftover = totalCents - allocated;
     remainders.sort(function (a, b) {
       if (Math.abs(b.rem - a.rem) > 1e-9) return b.rem - a.rem;
+      var aSlot = a.idx % 2;
+      var bSlot = b.idx % 2;
+      if (aSlot !== bSlot) return bSlot - aSlot;
       if (a.isPayer !== b.isPayer) return a.isPayer - b.isPayer;
       return a.idx - b.idx;
     });
@@ -2633,12 +2637,22 @@
   function renderItinOverviewSubtab(activeDays) {
     var box = document.getElementById('itinOverviewGrid');
     if (!box) return;
+    var d1 = (activeDays || []).find(function (d) { return d && d.id === 'shg_d1'; });
+    var d2 = (activeDays || []).find(function (d) { return d && d.id === 'shg_d2'; });
+    var sapStay = (d1 && d1.stay) ? d1.stay : 'Sapporo hotel (TBD — 待訂)';
+    var otaStay = (d2 && d2.stay) ? d2.stay : '小樽格蘭貝爾酒店 Otaru Granbell Hotel (小樽グランベルホテル · 已付 HK$5,437.41 · 住宿稅到店付)';
+    var sapBooked = !/TBD|待訂|待定/i.test(sapStay);
+    var otaBooked = !/TBD|待訂|待定/i.test(otaStay);
+    var bookedCount = 2 + (sapBooked ? 1 : 0) + (otaBooked ? 1 : 0);
+    var pendingCount = 4 - bookedCount;
+    var stayTagCls = pendingCount === 0 ? 'confirmed' : 'pending';
+    var stayTagLbl = pendingCount === 0 ? ('🟢 ' + bookedCount + ' 已訂齊') : (pendingCount + ' 待訂 / ' + bookedCount + ' 已訂');
     box.innerHTML =
       '<div class="info-card">' +
         '<h3><span>✈️ 航班確認 (Hong Kong ⇄ New Chitose)</span><span class="status-tag confirmed">🟢 Confirmed</span></h3>' +
         '<div style="font-size:12.5px;line-height:1.65;">' +
-          '<div><strong>去程 HX692 · Mon 8 Feb 2027：</strong><br/>香港 T2 <code>09:15</code> → 札幌新千歲 CTS <code>15:00</code> (Hong Kong Airlines A330-300)</div>' +
-          '<div style="margin-top:8px;"><strong>回程 HX693 · Tue 16 Feb 2027：</strong><br/>新千歲 CTS <code>16:00</code> → 香港 T1 <code>21:20</code> (PNR: <code>MY6PN8</code> · 8人地面行程全團會合)</div>' +
+          '<div><strong>去程 HX692 · Mon 8 Feb 2027（先頭 6 人）：</strong><br/>香港 T2 <code>09:15</code> → 札幌新千歲 CTS <code>15:00</code>（KD &amp; Karen 於 <code>10 Feb</code> 會合入團）</div>' +
+          '<div style="margin-top:8px;"><strong>回程 HX693 · Tue 16 Feb 2027（齊 8 人）：</strong><br/>新千歲 CTS <code>16:00</code> → 香港 T1 <code>21:20</code> (PNR: <code>MY6PN8</code> · 10 Feb 起全團 8 人同行)</div>' +
         '</div>' +
       '</div>' +
       '<div class="info-card">' +
@@ -2650,12 +2664,12 @@
         '</div>' +
       '</div>' +
       '<div class="info-card">' +
-        '<h3><span>🏨 全程住宿總覽 (Stays Feb 8–16)</span><span class="status-tag pending">2 待訂 / 2 已訂</span></h3>' +
+        '<h3><span>🏨 全程住宿總覽 (Stays Feb 8–16)</span><span class="status-tag ' + stayTagCls + '">' + stayTagLbl + '</span></h3>' +
         '<div style="font-size:12.5px;line-height:1.65;">' +
-          '<div>🟡 <strong>8 Feb (1晚 · 札幌)：</strong>Sapporo hotel — <em>待訂</em></div>' +
-          '<div>🟡 <strong>9 Feb (1晚 · 小樽)：</strong>Otaru hotel — <em>待訂</em></div>' +
-          '<div style="margin-top:5px;">🟢 <strong>10–14 Feb (5晚 · 留壽都)：</strong><strong>Mineta, Rusutsu Resort</strong>（4BR 獨立木屋別墅 · 8 位成人）</div>' +
-          '<div style="margin-top:5px;">🟢 <strong>15–16 Feb (1晚 · 洞爺湖)：</strong><strong>Lake Toya Tsuruga Resort HIKARI NO UTA (洸之謌)</strong><br/>Check-in <code>15:00</code> / Out <code>11:00</code> · Tel: <code>0142-82-7160</code><br/>3× Twin 露天風呂房（法式晚餐）+ 1× 和洋露天風呂房（懷石晚餐）</div>' +
+          '<div>' + (sapBooked ? '🟢' : '🟡') + ' <strong>8 Feb (1晚 · 札幌 · 6人/3房)：</strong>' + (sapBooked ? ('<strong>' + escapeHtml(sapStay) + '</strong>') : 'Sapporo hotel — <em>待訂（不含 KD &amp; Karen）</em>') + '</div>' +
+          '<div style="margin-top:5px;">' + (otaBooked ? '🟢' : '🟡') + ' <strong>9 Feb (1晚 · 小樽 · 6人/3房)：</strong>' + (otaBooked ? ('<strong>' + escapeHtml(otaStay) + '</strong><br/>Check-in <code>2/9</code> → Out <code>2/10</code>（不含 KD &amp; Karen · 每對 HK$1,812.47 · 住宿稅到店付）') : 'Otaru hotel — <em>待訂</em>') + '</div>' +
+          '<div style="margin-top:5px;">🟢 <strong>10–14 Feb (5晚 · 留壽都 · KD &amp; Karen 會合齊 8 人)：</strong><strong>Mineta, Rusutsu Resort</strong>（4BR 獨立木屋別墅 · 8 位成人）</div>' +
+          '<div style="margin-top:5px;">🟢 <strong>15–16 Feb (1晚 · 洞爺湖 · 齊 8 人)：</strong><strong>Lake Toya Tsuruga Resort HIKARI NO UTA (洸之謌)</strong><br/>Check-in <code>15:00</code> / Out <code>11:00</code> · Tel: <code>0142-82-7160</code><br/>3× Twin 露天風呂房（法式晚餐）+ 1× 和洋露天風呂房（懷石晚餐）</div>' +
         '</div>' +
       '</div>' +
       '<div class="info-card">' +

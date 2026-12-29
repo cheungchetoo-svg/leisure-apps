@@ -919,19 +919,19 @@
       <button class="close-btn" onclick="closeModal('ocrModal')">✕</button>
     </div>
     <p style="font-size:13px;color:var(--muted);margin-top:0;">
-      支援 iPhone 即場影相、相簿揀相或直接貼上截圖（<code>⌘V</code>）！企鵝會<b>自動分辨</b>張相係：<br>
+      支援 iPhone 即場影相、相簿<b>一次過揀多張截圖</b>或直接貼上截圖（<code>⌘V</code>）！企鵝會<b>自動分辨</b>：<br>
       ① <b>🧾 商戶消費單據／信用卡存根</b>（自動抽商戶、日期、總額、卡尾號並檢查重複）<br>
-      ② <b>🏦 HSBC 網上理財／月結單截圖</b>（自動抽多筆簽賬並一鍵對數補漏）<br>
+      ② <b>🏦 HSBC 手機 App「交易紀錄／待處理」或網上月結單多張截圖</b>（自動跨圖去重並一鍵對數補漏）<br>
       ③ <b>⚠️ 非單據相片</b>（自動攔截，唔怕誤入錯帳）
     </p>
-    <input type="file" id="ocrFileInp" accept="image/*" style="display:none;" onchange="handleOcrFileSelect(event)">
+    <input type="file" id="ocrFileInp" accept="image/*" multiple style="display:none;" onchange="handleOcrFileSelect(event)">
     <div class="ocr-dropzone" id="ocrDropzone" onclick="document.getElementById('ocrFileInp').click()"
          ondragover="event.preventDefault();this.classList.add('drag')"
          ondragleave="this.classList.remove('drag')"
          ondrop="handleOcrDrop(event)">
       <div style="font-size:28px;margin-bottom:4px;">📷 🧾 ✨</div>
-      <div style="font-weight:900;font-size:15px;color:#BE185D;">點擊即場影單據 ／ 由相簿揀相 ／ 拖放或 ⌘V 貼上截圖</div>
-      <div style="font-size:12px;color:var(--muted);margin-top:3px;">中・英・日三語神經網絡 OCR · 自動過濾小計／加一，精準鎖定總額 TOTAL</div>
+      <div style="font-weight:900;font-size:15px;color:#BE185D;">點擊影單據 ／ 一次過揀 1–30 張 HSBC 截圖 ／ 拖放或 ⌘V 貼上</div>
+      <div style="font-size:12px;color:var(--muted);margin-top:3px;">中・英・日 OCR · 支援中文 HSBC App 交易紀錄跨截圖自動去重 ＆ 過濾卡數還款</div>
     </div>
     <div id="ocrPreviewWrap" style="display:none;margin-top:12px;align-items:center;gap:12px;background:#FAF7F2;padding:10px 12px;border-radius:14px;border:1.5px solid var(--line);">
       <img id="ocrThumbImg" alt="OCR preview" style="width:68px;height:68px;object-fit:cover;border-radius:10px;border:1.5px solid #E2E8F0;flex-shrink:0;">
@@ -2144,9 +2144,46 @@ function initApp() {
 
   if (isAppsScript || isRemoteApi) {
     fetchRemoteOrAppsScriptPayload();
-  } else if (window.__PENGUIN_INITIAL_DATA__) {
-    applyServerPayload(window.__PENGUIN_INITIAL_DATA__);
+  } else {
+    const mergedInit = loadStandaloneMergedPayload(window.__PENGUIN_INITIAL_DATA__ || null);
+    if (mergedInit) applyServerPayload(mergedInit);
+    else { populateCardDropdowns(); updateApplePayModalInfo(); renderAll(); }
   }
+}
+
+const LOCAL_LEDGER_KEY = "penguin_local_ledger_v1";
+function persistStandaloneState() {
+  if (isAppsScript || isRemoteApi) return;
+  try {
+    const snap = {
+      settings: STATE.settings,
+      cards: STATE.cards,
+      transactions: STATE.transactions,
+      updated_at: new Date().toISOString()
+    };
+    localStorage.setItem(LOCAL_LEDGER_KEY, JSON.stringify(snap));
+    document.getElementById("syncStatusPill").textContent = `✨ ${STATE.transactions.length} 筆 · 💾本機已存`;
+  } catch (e) {}
+}
+
+function loadStandaloneMergedPayload(seedPayload) {
+  let saved = null;
+  try {
+    const raw = localStorage.getItem(LOCAL_LEDGER_KEY);
+    if (raw) saved = JSON.parse(raw);
+  } catch (e) {}
+  if (!seedPayload && !saved) return null;
+  if (!saved) return seedPayload;
+  if (!seedPayload) return saved;
+  const txMap = new Map();
+  (seedPayload.transactions || []).forEach(t => { if (t && t.id) txMap.set(t.id, t); });
+  (saved.transactions || []).forEach(t => { if (t && t.id) txMap.set(t.id, t); });
+  const mergedTxs = Array.from(txMap.values()).sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+  return Object.assign({}, seedPayload, {
+    settings: Object.assign({}, seedPayload.settings || {}, saved.settings || {}),
+    cards: (saved.cards && saved.cards.length) ? saved.cards : (seedPayload.cards || []),
+    transactions: mergedTxs
+  });
 }
 
 function applyServerPayload(payload) {
@@ -2941,6 +2978,7 @@ function promptCategoryChange(txId, merchName, currentCat) {
         item.category = newCat;
       }
     });
+    persistStandaloneState();
     renderAll();
     pokePenguin();
     showToast(`💮 已將「${merchName}」歸入 ${CATEGORIES[idx].label} 並永久記住！`);
@@ -2950,6 +2988,116 @@ function promptCategoryChange(txId, merchName, currentCat) {
   } else if (isRemoteApi) {
     apiCall("/api/categorize", { txId, newCat, remember: true }).then(applyServerPayload);
   }
+}
+
+function cleanAndCategorizeJS(rawMerch, presetCat, presetCh) {
+  const m = String(rawMerch || "").replace(/\s+/g, " ").trim();
+  const u = m.toUpperCase();
+  const isReturn = u.startsWith("RETURN:");
+  const body = m.replace(/^(?:SALES:\s*|RETURN:\s*)/i, "").trim();
+  const bu = body.toUpperCase();
+  let ch = presetCh || "網上 / 直接簽賬";
+  let clean = body;
+
+  if (!presetCh) {
+    if (isReturn) ch = "商戶退款 (Refund)";
+    else if (u.includes("DCC FEE-NON-HK MERCHANT")) ch = "銀行手續費";
+    else if (bu.includes("OCTOPUS")) ch = "八達通 AAVS";
+    else if (bu.startsWith("APPLEPAY ")) { ch = "Apple Pay 拍卡"; clean = body.replace(/^APPLEPAY\s+/i, "").trim(); }
+    else if (bu.startsWith("ALIPAYHK")) { ch = "AlipayHK"; clean = body.replace(/^AlipayHK[\s\*_-]*/i, "").trim(); }
+    else if (bu.startsWith("PAYPAL")) { ch = "PayPal"; clean = body.replace(/^PAYPAL[\s\*_-]*/i, "").trim(); }
+    else if (bu.includes("WECHAT PAY")) { ch = "WeChat Pay HK"; clean = "WeChat Pay HK 商戶消費"; }
+    else if (bu.includes("PAYME")) { ch = "PayMe"; clean = "PayMe 錢包增值"; }
+  }
+  if (u.includes("APPLE.COM/BILL")) { ch = "Apple 帳單"; clean = "Apple App Store / iCloud"; }
+  else if (u.includes("DCC FEE-NON-HK MERCHANT")) clean = "1% 跨境港幣手續費 (CBF/DCC)";
+  else if (u.includes("UBER *ONE") || u.includes("UBER ONE")) clean = "Uber One 會員月費";
+  else if (u.includes("UBER") || u.includes("UBR PENDING")) clean = isReturn ? "Uber 差額退款" : "Uber 乘車";
+  else if (u.includes("OCTOPUS")) { ch = "八達通 AAVS"; clean = u.includes("APPLEPAY") ? "八達通增值 (Apple Pay)" : "八達通自動增值 (Octopus AAVS)"; }
+  else if (u.includes("WECHAT PAY")) clean = isReturn ? "WeChat Pay HK 商戶退款" : "WeChat Pay HK 商戶消費";
+  else if (/ALIPAYHK[\s\*]+ALIPAY\b/.test(u)) clean = "AlipayHK 轉帳 / 商戶付款";
+  else if (u.includes("TRIP.COM") || u.includes("TRIP COM")) clean = "Trip.com 機酒預訂";
+  else if (u.includes("MINISTRY OF VILLAS")) clean = "Ministry of Villas (北海道別墅住宿)";
+  else if (u.includes("SUKIYA")) clean = "Sukiya すき家";
+  else if (u.includes("GENKI SUSHI")) clean = "元氣壽司 Genki Sushi";
+  else if (u.includes("SEN RYO") || u.includes("SEN-RYO")) clean = "千両 sen-ryo";
+  else if (u.includes("SUSHIRO")) clean = "壽司郎 Sushiro";
+  else if (u.includes("PIZZA HUT")) clean = "Pizza Hut 必勝客";
+  else if (u.includes("INNODUCTION")) clean = "牛角集團 (Innoduction / Kabu)";
+  else if (u.includes("FOODVILLE")) clean = "Foodville 將軍澳餐飲";
+  else if (u.includes("TAMSSHOP") || u.includes("TAMJAI")) clean = "譚仔 / TamsShop";
+  else if (u.includes("SAKA SAKA")) clean = "Saka Saka Limited";
+  else if (u.includes("FOOD PANDA") || u.includes("FOODPANDA")) clean = "foodpanda 外賣";
+  else if (u.includes("MCDONALD")) clean = "McDonald's 麥當勞";
+  else if (u.includes("MOS BURGER")) clean = "MOS Burger";
+  else if (u.includes("DISNEYPLUS")) clean = "Disney+ 月費";
+  else if (u.includes("NETFLIX")) clean = "Netflix 月費";
+  else if (u.includes("SPOTIFY")) clean = "Spotify 月費";
+  else if (u.includes("ADOBE")) clean = "Adobe Creative Cloud";
+  else if (u.includes("GOOGLE*CLOUD")) clean = "Google Cloud 雲端服務";
+  else if (u.includes("GOOGLE")) clean = "Google Play / 服務";
+  else if (u.includes("U7BUY")) clean = "U7BUY 遊戲平台";
+  else if (u.includes("MARVELSNAP")) clean = "Marvel Snap (Xsolla 遊戲)";
+  else if (u.includes("XSOLLA")) clean = "Xsolla 遊戲平台";
+  else if (u.includes("EASYSBC")) clean = "EasySBC 遊戲工具訂閱";
+  else if (u.includes("NAMCO")) clean = "NAMCO 康城娛樂";
+  else if (u.includes("JUMPIN GYM")) clean = "美國冒險樂園 Jumpin Gym";
+  else if (u.includes("PLAYSTATION")) clean = "PlayStation Store";
+  else if (u.includes("HKTVMALL") || u.includes("HKTV MALL")) clean = "HKTVmall 網購";
+  else if (u.includes("FUN TO READ")) clean = "Fun To Read 書店";
+  else if (u.includes("HOMELESS")) clean = "HOMELESS 啟德家品";
+  else if (u.includes("MAXSCENE")) clean = "Maxscene International (KPay)";
+  else if (u.includes("THE PEARL")) clean = "The Pearl (KPay)";
+  else if (u.includes("HONG KONG TELE") || u.includes("HONG KONG T")) clean = "HKT 香港電訊";
+  else if (u.includes("SMART PARKING")) clean = "Smart Parking 停車場";
+
+  let cat = presetCat || "";
+  if (!cat) {
+    if (u.includes("PAYME")) cat = "payme_topup";
+    else if (u.includes("DCC FEE-NON-HK MERCHANT")) cat = "bills_family";
+    else if (["UBER", "UBR ", "OCTOPUS", "PARKING", "MTR", "KMB", "SHELL", "ESSO"].some(k => u.includes(k))) cat = "octopus_transport";
+    else if (["SUKIYA", "GENKI SUSHI", "SEN RYO", "SUSHIRO", "PIZZA HUT", "INNODUCTION", "FOODVILLE", "TAMSSHOP", "SAKA SAKA", "THE PEARL", "FOOD PANDA", "FOODPANDA", "MCDONALD", "MOS BURGER", "PEPPER LUNCH", "TAI HING", "STARBUCKS", "TAMJAI", "KEETA"].some(k => u.includes(k))) cat = "dining";
+    else if (["DISNEY", "NETFLIX", "SPOTIFY", "GROK", "KAHOOT", "CANVA", "ADOBE", "U7BUY", "XSOLLA", "MARVELSNAP", "EASYSBC", "NAMCO", "JUMPIN GYM", "GOOGLE", "PLAYSTATION", "NINTENDO", "APPLE.COM/BILL", "NOW TV", "YOUTUBE", "OPENAI", "CLAUDE"].some(k => u.includes(k))) cat = "subscriptions";
+    else if (["YATA", "CHOW TAI FOOK", "HKTVMALL", "HKTV MALL", "FUN TO READ", "HOMELESS", "SEVEN ELEVE", "WECHAT PAY", "ALIPAYHK*ALIPAY", "TAOBAO", "PARKNSHOP", "WELLCOME", "UNIQLO", "AEON", "DONKI"].some(k => u.includes(k))) cat = "shopping";
+    else if (["HONG KONG T", "MAXSCENE", "CLP", "CSL", "SMARTONE", "3HK"].some(k => u.includes(k))) cat = "bills_family";
+    else if (["CATHAY", "HK EXPRESS", "TRIP.COM", "TRIP COM", "MINISTRY OF VILLAS", "AGODA", "KLOOK"].some(k => u.includes(k))) cat = "travel";
+    else cat = "other";
+  }
+  const isSub = ["DISNEY", "NETFLIX", "SPOTIFY", "ADOBE", "APPLE.COM/BILL", "GOOGLE", "EASYSBC", "XSOLLA", "PLAYSTATION"].some(k => u.includes(k));
+  return { clean, channel: ch, category: cat, isSub };
+}
+
+function calcRewardsJS(rawMerch, hkd, category, channel, currency, cardCfg) {
+  const u = String(rawMerch || "").toUpperCase();
+  if (hkd <= 0) return { rc: 0, miles: 0, note: "0% (商戶退款 / 沖銷)" };
+  if (u.includes("DCC FEE-NON-HK MERCHANT")) return { rc: 0, miles: 0, note: "0% (1% 跨境港幣手續費不計回贈)" };
+  if (category === "payme_topup" || u.includes("TRANSPORT DEPARTMENT") || /ALIPAYHK[\s\*]+ALIPAY\b/.test(u)) return { rc: 0, miles: 0, note: "0% (轉帳/政府繳費不計回贈)" };
+  const preset = (cardCfg && cardCfg.preset) || "everymile";
+  if (preset === "everymile") {
+    if (["UBER", "UBR ", "NETFLIX", "DISNEY", "SPOTIFY", "CATHAY", "HK EXPRESS", "STARBUCKS", "PACIFIC COFFEE"].some(k => u.includes(k))) {
+      const rc = Math.round(hkd * 0.025 * 100) / 100;
+      return { rc, miles: Math.round(rc * 20), note: "2.5% $RC ($2/里 指定商戶)" };
+    } else if (u.includes("OCTOPUS") || channel === "AlipayHK" || channel === "WeChat Pay HK") {
+      const rc = Math.round(hkd * 0.004 * 100) / 100;
+      return { rc, miles: Math.round(rc * 20), note: "0.4% $RC ($12.5/里 基本)" };
+    } else {
+      const rc = Math.round(hkd * 0.01 * 100) / 100;
+      return { rc, miles: Math.round(rc * 20), note: "1.0% $RC ($5/里 一般零售)" };
+    }
+  } else if (preset === "visa_signature") {
+    if (u.includes("OCTOPUS") || channel === "AlipayHK" || channel === "WeChat Pay HK") {
+      const rc = Math.round(hkd * 0.004 * 100) / 100;
+      return { rc, miles: Math.round(rc * 10), note: "0.4% $RC (電子錢包/八達通基本)" };
+    } else if ((currency && currency !== "HKD") || category === ((cardCfg && cardCfg.red_hot_cat) || "dining")) {
+      const rc = Math.round(hkd * 0.036 * 100) / 100;
+      return { rc, miles: Math.round(rc * 10), note: "3.6% $RC ($2.78/里 最紅自主 9X)" };
+    } else {
+      const rc = Math.round(hkd * 0.016 * 100) / 100;
+      return { rc, miles: Math.round(rc * 10), note: "1.6% $RC (最紅其他類別 4X)" };
+    }
+  }
+  const rc = Math.round(hkd * 0.004 * 100) / 100;
+  return { rc, miles: Math.round(rc * 10), note: "0.4% $RC (基本回贈)" };
 }
 
 function submitManualAdd() {
@@ -2981,8 +3129,8 @@ function submitManualAdd() {
   } else {
     const hkd = Math.round(amt * (FX_LOCAL[input.currency] || 1) * 100) / 100;
     const cardCfg = STATE.cards.find(c => String(c.last4) === String(input.card_last4)) || STATE.cards[0];
-    const rc = Math.round(hkd * (cardCfg.preset === "visa_signature" ? 0.036 : 0.01) * 100) / 100;
-    const miles = Math.round(rc * (cardCfg.preset === "everymile" ? 20 : 10));
+    const parsed = cleanAndCategorizeJS(merch, input.category, input.channel);
+    const rw = calcRewardsJS(merch, hkd, parsed.category, parsed.channel, input.currency, cardCfg);
     const newTx = {
       id: "mn_" + Date.now(),
       timestamp_hkt: input.date + " 12:00:00",
@@ -2991,23 +3139,24 @@ function submitManualAdd() {
       stmt_cycle: computeStmtCycleJS(input.date, getCardCutoffDay(input.card_last4)),
       bank: "HSBC",
       card_last4: input.card_last4,
-      clean_merchant: merch,
+      clean_merchant: parsed.clean || merch,
       raw_merchant: merch,
-      channel: input.channel,
+      channel: parsed.channel,
       currency: input.currency,
       amount: amt,
       amount_hkd: hkd,
-      category: input.category || "dining",
-      is_subscription: false,
+      category: parsed.category,
+      is_subscription: parsed.isSub,
       status: "已入帳",
-      rc_earned: rc,
-      miles_earned: miles,
-      reward_note: "即時估算",
+      rc_earned: rw.rc,
+      miles_earned: rw.miles,
+      reward_note: rw.note,
       source: input.source,
       note: input.note
     };
     STATE.transactions.unshift(newTx);
     STATE.selectedMonth = (getTxPeriodKey(newTx) === getActivePeriodForCard(newTx.card_last4)) ? "CURRENT" : getTxPeriodKey(newTx);
+    persistStandaloneState();
     renderAll();
   }
   closeModal("addModal");
@@ -3019,7 +3168,7 @@ function submitManualAdd() {
   showToast(`💮「すご〜い！」記好咗「${merch}」HK$${amt}！`);
 }
 
-/* ---- HSBC Statement Parser & Auto-Reconciler ---- */
+/* ---- HSBC Statement & Chinese Mobile App Screenshot Parser & Auto-Reconciler ---- */
 function handleStatementFile(ev) {
   const file = ev.target.files[0];
   if (!file) return;
@@ -3039,9 +3188,11 @@ function parseStatementTextLines(rawText) {
   const mons = { JAN:"01", FEB:"02", MAR:"03", APR:"04", MAY:"05", JUN:"06", JUL:"07", AUG:"08", SEP:"09", OCT:"10", NOV:"11", DEC:"12" };
   const yr = new Date().getFullYear();
   const out = [];
-  rawText.split(/\r?\n/).forEach(line => {
+  const rawLines = String(rawText || "").split(/\r?\n/);
+
+  rawLines.forEach(line => {
     const ln = line.trim();
-    if (!ln) return;
+    if (!ln || /PAYMENT\s*-\s*THANK\s*YOU/i.test(ln)) return;
     let wb = ln.match(/^(\d{1,2})\s+([A-Za-z]{3})\s+(20\d{2})\s+(.+?)\s+(-?[\d,]+\.\d{2})\s*(?:HKD|HK\$)?$/i);
     if (wb) {
       const dd = ("0" + wb[1]).slice(-2);
@@ -3053,7 +3204,7 @@ function parseStatementTextLines(rawText) {
       return;
     }
     let m = ln.match(/^(\d{1,2})\s+([A-Za-z]{3})(?:\s+\d{1,2}\s+[A-Za-z]{3})?\s+(.+?)\s+([\d,]+\.\d{2})\s*(CR)?$/i);
-    if (m) {
+    if (m && !/BALANCE|BROUGHT FORWARD/i.test(m[3])) {
       const dd = ("0" + m[1]).slice(-2);
       const mm = mons[m[2].toUpperCase()] || "12";
       let amt = parseFloat(m[4].replace(/,/g, ""));
@@ -3066,15 +3217,73 @@ function parseStatementTextLines(rawText) {
       out.push({ date: c[1], merchant: c[2].trim(), amount: parseFloat(c[3].replace(/,/g, "")) });
     }
   });
+
+  if (!out.length && /(交易紀錄|結賬周期|待處理|202\d年\d{1,2}月\d{1,2}日)/.test(rawText)) {
+    let curDate = "";
+    let inPending = false;
+    let merchBuf = [];
+    let pendingAmt = null;
+    const skipUi = /^(?:搜尋|全部|轉數快|結賬周期.*|銀行卡|轉賬|財富|保險|分期付款.*|\d{1,2}:\d{2}.*|5G.*|<|←)$/;
+    const dateHdrRe = /(202\d)年(\d{1,2})月(\d{1,2})日/;
+    const amtRe = /([+-])\s*([\d,]+\.\d{2})\s*(HKD|USD|JPY|EUR|GBP|AUD)\b/i;
+
+    const flushRow = (dStr, mParts, signAmt, isPend) => {
+      const desc = mParts.join(" ").replace(/\s+/g, " ").trim();
+      if (!dStr || !desc || !signAmt) return;
+      if (/PAYMENT\s*-\s*THANK\s*YOU/i.test(desc)) return;
+      if (signAmt.curr !== "HKD") return;
+      const amtVal = signAmt.sign === "-" ? signAmt.val : -signAmt.val;
+      out.push({
+        date: dStr,
+        merchant: desc,
+        amount: amtVal,
+        status: isPend ? "預授權 (Pending)" : "月結單已核對"
+      });
+    };
+
+    rawLines.forEach(rawLn => {
+      const ln = String(rawLn || "").replace(/\s+/g, " ").trim();
+      if (!ln || skipUi.test(ln)) return;
+      if (ln.startsWith("待處理")) { inPending = true; merchBuf = []; pendingAmt = null; return; }
+      if (ln === "交易紀錄") { inPending = false; merchBuf = []; pendingAmt = null; return; }
+      const dm = ln.match(dateHdrRe);
+      if (dm && !amtRe.test(ln)) {
+        const dIso = `${dm[1]}-${("0" + dm[2]).slice(-2)}-${("0" + dm[3]).slice(-2)}`;
+        if (inPending && pendingAmt && merchBuf.length) {
+          flushRow(dIso, merchBuf, pendingAmt, true);
+          merchBuf = []; pendingAmt = null;
+        } else {
+          if (curDate && pendingAmt && merchBuf.length) flushRow(curDate, merchBuf, pendingAmt, false);
+          curDate = dIso; merchBuf = []; pendingAmt = null;
+        }
+        return;
+      }
+      const am = ln.match(amtRe);
+      if (am) {
+        const currTok = am[3].toUpperCase();
+        if (currTok !== "HKD" && pendingAmt) return;
+        if (!inPending && curDate && pendingAmt && merchBuf.length) {
+          flushRow(curDate, merchBuf, pendingAmt, false);
+          merchBuf = [];
+        }
+        const leftMerch = ln.slice(0, am.index).trim();
+        if (leftMerch) merchBuf.push(leftMerch);
+        pendingAmt = { sign: am[1], val: parseFloat(am[2].replace(/,/g, "")), curr: currTok };
+      } else {
+        if (pendingAmt && !inPending && /^(?:APPLEPAY|SALES:|RETURN:|DCC FEE|PAYMENT)/i.test(ln)) {
+          if (curDate) flushRow(curDate, merchBuf, pendingAmt, false);
+          merchBuf = [ln]; pendingAmt = null;
+        } else {
+          merchBuf.push(ln);
+        }
+      }
+    });
+    if (!inPending && curDate && pendingAmt && merchBuf.length) flushRow(curDate, merchBuf, pendingAmt, false);
+  }
   return out;
 }
 
-function previewStatementReconcile() {
-  const txt = document.getElementById("stmtRawText").value;
-  const card = document.getElementById("stmtCardSel").value;
-  const rows = parseStatementTextLines(txt);
-  STATE.parsedStmtRows = rows;
-
+function computeReconcilePreviewJS(rows, card) {
   let dup = 0, settle = 0, fresh = 0;
   const used = {};
   rows.forEach(r => {
@@ -3092,15 +3301,24 @@ function previewStatementReconcile() {
     }
     if (!hit) fresh++;
   });
+  return { total: rows.length, fresh, duplicates: dup, settle_pending: settle };
+}
+
+function previewStatementReconcile() {
+  const txt = document.getElementById("stmtRawText").value;
+  const card = document.getElementById("stmtCardSel").value;
+  const rows = parseStatementTextLines(txt);
+  STATE.parsedStmtRows = rows;
+  const pv = computeReconcilePreviewJS(rows, card);
 
   document.getElementById("stmtPreviewBox").innerHTML = rows.length
     ? `<div style="background:#ECFDF5;border:1.5px solid #A7F3D0;padding:10px 12px;border-radius:12px;color:#065F46;">
-        ✨ 解析到 <b>${rows.length}</b> 筆月結單項目：<br>
-        • 🆕 <b>新增補漏（實體拍卡／退款）：${fresh} 筆</b><br>
-        • 🔧 <b>自動修正 Uber Pending 預授權實數：${settle} 筆</b><br>
-        • 🛡️ <b>自動跳過已存在嘅 Gmail 重複記錄：${dup} 筆</b>
+        ✨ 解析到 <b>${rows.length}</b> 筆簽賬項目：<br>
+        • 🆕 <b>新增補漏（實體拍卡／退款）：${pv.fresh} 筆</b><br>
+        • 🔧 <b>自動修正 Uber Pending 預授權實數：${pv.settle_pending} 筆</b><br>
+        • 🛡️ <b>自動跳過已存在嘅重複記錄：${pv.duplicates} 筆</b>
       </div>`
-    : `<div style="color:#E11D48;">未能識別行格式，請確認每行包含日期、商戶及金額（例如 <code>08 DEC 09 DEC SUSHIRO HK 342.00</code>）。</div>`;
+    : `<div style="color:#E11D48;">未能識別行格式，請確認包含日期、商戶及金額（支援中文 HSBC App 交易紀錄、英文月結單 <code>08 DEC 09 DEC SUSHIRO HK 342.00</code> 或 CSV）。</div>`;
   document.getElementById("btnCommitStmt").disabled = (rows.length === 0);
 }
 
@@ -3122,35 +3340,58 @@ function commitStatementReconcile() {
       showToast(`🪄 對數完成！補入 ${res.added} 筆、修正 ${res.settledPending} 筆預授權！`);
     });
   } else {
-    let added = 0;
+    let added = 0, settled = 0;
+    const used = {};
+    const cardCfg = STATE.cards.find(c => String(c.last4) === String(card)) || STATE.cards[0];
     STATE.parsedStmtRows.forEach(r => {
+      const rT = new Date(r.date + "T12:00:00").getTime();
+      for (const ex of STATE.transactions) {
+        if (used[ex.id] || String(ex.card_last4) !== String(card)) continue;
+        const dDiff = Math.abs(rT - new Date(ex.date + "T12:00:00").getTime()) / 86400000;
+        if (dDiff <= 2.5 && Math.abs(Number(ex.amount_hkd) - r.amount) <= 0.6) {
+          used[ex.id] = true; return;
+        }
+        if (dDiff <= 2.0 && String(ex.status).includes("Pending") && /UBER|UBR /i.test(ex.raw_merchant) && /UBER|UBR /i.test(r.merchant)) {
+          used[ex.id] = true; settled++;
+          ex.amount = r.amount; ex.amount_hkd = r.amount; ex.status = "已對數結算";
+          const rw = calcRewardsJS(ex.raw_merchant, r.amount, ex.category, ex.channel, "HKD", cardCfg);
+          ex.rc_earned = rw.rc; ex.miles_earned = rw.miles; ex.reward_note = rw.note;
+          return;
+        }
+      }
+      const parsed = cleanAndCategorizeJS(r.merchant, "", r.amount < 0 ? "商戶退款 (Refund)" : "");
+      const rw = calcRewardsJS(r.merchant, r.amount, parsed.category, parsed.channel, "HKD", cardCfg);
       STATE.transactions.unshift({
-        id: "st_" + Math.random().toString(36).slice(2, 9),
+        id: "st_" + Date.now().toString(36) + "_" + Math.random().toString(36).slice(2, 7),
         timestamp_hkt: r.date + " 12:00:00",
         date: r.date,
         month: r.date.slice(0, 7),
+        stmt_cycle: computeStmtCycleJS(r.date, getCardCutoffDay(card)),
         bank: "HSBC",
         card_last4: card,
-        clean_merchant: r.merchant,
+        clean_merchant: parsed.clean,
         raw_merchant: r.merchant,
-        channel: r.amount < 0 ? "商戶退款 (Refund)" : "實體拍卡 / 月結單補漏",
+        channel: parsed.channel,
         currency: "HKD",
         amount: r.amount,
         amount_hkd: r.amount,
-        category: r.amount < 0 ? "shopping" : "dining",
-        is_subscription: false,
-        status: r.amount < 0 ? "已退款" : "月結單已核對",
-        rc_earned: r.amount > 0 ? Math.round(r.amount * 0.01 * 100) / 100 : 0,
-        miles_earned: r.amount > 0 ? Math.round(r.amount * 0.2) : 0,
-        source: "📄 月結單補漏對數",
+        category: parsed.category,
+        is_subscription: parsed.isSub,
+        status: r.status || (r.amount < 0 ? "已退款" : "月結單已核對"),
+        rc_earned: rw.rc,
+        miles_earned: rw.miles,
+        reward_note: rw.note,
+        source: "📱 HSBC 截圖／對數補漏",
         note: ""
       });
       added++;
     });
+    STATE.transactions.sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+    persistStandaloneState();
     closeModal("stmtModal");
     setPenguinCostume(7);
     renderAll();
-    showToast(`🪄 預覽對數完成：成功模擬匯入 ${added} 筆月結單記錄！`);
+    showToast(`🪄 對數完成：成功補入 ${added} 筆新紀錄（修正 ${settled} 筆預授權）！`);
   }
 }
 
@@ -3228,8 +3469,13 @@ function saveAllSettings() {
     monthly_target_hkd: c.monthly_target_hkd || 8000
   }));
   STATE.cards = newCards;
+  const cardsMap = {};
+  newCards.forEach(c => { cardsMap[String(c.last4)] = c; });
   STATE.transactions.forEach(t => {
+    const cCfg = cardsMap[String(t.card_last4)] || newCards[0];
     t.stmt_cycle = computeStmtCycleJS(t.date, getCardCutoffDay(t.card_last4));
+    const rw = calcRewardsJS(t.raw_merchant, Number(t.amount_hkd || 0), t.category, t.channel, t.currency, cCfg);
+    t.rc_earned = rw.rc; t.miles_earned = rw.miles; t.reward_note = rw.note;
   });
 
   if (isAppsScript) {
@@ -3245,6 +3491,7 @@ function saveAllSettings() {
       showToast("💾 已儲存並同步至你嘅 Google Sheet！");
     });
   } else {
+    persistStandaloneState();
     populateCardDropdowns();
     renderAll();
     closeModal("settingsModal");
@@ -3269,18 +3516,20 @@ function exportCSV() {
   a.click();
 }
 
-/* ---- Smart Receipt vs Bank Screenshot OCR Engine (Apple Vision Backend + Tesseract.js Browser Fallback) ---- */
+/* ---- Smart Receipt vs Multi-Screenshot Bank Statement OCR Engine ---- */
 function handleOcrFileSelect(ev) {
-  const file = ev.target.files && ev.target.files[0];
-  if (file) processOcrImageFile(file);
+  const files = Array.from((ev.target && ev.target.files) || []);
+  if (files.length === 1) processOcrImageFile(files[0]);
+  else if (files.length > 1) processOcrImageBatch(files);
   ev.target.value = "";
 }
 
 function handleOcrDrop(ev) {
   ev.preventDefault();
   document.getElementById("ocrDropzone").classList.remove("drag");
-  const file = ev.dataTransfer && ev.dataTransfer.files && ev.dataTransfer.files[0];
-  if (file) processOcrImageFile(file);
+  const files = Array.from((ev.dataTransfer && ev.dataTransfer.files) || []);
+  if (files.length === 1) processOcrImageFile(files[0]);
+  else if (files.length > 1) processOcrImageBatch(files);
 }
 
 function compressImageToDataUrl(file, maxDim) {
@@ -3312,18 +3561,19 @@ function classifyOcrLinesLocally(lines) {
     return { doc_type: "not_receipt", is_receipt: false, confidence_label: "未能讀取文字", reason: "相片入面未偵測到清晰文字，請拍近少少～", raw_text: "" };
   }
   const stmtRows = parseStatementTextLines(fullTxt);
-  const cardMatch = fullTxt.match(/(?:Card ending in|Ending with|尾號)\s*(\d{4})/i);
-  const stmtCard = (cardMatch && (cardMatch[1] === "0001" || cardMatch[1] === "0002")) ? cardMatch[1] : (/\b0002\b/.test(fullTxt) ? "0002" : "0001");
-  const hasBankHdr = /Transaction date|Amount out|Card ending in|eStatement|月結單/i.test(fullTxt);
+  const cardMatch = fullTxt.match(/(?:Card ending in|Ending with|尾號|結尾數字)\s*(\d{4})/i);
+  const stmtCard = (cardMatch && (cardMatch[1] === "0001" || cardMatch[1] === "0002")) ? cardMatch[1] : (/\b0002\b/.test(fullTxt) ? "0002" : (STATE.selectedCard !== "ALL" ? STATE.selectedCard : "0001"));
+  const hasBankHdr = /Transaction date|Amount out|Card ending in|eStatement|月結單|交易紀錄|結賬周期|待處理/i.test(fullTxt);
   if (stmtRows.length >= 2 || (stmtRows.length === 1 && hasBankHdr)) {
+    const pv = computeReconcilePreviewJS(stmtRows, stmtCard);
     return {
       doc_type: "bank_statement",
       is_receipt: false,
       confidence_label: `🏦 銀行簽賬截圖／月結單（共 ${stmtRows.length} 筆）`,
-      reason: `自動分辨結果：呢張係銀行簽賬列表截圖（尾號 ${stmtCard}），並非單張商店收據；已抽齊 ${stmtRows.length} 筆紀錄可直接對數補漏！`,
+      reason: `自動分辨結果：呢張係 HSBC 簽賬列表截圖，並非單張商店收據；已抽齊 ${stmtRows.length} 筆紀錄可直接揀卡對數補漏！`,
       card_last4: stmtCard,
       statement_rows: stmtRows,
-      reconcile_preview: { total: stmtRows.length, fresh: stmtRows.length, duplicates: 0, settle_pending: 0 },
+      reconcile_preview: pv,
       raw_text: fullTxt
     };
   }
@@ -3434,6 +3684,23 @@ async function runBrowserTesseractFallback(dataUrl) {
   return res;
 }
 
+async function runSingleImageOcr(file) {
+  const dataUrl = await compressImageToDataUrl(file, 1800);
+  document.getElementById("ocrThumbImg").src = dataUrl;
+  let analysis = null;
+  if (isRemoteApi) {
+    try {
+      analysis = await apiCall("/api/ocr", { image_base64: dataUrl });
+    } catch (e) {
+      if (String(e.message) === "WRONG_PIN") throw e;
+    }
+  }
+  if (!analysis || !analysis.ok) {
+    analysis = await runBrowserTesseractFallback(dataUrl);
+  }
+  return analysis;
+}
+
 async function processOcrImageFile(file) {
   const wrap = document.getElementById("ocrPreviewWrap");
   const box = document.getElementById("ocrResultContainer");
@@ -3442,19 +3709,7 @@ async function processOcrImageFile(file) {
   document.getElementById("ocrStatusText").textContent = "🪄 魔法算盤企鵝讀緊張相，分辨緊係咪單據...";
   document.getElementById("ocrEngineTag").textContent = "正在壓縮並執行中英日 OCR 文字辨識...";
   try {
-    const dataUrl = await compressImageToDataUrl(file, 1800);
-    document.getElementById("ocrThumbImg").src = dataUrl;
-    let analysis = null;
-    if (isRemoteApi) {
-      try {
-        analysis = await apiCall("/api/ocr", { image_base64: dataUrl });
-      } catch (e) {
-        if (String(e.message) === "WRONG_PIN") return;
-      }
-    }
-    if (!analysis || !analysis.ok) {
-      analysis = await runBrowserTesseractFallback(dataUrl);
-    }
+    const analysis = await runSingleImageOcr(file);
     STATE.lastOcrAnalysis = analysis;
     document.getElementById("ocrStatusText").textContent = analysis.confidence_label || "辨識完成";
     document.getElementById("ocrEngineTag").textContent = "引擎：" + (analysis.engine || "智能單據 OCR");
@@ -3462,9 +3717,91 @@ async function processOcrImageFile(file) {
     playKoupenApng("magic_hanamaru", false);
     playKoupenVoice("omajinai", false);
   } catch (err) {
+    if (String(err && err.message) === "WRONG_PIN") return;
     document.getElementById("ocrStatusText").textContent = "⚠️ 圖片讀取失敗";
     document.getElementById("ocrEngineTag").textContent = String(err);
   }
+}
+
+function deduplicateBatchStmtRows(perImageRowsList) {
+  const merged = [];
+  let prevImgSigs = new Set();
+  perImageRowsList.forEach(imgRows => {
+    const curImgSigs = new Set();
+    const seenCountsCur = {};
+    imgRows.forEach(r => {
+      const normM = String(r.merchant || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 18);
+      const baseKey = `${r.date}|${Number(r.amount).toFixed(2)}|${normM}|${r.status || ""}`;
+      seenCountsCur[baseKey] = (seenCountsCur[baseKey] || 0) + 1;
+      const occKey = `${baseKey}#${seenCountsCur[baseKey]}`;
+      curImgSigs.add(occKey);
+      if (!prevImgSigs.has(occKey)) {
+        merged.push(r);
+      }
+    });
+    prevImgSigs = curImgSigs;
+  });
+  return merged;
+}
+
+async function processOcrImageBatch(files) {
+  const wrap = document.getElementById("ocrPreviewWrap");
+  const box = document.getElementById("ocrResultContainer");
+  wrap.style.display = "flex";
+  box.innerHTML = "";
+  const perImageRows = [];
+  let detectedCard = STATE.selectedCard !== "ALL" ? STATE.selectedCard : "0001";
+  let lastEngine = "智能批次截圖 OCR";
+
+  try {
+    for (let i = 0; i < files.length; i++) {
+      document.getElementById("ocrStatusText").textContent = `🪄 正在批次辨識第 ${i + 1} / ${files.length} 張截圖...`;
+      document.getElementById("ocrEngineTag").textContent = `檔案：${files[i].name}（自動跨截圖滑動去重中）`;
+      const res = await runSingleImageOcr(files[i]);
+      lastEngine = res.engine || lastEngine;
+      if (res.card_last4) detectedCard = res.card_last4;
+      if (res.doc_type === "bank_statement" && Array.isArray(res.statement_rows)) {
+        perImageRows.push(res.statement_rows);
+      } else if (res.doc_type === "receipt" && res.extracted) {
+        perImageRows.push([{ date: res.extracted.date, merchant: res.extracted.merchant, amount: res.extracted.amount_hkd }]);
+      }
+    }
+    const dedupRows = deduplicateBatchStmtRows(perImageRows);
+    const pv = computeReconcilePreviewJS(dedupRows, detectedCard);
+    const batchAnalysis = {
+      ok: true,
+      doc_type: dedupRows.length ? "bank_statement" : "not_receipt",
+      is_receipt: false,
+      engine: `${lastEngine} · 批次 ${files.length} 張`,
+      confidence_label: dedupRows.length
+        ? `🏦 已合併 ${files.length} 張截圖（跨圖去重後共 ${dedupRows.length} 筆簽賬）`
+        : `⚠️ ${files.length} 張圖片均未偵測到銀行簽賬列`,
+      reason: dedupRows.length
+        ? `已自動過濾相鄰截圖重疊行及「PAYMENT - THANK YOU」還款紀錄，請確認下方目標 Visa 卡後一鍵入帳！`
+        : `未能從所選圖片讀出交易紀錄，請確認截圖清晰顯示日期及 HKD 金額。`,
+      card_last4: detectedCard,
+      statement_rows: dedupRows,
+      reconcile_preview: pv,
+      raw_text: ""
+    };
+    STATE.lastOcrAnalysis = batchAnalysis;
+    document.getElementById("ocrStatusText").textContent = batchAnalysis.confidence_label;
+    document.getElementById("ocrEngineTag").textContent = "引擎：" + batchAnalysis.engine;
+    renderOcrVerdictUI(batchAnalysis);
+    playKoupenApng("magic_hanamaru", false);
+    playKoupenVoice("omajinai", false);
+  } catch (err) {
+    if (String(err && err.message) === "WRONG_PIN") return;
+    document.getElementById("ocrStatusText").textContent = "⚠️ 批次辨識中斷";
+    document.getElementById("ocrEngineTag").textContent = String(err);
+  }
+}
+
+function onOcrStmtCardChange(newCard) {
+  if (!STATE.lastOcrAnalysis || !STATE.lastOcrAnalysis.statement_rows) return;
+  STATE.lastOcrAnalysis.card_last4 = newCard;
+  STATE.lastOcrAnalysis.reconcile_preview = computeReconcilePreviewJS(STATE.lastOcrAnalysis.statement_rows, newCard);
+  renderOcrVerdictUI(STATE.lastOcrAnalysis);
 }
 
 function renderOcrVerdictUI(res) {
@@ -3500,11 +3837,12 @@ function renderOcrVerdictUI(res) {
           <div class="field"><label>消費分類</label><select id="ocrCat" class="sel">${catOpts}</select></div>
           <div class="field"><label>備註</label><input type="text" id="ocrNote" class="inp" value="📸 單據 OCR 自動辨識"></div>
         </div>
-        <button class="btn btn-primary" style="width:100%;justify-content:center;padding:11px;" onclick="commitOcrReceipt()">💮 確認單據入帳並同步 Google Sheet</button>
+        <button class="btn btn-primary" style="width:100%;justify-content:center;padding:11px;" onclick="commitOcrReceipt()">💮 確認單據入帳並同步</button>
       </div>`;
   } else if (res.doc_type === "bank_statement") {
     const pv = res.reconcile_preview || {};
-    const sampleHtml = (res.statement_rows || []).slice(0, 6).map(r =>
+    const cardOpts = STATE.cards.map(c => `<option value="${c.last4}" ${String(c.last4) === String(res.card_last4) ? 'selected' : ''}>💳 ${c.nickname} (尾號 ${c.last4})</option>`).join("");
+    const sampleHtml = (res.statement_rows || []).slice(0, 8).map(r =>
       `<div style="display:flex;justify-content:space-between;border-bottom:1px dashed #BAE6FD;padding:3px 0;font-size:12px;">
         <span><b>${r.date}</b> · ${escapeHtml(r.merchant)}</span><b>HK$${Number(r.amount).toFixed(2)}</b>
       </div>`
@@ -3513,13 +3851,18 @@ function renderOcrVerdictUI(res) {
       <div class="ocr-verdict bank_statement">
         <div style="font-weight:900;font-size:15px;color:#0369A1;">${escapeHtml(res.confidence_label)}</div>
         <div style="font-size:12.5px;color:#075985;margin:4px 0 8px;">${escapeHtml(res.reason)}</div>
+        <div class="field" style="margin-bottom:8px;">
+          <label style="font-size:12px;font-weight:800;color:#0369A1;">呢批截圖屬於邊張 HSBC Visa 卡？</label>
+          <select id="ocrBatchCardSel" class="sel" onchange="onOcrStmtCardChange(this.value)">${cardOpts}</select>
+        </div>
         <div style="background:#FFFFFF;border-radius:12px;padding:8px 11px;margin-bottom:10px;">
           <div style="font-size:12px;font-weight:800;color:#0284C7;margin-bottom:4px;">
             🆕 新增補漏：<b>${pv.fresh || 0} 筆</b> ｜ 🔧 修正預授權：<b>${pv.settle_pending || 0} 筆</b> ｜ 🛡️ 自動跳過重複：<b>${pv.duplicates || 0} 筆</b>
           </div>
           ${sampleHtml}
+          ${(res.statement_rows || []).length > 8 ? `<div style="font-size:11.5px;color:var(--muted);padding-top:4px;">... 另有 ${(res.statement_rows || []).length - 8} 筆已就緒</div>` : ""}
         </div>
-        <button class="btn btn-primary" style="width:100%;justify-content:center;padding:11px;" onclick="commitOcrBankStatement()">🪄 一鍵將新紀錄自動對數補漏入帳</button>
+        <button class="btn btn-primary" style="width:100%;justify-content:center;padding:11px;" onclick="commitOcrBankStatement()">🪄 一鍵將 ${pv.fresh || 0} 筆新紀錄自動對數補漏入帳</button>
       </div>`;
   } else {
     box.innerHTML = `
@@ -3550,8 +3893,10 @@ function commitOcrReceipt() {
 function commitOcrBankStatement() {
   const res = STATE.lastOcrAnalysis;
   if (!res || !res.statement_rows || !res.statement_rows.length) return;
+  const chosenCardEl = document.getElementById("ocrBatchCardSel");
+  const chosenCard = (chosenCardEl && chosenCardEl.value) || res.card_last4 || "0001";
   STATE.parsedStmtRows = res.statement_rows;
-  document.getElementById("stmtCardSel").value = res.card_last4 || "0001";
+  document.getElementById("stmtCardSel").value = chosenCard;
   closeModal("ocrModal");
   commitStatementReconcile();
 }
