@@ -23,9 +23,9 @@
   ],
   "race_budgets": {
     "5": 30,
-    "6": 20,
+    "6": 30,
     "7": 20,
-    "8": 30
+    "8": 20
   },
   "exotic_strategy": {
     "qpl": {
@@ -66,9 +66,9 @@
       ],
       "combo": "2 鄉村威龍＋8 路路勁",
       "stake": 10,
-      "mkt_odds": 8.1,
-      "fair_odds": 9.9,
-      "ev_pct": -18.2,
+      "mkt_odds": 7.9,
+      "fair_odds": 10.1,
+      "ev_pct": -21.7,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -82,8 +82,8 @@
       "combo": "2 鄉村威龍＋8 路路勁",
       "stake": 20,
       "mkt_odds": 3.5,
-      "fair_odds": 4.1,
-      "ev_pct": -14.3,
+      "fair_odds": 4.2,
+      "ev_pct": -15.7,
       "reason": "早盤預覽位置Q保險"
     },
     {
@@ -96,9 +96,9 @@
       ],
       "combo": "2 靖哥哥＋8 領袖勁力",
       "stake": 10,
-      "mkt_odds": 6.0,
-      "fair_odds": 8.7,
-      "ev_pct": -31.1,
+      "mkt_odds": 6.3,
+      "fair_odds": 8.2,
+      "ev_pct": -23.0,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -110,10 +110,10 @@
         "8 領袖勁力"
       ],
       "combo": "2 靖哥哥＋8 領袖勁力",
-      "stake": 10,
-      "mkt_odds": 2.0,
-      "fair_odds": 3.8,
-      "ev_pct": -47.1,
+      "stake": 20,
+      "mkt_odds": 2.1,
+      "fair_odds": 3.6,
+      "ev_pct": -41.6,
       "reason": "早盤預覽位置Q保險"
     },
     {
@@ -127,8 +127,8 @@
       "combo": "7 金錢遊戲＋3 風將",
       "stake": 10,
       "mkt_odds": 4.2,
-      "fair_odds": 5.6,
-      "ev_pct": -25.1,
+      "fair_odds": 5.4,
+      "ev_pct": -22.4,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -142,8 +142,8 @@
       "combo": "7 金錢遊戲＋3 風將",
       "stake": 10,
       "mkt_odds": 1.9,
-      "fair_odds": 2.6,
-      "ev_pct": -27.0,
+      "fair_odds": 2.5,
+      "ev_pct": -24.8,
       "reason": "早盤預覽位置Q保險"
     },
     {
@@ -156,9 +156,9 @@
       ],
       "combo": "5 何方來聲＋1 俏眼光",
       "stake": 10,
-      "mkt_odds": 8.0,
-      "fair_odds": 9.2,
-      "ev_pct": -12.7,
+      "mkt_odds": 8.3,
+      "fair_odds": 9.4,
+      "ev_pct": -11.8,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -170,18 +170,18 @@
         "1 俏眼光"
       ],
       "combo": "5 何方來聲＋1 俏眼光",
-      "stake": 20,
-      "mkt_odds": 3.7,
-      "fair_odds": 3.9,
-      "ev_pct": -5.5,
+      "stake": 10,
+      "mkt_odds": 3.8,
+      "fair_odds": 4.0,
+      "ev_pct": -5.0,
       "reason": "早盤預覽位置Q保險"
     }
   ],
   "counter_logs": [],
   "v9_comparison_races": [
-    8,
     6,
     2,
-    7
+    7,
+    1
   ]
 }
