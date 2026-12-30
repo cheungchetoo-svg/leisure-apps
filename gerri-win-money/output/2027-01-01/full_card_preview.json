@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:55:58+08:00",
+  "generated_at": "2026-12-31T02:23:54+08:00",
   "algo": "gerri_win_money_v10.2",
   "meeting": {
     "racedate": "2027-01-01",
@@ -12,13 +12,13 @@
     "going_summary": "好地",
     "weather": {
       "source": "HKO rhrread Open Data API",
-      "fetched_at": "2026-12-31T01:55:57+08:00",
+      "fetched_at": "2026-12-31T02:23:53+08:00",
       "venue_temp_c": 19,
       "hko_temp_c": 20,
-      "rh_pct": 90,
+      "rh_pct": 89,
       "rain_mm": 0.0,
       "impact": "humid",
-      "summary": "沙田 19°C ／ RH 90% ／ 沙田雨量 0.0mm"
+      "summary": "沙田 19°C ／ RH 89% ／ 沙田雨量 0.0mm"
     },
     "races": [
       {
