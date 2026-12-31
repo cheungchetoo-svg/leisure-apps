@@ -10,21 +10,21 @@
   "unspent_saved": 0,
   "stake_races": [
     3,
-    5,
+    4,
     9,
     10
   ],
   "watch_races": [
     1,
     2,
-    4,
+    5,
     6,
     7,
     8
   ],
   "race_budgets": {
     "3": 30,
-    "5": 20,
+    "4": 20,
     "9": 30,
     "10": 20
   },
@@ -33,13 +33,13 @@
       "play_today": true,
       "races": [
         3,
-        5,
+        4,
         9,
         10
       ],
       "total_stake": 60,
       "verdict": "✅ 今日主力出擊 位置Q",
-      "summary": "鎖定 R3/R5/R9/R10（共 HK$60）— 低磨損三甲回血核心底盤"
+      "summary": "鎖定 R3/R4/R9/R10（共 HK$60）— 低磨損三甲回血核心底盤"
     },
     "tce": {
       "play_today": false,
@@ -68,8 +68,8 @@
       "combo": "1 包裝戰仕＋3 超輕鬆",
       "stake": 10,
       "mkt_odds": 4.4,
-      "fair_odds": 5.2,
-      "ev_pct": -15.7,
+      "fair_odds": 5.1,
+      "ev_pct": -13.3,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -82,39 +82,39 @@
       ],
       "combo": "1 包裝戰仕＋3 超輕鬆",
       "stake": 20,
-      "mkt_odds": 2.1,
-      "fair_odds": 2.4,
-      "ev_pct": -10.9,
+      "mkt_odds": 2.0,
+      "fair_odds": 2.3,
+      "ev_pct": -13.3,
       "reason": "早盤預覽位置Q保險"
     },
     {
-      "race_no": 5,
-      "post_time": "14:30",
+      "race_no": 4,
+      "post_time": "14:00",
       "bet_type": "連贏",
       "horses": [
-        "2 極速神影",
-        "14 佳佳友"
+        "4 喜豐年",
+        "3 澄心知遇"
       ],
-      "combo": "2 極速神影＋14 佳佳友",
+      "combo": "4 喜豐年＋3 澄心知遇",
       "stake": 10,
       "mkt_odds": 17.0,
-      "fair_odds": 13.9,
-      "ev_pct": 22.0,
+      "fair_odds": 18.5,
+      "ev_pct": -8.3,
       "reason": "早盤預覽連贏主軸"
     },
     {
-      "race_no": 5,
-      "post_time": "14:30",
+      "race_no": 4,
+      "post_time": "14:00",
       "bet_type": "位置Q",
       "horses": [
-        "2 極速神影",
-        "14 佳佳友"
+        "4 喜豐年",
+        "3 澄心知遇"
       ],
-      "combo": "2 極速神影＋14 佳佳友",
+      "combo": "4 喜豐年＋3 澄心知遇",
       "stake": 10,
-      "mkt_odds": 6.4,
-      "fair_odds": 5.4,
-      "ev_pct": 18.4,
+      "mkt_odds": 6.8,
+      "fair_odds": 7.0,
+      "ev_pct": -2.9,
       "reason": "早盤預覽位置Q保險"
     },
     {
@@ -127,9 +127,9 @@
       ],
       "combo": "1 伯樂之星＋2 超和平",
       "stake": 10,
-      "mkt_odds": 5.5,
-      "fair_odds": 10.8,
-      "ev_pct": -49.1,
+      "mkt_odds": 5.6,
+      "fair_odds": 10.5,
+      "ev_pct": -46.7,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -143,8 +143,8 @@
       "combo": "1 伯樂之星＋2 超和平",
       "stake": 20,
       "mkt_odds": 2.8,
-      "fair_odds": 4.4,
-      "ev_pct": -37.1,
+      "fair_odds": 4.3,
+      "ev_pct": -35.5,
       "reason": "早盤預覽位置Q保險"
     },
     {
@@ -158,8 +158,8 @@
       "combo": "2 泰力＋1 綠至尊",
       "stake": 10,
       "mkt_odds": 10.0,
-      "fair_odds": 11.4,
-      "ev_pct": -12.4,
+      "fair_odds": 11.1,
+      "ev_pct": -10.2,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -174,7 +174,7 @@
       "stake": 10,
       "mkt_odds": 4.7,
       "fair_odds": 4.5,
-      "ev_pct": 3.5,
+      "ev_pct": 5.6,
       "reason": "早盤預覽位置Q保險"
     }
   ],
