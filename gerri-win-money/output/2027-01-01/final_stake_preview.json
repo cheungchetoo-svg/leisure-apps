@@ -68,8 +68,8 @@
       "combo": "1 包裝戰仕＋3 超輕鬆",
       "stake": 10,
       "mkt_odds": 4.5,
-      "fair_odds": 5.0,
-      "ev_pct": -10.7,
+      "fair_odds": 5.1,
+      "ev_pct": -12.2,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -84,7 +84,7 @@
       "stake": 20,
       "mkt_odds": 2.2,
       "fair_odds": 2.3,
-      "ev_pct": -4.3,
+      "ev_pct": -5.5,
       "reason": "早盤預覽位置Q保險"
     },
     {
@@ -97,9 +97,9 @@
       ],
       "combo": "2 極速神影＋14 佳佳友",
       "stake": 10,
-      "mkt_odds": 16.0,
-      "fair_odds": 13.9,
-      "ev_pct": 15.5,
+      "mkt_odds": 17.0,
+      "fair_odds": 14.0,
+      "ev_pct": 21.9,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -112,9 +112,9 @@
       ],
       "combo": "2 極速神影＋14 佳佳友",
       "stake": 10,
-      "mkt_odds": 6.2,
+      "mkt_odds": 6.3,
       "fair_odds": 5.4,
-      "ev_pct": 15.0,
+      "ev_pct": 16.3,
       "reason": "早盤預覽位置Q保險"
     },
     {
@@ -128,8 +128,8 @@
       "combo": "1 伯樂之星＋2 超和平",
       "stake": 10,
       "mkt_odds": 5.4,
-      "fair_odds": 10.6,
-      "ev_pct": -48.9,
+      "fair_odds": 10.9,
+      "ev_pct": -50.4,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -142,9 +142,9 @@
       ],
       "combo": "1 伯樂之星＋2 超和平",
       "stake": 20,
-      "mkt_odds": 2.7,
-      "fair_odds": 4.4,
-      "ev_pct": -38.2,
+      "mkt_odds": 2.8,
+      "fair_odds": 4.5,
+      "ev_pct": -37.5,
       "reason": "早盤預覽位置Q保險"
     },
     {
@@ -158,8 +158,8 @@
       "combo": "2 泰力＋1 綠至尊",
       "stake": 10,
       "mkt_odds": 10.0,
-      "fair_odds": 11.0,
-      "ev_pct": -8.9,
+      "fair_odds": 11.5,
+      "ev_pct": -12.9,
       "reason": "早盤預覽連贏主軸"
     },
     {
@@ -172,9 +172,9 @@
       ],
       "combo": "2 泰力＋1 綠至尊",
       "stake": 10,
-      "mkt_odds": 4.6,
-      "fair_odds": 4.4,
-      "ev_pct": 4.9,
+      "mkt_odds": 4.7,
+      "fair_odds": 4.6,
+      "ev_pct": 3.2,
       "reason": "早盤預覽位置Q保險"
     }
   ],
