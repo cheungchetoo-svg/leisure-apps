@@ -4,7 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 <title>Spending record</title>
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="./apple-touch-icon.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Spending record">
 <style>
   :root {
     --bg: #FFFBF4;
@@ -684,7 +687,7 @@
       </div>
       <div class="bar-chart" id="monthlyBarChart"></div>
       <div style="margin-top:14px;">
-        <div style="font-size:12.5px;font-weight:800;color:var(--muted);margin-bottom:6px;">🍓 活躍固定訂閱＆娛樂項目：</div>
+        <div style="font-size:12.5px;font-weight:800;color:var(--muted);margin-bottom:6px;">🍓 活躍固定月費訂閱項目：</div>
         <div class="sub-strip" id="subChipsStrip"></div>
       </div>
     </div>
@@ -2082,7 +2085,7 @@ function extractVaultKeyToken(rawInput) {
   return s.replace(/^k=/i, "").trim();
 }
 
-(function consumeUrlVaultKeyImmediately() {
+function consumeUrlVaultKey() {
   try {
     const hashStr = window.location.hash || "";
     const searchStr = window.location.search || "";
@@ -2093,9 +2096,18 @@ function extractVaultKeyToken(rawInput) {
       const cleanHash = hashStr.replace(/([#&])k=[A-Za-z0-9_-]{32,64}/, "").replace(/^#&/, "#").replace(/^#$/, "");
       const cleanSearch = searchStr.replace(/([?&])k=[A-Za-z0-9_-]{32,64}/, "").replace(/^\?&/, "?").replace(/^\?$/, "");
       window.history.replaceState(null, "", window.location.pathname + cleanSearch + cleanHash);
+      return VAULT_KEY;
     }
   } catch (e) {}
-})();
+  return "";
+}
+consumeUrlVaultKey();
+window.addEventListener("hashchange", () => {
+  const newKey = consumeUrlVaultKey();
+  if (newKey && isStaticVaultMode && CACHED_ENC_VAULT) {
+    tryUnlockStaticVault(newKey, true);
+  }
+});
 
 function b64ToBytes(b64Str) {
   let s = String(b64Str || "").trim().replace(/-/g, "+").replace(/_/g, "/");
@@ -3022,7 +3034,7 @@ function renderAll() {
     const rangeTag = (!isAllM && isStmtMode) ? ` (${formatStmtCycleRange(cardCycleKey, cut)})` : "";
     const statusNote = isCurrentM ? (leftDays === 0 ? "今日截數" : `剩 ${leftDays} 日截`) : (isAllM ? `全部期數` : `已截數舊帳`);
     return `<div class="visa-mini-row ${sel ? 'selected' : ''}" onclick="toggleCardFilter('${c.last4}')">
-      <div class="visa-mini-top"><span><span class="visa-badge">VISA ${escapeHtml(c.last4)}</span><b>${escapeHtml(c.nickname.replace('HSBC ', '').replace(' Visa', ''))}</b></span><b style="color:#2E2529;">${fmtHKD(cSpend)}</b></div>
+      <div class="visa-mini-top"><span><span class="visa-badge">VISA ${escapeHtml(c.last4)}</span><b>${escapeHtml(c.nickname.replace(/^HSBC\s+/i, '').replace(/^Visa\s+/i, ''))}</b></span><b style="color:#2E2529;">${fmtHKD(cSpend)}</b></div>
       <div class="visa-mini-top" style="font-size:11px;color:var(--muted);"><span>每月 <b>${cut} 號</b>截${rangeTag} · ${statusNote}</span><span style="color:#0284C7;font-weight:800;">+${cMiles.toLocaleString()} 里</span></div>
       ${Math.abs(cBilled - cSpend) > 0.5 ? `<div style="font-size:10.5px;color:#64748B;">結單應繳（含八達通/PayMe）：${fmtHKD2(cBilled)}</div>` : ""}
     </div>`;
