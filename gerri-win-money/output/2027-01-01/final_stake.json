@@ -1,0 +1,170 @@
+{
+  "algo": "gerri_win_money_v10.2",
+  "mode": "final",
+  "dynamic_cap": true,
+  "max_budget": 500,
+  "remaining_only": true,
+  "completed_races": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "budget": 500,
+  "stakes_total": 270,
+  "unspent_saved": 230,
+  "stake_races": [
+    9,
+    10
+  ],
+  "watch_races": [
+    8
+  ],
+  "race_budgets": {
+    "9": 120,
+    "10": 150
+  },
+  "exotic_strategy": {
+    "qpl": {
+      "play_today": true,
+      "races": [
+        9,
+        10
+      ],
+      "total_stake": 80,
+      "verdict": "✅ 今日主力出擊 位置Q",
+      "summary": "鎖定 R9/R10（共 HK$80）— 低磨損三甲回血核心底盤"
+    },
+    "tce": {
+      "play_today": false,
+      "races": [],
+      "total_stake": 0,
+      "verdict": "⛔ 無多寶跳過 三重彩（免 25% 抽水）",
+      "summary": "雙季回測鐵律：無三重彩多寶時保留 100% 彈藥於連贏／位置Q"
+    },
+    "qtt_ff": {
+      "play_today": false,
+      "races": [],
+      "total_stake": 0,
+      "verdict": "⛔ 無多寶跳過 四重彩（免 25% 抽水）",
+      "summary": "雙季回測鐵律：無四重彩／四連環多寶時嚴禁落注（避開 25% 高抽水陷阱）"
+    }
+  },
+  "stakes": [
+    {
+      "race_no": 9,
+      "post_time": "16:40",
+      "bet_type": "連贏",
+      "horses": [
+        "1 伯樂之星",
+        "2 超和平"
+      ],
+      "combo": "1 伯樂之星＋2 超和平",
+      "stake": 50,
+      "mkt_odds": 6.6,
+      "fair_odds": 8.6,
+      "ev_pct": -23.3,
+      "reason": "clear 低磨損連贏主軸 (gap 10.7pp)"
+    },
+    {
+      "race_no": 9,
+      "post_time": "16:40",
+      "bet_type": "位置Q",
+      "horses": [
+        "1 伯樂之星",
+        "2 超和平"
+      ],
+      "combo": "1 伯樂之星＋2 超和平",
+      "stake": 50,
+      "mkt_odds": 3.1,
+      "fair_odds": 3.7,
+      "ev_pct": -15.3,
+      "reason": "clear 位置Q高命中鎖利"
+    },
+    {
+      "race_no": 9,
+      "post_time": "16:40",
+      "bet_type": "位置",
+      "horses": [
+        "1 伯樂之星"
+      ],
+      "combo": "1 伯樂之星",
+      "stake": 20,
+      "mkt_odds": 1.6,
+      "fair_odds": 1.56,
+      "ev_pct": 2.6,
+      "reason": "正溢價單位置 (EV>=+2%)"
+    },
+    {
+      "race_no": 10,
+      "post_time": "17:15",
+      "bet_type": "獨贏",
+      "horses": [
+        "2 泰力"
+      ],
+      "combo": "2 泰力",
+      "stake": 20,
+      "mkt_odds": 4.3,
+      "fair_odds": 3.66,
+      "ev_pct": 17.4,
+      "reason": "強結構/正溢價首選 (27.31%)"
+    },
+    {
+      "race_no": 10,
+      "post_time": "17:15",
+      "bet_type": "連贏",
+      "horses": [
+        "2 泰力",
+        "1 綠至尊"
+      ],
+      "combo": "2 泰力＋1 綠至尊",
+      "stake": 80,
+      "mkt_odds": 9.6,
+      "fair_odds": 9.3,
+      "ev_pct": 3.0,
+      "reason": "低磨損連贏主軸 (-4.3% 池磨損)"
+    },
+    {
+      "race_no": 10,
+      "post_time": "17:15",
+      "bet_type": "位置Q",
+      "horses": [
+        "2 泰力",
+        "1 綠至尊"
+      ],
+      "combo": "2 泰力＋1 綠至尊",
+      "stake": 30,
+      "mkt_odds": 4.2,
+      "fair_odds": 3.8,
+      "ev_pct": 10.7,
+      "reason": "位置Q三甲保護墊"
+    },
+    {
+      "race_no": 10,
+      "post_time": "17:15",
+      "bet_type": "位置",
+      "horses": [
+        "1 綠至尊"
+      ],
+      "combo": "1 綠至尊",
+      "stake": 20,
+      "mkt_odds": 2.6,
+      "fair_odds": 2.16,
+      "ev_pct": 20.6,
+      "reason": "正溢價單位置 (EV>=+2%)"
+    }
+  ],
+  "counter_logs": [
+    "💰 彈性預算上限閘 (≤$500)：今期精選 2 場實投 HK$270，自動留起 HK$230 現金（唔硬湊四／五班低價值場）！",
+    "R9: 三班賽禁買無強溢價大熱獨贏（歷史三班大熱 W ROI -28.4%），資金轉配 Q + QP！"
+  ],
+  "v9_comparison_races": [
+    4,
+    5,
+    9,
+    1
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "9": [
+    {
+      "race_no": 9,
+      "post_time": "16:40",
+      "bet_type": "連贏",
+      "horses": [
+        "1 伯樂之星",
+        "2 超和平"
+      ],
+      "combo": "1 伯樂之星＋2 超和平",
+      "stake": 50,
+      "mkt_odds": 6.6,
+      "fair_odds": 8.6,
+      "ev_pct": -23.3,
+      "reason": "clear 低磨損連贏主軸 (gap 10.7pp)"
+    },
+    {
+      "race_no": 9,
+      "post_time": "16:40",
+      "bet_type": "位置Q",
+      "horses": [
+        "1 伯樂之星",
+        "2 超和平"
+      ],
+      "combo": "1 伯樂之星＋2 超和平",
+      "stake": 50,
+      "mkt_odds": 3.1,
+      "fair_odds": 3.7,
+      "ev_pct": -15.3,
+      "reason": "clear 位置Q高命中鎖利"
+    },
+    {
+      "race_no": 9,
+      "post_time": "16:40",
+      "bet_type": "位置",
+      "horses": [
+        "1 伯樂之星"
+      ],
+      "combo": "1 伯樂之星",
+      "stake": 20,
+      "mkt_odds": 1.6,
+      "fair_odds": 1.56,
+      "ev_pct": 2.6,
+      "reason": "正溢價單位置 (EV>=+2%)"
+    }
+  ],
+  "10": [
+    {
+      "race_no": 10,
+      "post_time": "17:15",
+      "bet_type": "獨贏",
+      "horses": [
+        "2 泰力"
+      ],
+      "combo": "2 泰力",
+      "stake": 20,
+      "mkt_odds": 4.3,
+      "fair_odds": 3.66,
+      "ev_pct": 17.4,
+      "reason": "強結構/正溢價首選 (27.31%)"
+    },
+    {
+      "race_no": 10,
+      "post_time": "17:15",
+      "bet_type": "連贏",
+      "horses": [
+        "2 泰力",
+        "1 綠至尊"
+      ],
+      "combo": "2 泰力＋1 綠至尊",
+      "stake": 80,
+      "mkt_odds": 9.6,
+      "fair_odds": 9.3,
+      "ev_pct": 3.0,
+      "reason": "低磨損連贏主軸 (-4.3% 池磨損)"
+    },
+    {
+      "race_no": 10,
+      "post_time": "17:15",
+      "bet_type": "位置Q",
+      "horses": [
+        "2 泰力",
+        "1 綠至尊"
+      ],
+      "combo": "2 泰力＋1 綠至尊",
+      "stake": 30,
+      "mkt_odds": 4.2,
+      "fair_odds": 3.8,
+      "ev_pct": 10.7,
+      "reason": "位置Q三甲保護墊"
+    },
+    {
+      "race_no": 10,
+      "post_time": "17:15",
+      "bet_type": "位置",
+      "horses": [
+        "1 綠至尊"
+      ],
+      "combo": "1 綠至尊",
+      "stake": 20,
+      "mkt_odds": 2.6,
+      "fair_odds": 2.16,
+      "ev_pct": 20.6,
+      "reason": "正溢價單位置 (EV>=+2%)"
+    }
+  ]
+}
