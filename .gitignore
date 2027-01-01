@@ -4,6 +4,8 @@
 *webhook_info*.json
 *secret*.json
 *credentials*.json
+*vault_key*
+*Reconciled*.csv
 penguin_db.json
 initial_data.js
 preview.html

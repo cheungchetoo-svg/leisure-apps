@@ -410,9 +410,9 @@ function enrichTransaction_(base, cardsMap, rules) {
   else if (u.indexOf('SUSHIRO') !== -1) clean = '壽司郎 Sushiro';
   else if (u.indexOf('PIZZA HUT') !== -1) clean = 'Pizza Hut 必勝客';
   else if (u.indexOf('INNODUCTION') !== -1) clean = '牛角集團 (Innoduction / Kabu)';
-  else if (u.indexOf('FOODVILLE') !== -1) clean = 'Foodville 將軍澳餐飲';
-  else if (u.indexOf('TAMSSHOP') !== -1 || u.indexOf('TAMJAI') !== -1) clean = '譚仔 / TamsShop';
-  else if (u.indexOf('SAKA SAKA') !== -1) clean = 'Saka Saka Limited';
+  else if (u.indexOf('FOODVILLE') !== -1) clean = 'FoodVille 超市 (優品360)';
+  else if (u.indexOf('TAMSSHOP') !== -1 || u.indexOf('TAMJAI') !== -1) clean = "譚仔雲南米線 (Tam's Shop)";
+  else if (u.indexOf('SAKA SAKA') !== -1) clean = '雲湧遊戲 Saka Saka (卡牌/TCG)';
   else if (u.indexOf('YATA') !== -1) clean = '一田超市 YATA';
   else if (u.indexOf('FOOD PANDA') !== -1 || u.indexOf('FOODPANDA') !== -1) clean = 'foodpanda 外賣';
   else if (u.indexOf('MCDONALD') !== -1) clean = "McDonald's 麥當勞";
@@ -428,7 +428,7 @@ function enrichTransaction_(base, cardsMap, rules) {
   else if (u.indexOf('ADOBE') !== -1) clean = 'Adobe Creative Cloud';
   else if (u.indexOf('GOOGLE*ONE') !== -1 || u.indexOf('GOOGLE ONE') !== -1) clean = 'Google One 雲端月費';
   else if (u.indexOf('GOOGLE*CLOUD') !== -1) clean = 'Google Cloud 雲端服務';
-  else if (u.indexOf('GOOGLE') !== -1) clean = 'Google Play / 服務';
+  else if (u.indexOf('GOOGLE') !== -1) clean = 'Google One / Play 訂閱';
   else if (u.indexOf('U7BUY') !== -1) clean = 'U7BUY 遊戲平台';
   else if (u.indexOf('MARVELSNAP') !== -1) clean = 'Marvel Snap (Xsolla 遊戲)';
   else if (u.indexOf('XSOLLA') !== -1) clean = 'Xsolla 遊戲平台';
@@ -442,8 +442,8 @@ function enrichTransaction_(base, cardsMap, rules) {
   else if (u.indexOf('HKTVMALL') !== -1 || u.indexOf('HKTV MALL') !== -1) clean = 'HKTVmall 網購';
   else if (u.indexOf('FUN TO READ') !== -1) clean = 'Fun To Read 書店';
   else if (u.indexOf('HOMELESS') !== -1) clean = 'HOMELESS 啟德家品';
-  else if (u.indexOf('MAXSCENE') !== -1) clean = 'Maxscene International (KPay)';
-  else if (u.indexOf('THE PEARL') !== -1) clean = 'The Pearl (KPay)';
+  else if (u.indexOf('MAXSCENE') !== -1) clean = 'Maxscene Wine Shop 美酒專門店';
+  else if (u.indexOf('THE PEARL') !== -1) clean = 'The Pearl 尖沙咀西餐廳';
   else if (u.indexOf('HONG KONG T') !== -1) clean = 'HKT 香港電訊';
   else if (u.indexOf('KONGGUESS') !== -1) clean = 'Kongguess 消費';
   else if (u.indexOf('SMART PARKING') !== -1) clean = 'Smart Parking 停車場';
@@ -463,18 +463,21 @@ function enrichTransaction_(base, cardsMap, rules) {
   }
   if (!cat) {
     if (u.indexOf('PAYME') !== -1) cat = 'payme_topup';
-    else if (u.indexOf('DCC FEE-NON-HK MERCHANT') !== -1) cat = 'bills_family';
+    else if (u.indexOf('DCC FEE-NON-HK MERCHANT') !== -1) cat = 'fx_fees';
+    else if (u.indexOf('WECHAT PAY') !== -1 || /ALIPAYHK[\s\*]+ALIPAY\b/.test(u)) cat = 'wechat_alipay';
+    else if (/OCTOPUS|MTR|KMB|CITYBUS|FERRY/.test(u)) cat = 'octopus_transit';
     else if (u.indexOf('UBER *ONE') !== -1 || u.indexOf('UBER ONE') !== -1) cat = 'subscriptions';
-    else if (/UBER|UBR |OCTOPUS|PARKING|SUN HUNG KAI|TRANSPORT DEPARTMENT|MTR|KMB|TAXI|SHELL|ESSO/.test(u)) cat = 'octopus_transport';
-    else if (/SUKIYA|GENKI SUSHI|SEN RYO|SEN-RYO|SUSHIRO|PIZZA HUT|INNODUCTION|FOODVILLE|TAMSSHOP|SAKA SAKA|THE PEARL|FOOD PANDA|FOODPANDA|MCDONALD|MOS BURGER|PEPPER LUNCH|TAI HING|CAFE|RESTAURANT|STARBUCKS|TAMJAI|KEETA/.test(u)) cat = 'dining';
-    else if (/DISNEY|NETFLIX|SPOTIFY|GROK|KAHOOT|CANVA|ADOBE|U7BUY|XSOLLA|MARVELSNAP|EASYSBC|NAMCO|JUMPIN GYM|GOOGLE|PLAYSTATION|NINTENDO|APPLE\.COM\/BILL|NOW TV|YOUTUBE|OPENAI|CLAUDE/.test(u)) cat = 'subscriptions';
-    else if (/YATA|CHOW TAI FOOK|HKTVMALL|HKTV MALL|FUN TO READ|HOMELESS|SEVEN ELEVE|WECHAT PAY|ALIPAYHK\*ALIPAY|KONGGUESS|TAOBAO|PARKNSHOP|WELLCOME|UNIQLO|AEON|DONKI|AMAZON/.test(u)) cat = 'shopping';
-    else if (/HONG KONG T|MAXSCENE|CLP|CSL|SMARTONE|3HK|ZURICH|CTF LIFE|AIA|MANULIFE/.test(u)) cat = 'bills_family';
-    else if (/CATHAY|HK EXPRESS|TRIP\.COM|TRIP COM|MINISTRY OF VILLAS|AGODA|HERTZ|KLOOK|GETYOURGUIDE|AIRLINES/.test(u)) cat = 'travel';
+    else if (/UBER|UBR |PARKING|SUN HUNG KAI|TRANSPORT DEPARTMENT|TAXI|SHELL|ESSO|CALTEX|AUTOTOLL|HKEV/.test(u)) cat = 'uber_drive';
+    else if (/SAKA SAKA|U7BUY|XSOLLA|MARVELSNAP|NAMCO|JUMPIN GYM|PLAYSTATION|NINTENDO|STEAM|APPLE\.COM\/BILL|BANDAI|POP MART|TOYSRUS/.test(u)) cat = 'games_hobby';
+    else if (/DISNEY|NETFLIX|SPOTIFY|GROK|KAHOOT|CANVA|ADOBE|EASYSBC|GOOGLE|NOW TV|YOUTUBE|OPENAI|CLAUDE|PATREON/.test(u)) cat = 'subscriptions';
+    else if (/FOODVILLE|MAXSCENE|YATA|CHOW TAI FOOK|HKTVMALL|HKTV MALL|FUN TO READ|HOMELESS|SEVEN ELEVE|CIRCLE K|KONGGUESS|TAOBAO|PARKNSHOP|WELLCOME|FUSION|TASTE|UNIQLO|AEON|DONKI|AMAZON|MANNINGS|WATSONS|IKEA|DECATHLON|LOG-ON|SOGO/.test(u)) cat = 'shopping';
+    else if (/SUKIYA|GENKI SUSHI|SEN RYO|SEN-RYO|SUSHIRO|PIZZA HUT|INNODUCTION|TAMSSHOP|THE PEARL|FOOD PANDA|FOODPANDA|MCDONALD|MOS BURGER|PEPPER LUNCH|TAI HING|CAFE|RESTAURANT|STARBUCKS|PACIFIC COFFEE|TAMJAI|KEETA|MAXIM|FAIRWOOD/.test(u)) cat = 'dining';
+    else if (/CATHAY|HK EXPRESS|TRIP\.COM|TRIP COM|MINISTRY OF VILLAS|AGODA|BOOKING\.COM|EXPEDIA|AIRBNB|HERTZ|KLOOK|KKDAY|GETYOURGUIDE|AIRLINES|HOTEL/.test(u)) cat = 'travel';
+    else if (/HONG KONG T|HKT|CLP|HK ELECTRIC|WATER SUPPLIES|CSL|SMARTONE|3HK|ZURICH|CTF LIFE|AIA|MANULIFE|PRUDENTIAL|BUPA/.test(u)) cat = 'bills_family';
     else cat = 'other';
   }
 
-  const isSub = /DISNEY|NETFLIX|SPOTIFY|GROK|KAHOOT|CANVA|ADOBE|UBER \*ONE|APPLE\.COM\/BILL|NOW TV|GOOGLE|EASYSBC|XSOLLA|PLAYSTATION|ICLOUD|OPENAI|CLAUDE/.test(u);
+  const isSub = (cat === 'subscriptions');
   const status = base.status || (isReturn ? '已退款' : (u.indexOf('PENDING') !== -1 ? '預授權 (Pending)' : '已入帳'));
   const hkd = base.amount_hkd !== undefined ? base.amount_hkd : Math.round(base.amount * (FX_RATES[base.currency] || 1.0) * 100) / 100;
   const cardLast4 = String(base.card_last4 || '0001');

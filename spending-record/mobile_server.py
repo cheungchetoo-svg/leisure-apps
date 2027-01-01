@@ -186,9 +186,9 @@ def clean_and_categorize(raw_m: str, rules: list, preset_cat: str = "", preset_c
     elif "SUSHIRO" in u: clean = "壽司郎 Sushiro"
     elif "PIZZA HUT" in u: clean = "Pizza Hut 必勝客"
     elif "INNODUCTION" in u: clean = "牛角集團 (Innoduction / Kabu)"
-    elif "FOODVILLE" in u: clean = "Foodville 將軍澳餐飲"
-    elif "TAMSSHOP" in u or "TAMJAI" in u: clean = "譚仔 / TamsShop"
-    elif "SAKA SAKA" in u: clean = "Saka Saka Limited"
+    elif "FOODVILLE" in u: clean = "FoodVille 超市 (優品360)"
+    elif "TAMSSHOP" in u or "TAMJAI" in u: clean = "譚仔雲南米線 (Tam's Shop)"
+    elif "SAKA SAKA" in u: clean = "雲湧遊戲 Saka Saka (卡牌/TCG)"
     elif "YATA SUPERMARKET" in u or "YATA " in u: clean = "一田超市 YATA"
     elif "FOOD PANDA" in u or "FOODPANDA" in u: clean = "foodpanda 外賣"
     elif "MCDONALD" in u: clean = "McDonald's 麥當勞"
@@ -204,7 +204,7 @@ def clean_and_categorize(raw_m: str, rules: list, preset_cat: str = "", preset_c
     elif "ADOBE" in u: clean = "Adobe Creative Cloud"
     elif "GOOGLE*ONE" in u or "GOOGLE ONE" in u: clean = "Google One 雲端月費"
     elif "GOOGLE*CLOUD" in u: clean = "Google Cloud 雲端服務"
-    elif "GOOGLE" in u: clean = "Google Play / 服務"
+    elif "GOOGLE" in u: clean = "Google One / Play 訂閱"
     elif "U7BUY" in u: clean = "U7BUY 遊戲平台"
     elif "MARVELSNAP" in u: clean = "Marvel Snap (Xsolla 遊戲)"
     elif "XSOLLA" in u: clean = "Xsolla 遊戲平台"
@@ -218,8 +218,8 @@ def clean_and_categorize(raw_m: str, rules: list, preset_cat: str = "", preset_c
     elif "HKTVMALL" in u or "HKTV MALL" in u: clean = "HKTVmall 網購"
     elif "FUN TO READ" in u: clean = "Fun To Read 書店"
     elif "HOMELESS" in u: clean = "HOMELESS 啟德家品"
-    elif "MAXSCENE" in u: clean = "Maxscene International (KPay)"
-    elif "THE PEARL" in u: clean = "The Pearl (KPay)"
+    elif "MAXSCENE" in u: clean = "Maxscene Wine Shop 美酒專門店"
+    elif "THE PEARL" in u: clean = "The Pearl 尖沙咀西餐廳"
     elif "HONG KONG TELE" in u or "HONG KONG T" in u: clean = "HKT 香港電訊"
     elif "KONGGUESS" in u: clean = "Kongguess 消費"
     elif "SMART PARKING" in u: clean = "Smart Parking 停車場"
@@ -234,18 +234,34 @@ def clean_and_categorize(raw_m: str, rules: list, preset_cat: str = "", preset_c
                 cat = r["category"]
                 break
     if not cat:
-        if "PAYME" in u: cat = "payme_topup"
-        elif "DCC FEE-NON-HK MERCHANT" in u: cat = "bills_family"
-        elif "UBER *ONE" in u or "UBER ONE" in u: cat = "subscriptions"
-        elif any(k in u for k in ["UBER", "UBR ", "OCTOPUS", "PARKING", "SUN HUNG KAI", "TRANSPORT DEPARTMENT", "MTR", "KMB", "TAXI", "SHELL", "ESSO"]): cat = "octopus_transport"
-        elif any(k in u for k in ["SUKIYA", "GENKI SUSHI", "SEN RYO", "SEN-RYO", "SUSHIRO", "PIZZA HUT", "INNODUCTION", "FOODVILLE", "TAMSSHOP", "SAKA SAKA", "THE PEARL", "FOOD PANDA", "FOODPANDA", "MCDONALD", "MOS BURGER", "PEPPER LUNCH", "TAI HING", "CAFE", "RESTAURANT", "STARBUCKS", "TAMJAI", "KEETA"]): cat = "dining"
-        elif any(k in u for k in ["DISNEY", "NETFLIX", "SPOTIFY", "GROK", "KAHOOT", "CANVA", "ADOBE", "U7BUY", "XSOLLA", "MARVELSNAP", "EASYSBC", "NAMCO", "JUMPIN GYM", "GOOGLE", "PLAYSTATION", "NINTENDO", "APPLE.COM/BILL", "NOW TV", "YOUTUBE", "OPENAI", "CLAUDE"]): cat = "subscriptions"
-        elif any(k in u for k in ["YATA", "CHOW TAI FOOK", "HKTVMALL", "HKTV MALL", "FUN TO READ", "HOMELESS", "SEVEN ELEVE", "WECHAT PAY", "ALIPAYHK*ALIPAY", "KONGGUESS", "TAOBAO", "PARKNSHOP", "WELLCOME", "UNIQLO", "AEON", "DONKI"]): cat = "shopping"
-        elif any(k in u for k in ["HONG KONG T", "MAXSCENE", "CLP", "CSL", "SMARTONE", "3HK", "ZURICH", "CTF LIFE"]): cat = "bills_family"
-        elif any(k in u for k in ["CATHAY", "HK EXPRESS", "TRIP.COM", "TRIP COM", "MINISTRY OF VILLAS", "AGODA", "HERTZ", "KLOOK", "GETYOURGUIDE"]): cat = "travel"
-        else: cat = "other"
+        if "PAYME" in u:
+            cat = "payme_topup"
+        elif "DCC FEE-NON-HK MERCHANT" in u:
+            cat = "fx_fees"
+        elif "WECHAT PAY" in u or re.search(r"ALIPAYHK[\s\*]+ALIPAY\b", u):
+            cat = "wechat_alipay"
+        elif "OCTOPUS" in u or any(k in u for k in ["MTR", "KMB", "CITYBUS", "FERRY"]):
+            cat = "octopus_transit"
+        elif "UBER *ONE" in u or "UBER ONE" in u:
+            cat = "subscriptions"
+        elif any(k in u for k in ["UBER", "UBR ", "PARKING", "SUN HUNG KAI", "TRANSPORT DEPARTMENT", "TAXI", "SHELL", "ESSO", "CALTEX", "AUTOTOLL", "HKEV"]):
+            cat = "uber_drive"
+        elif any(k in u for k in ["SAKA SAKA", "U7BUY", "XSOLLA", "MARVELSNAP", "NAMCO", "JUMPIN GYM", "PLAYSTATION", "NINTENDO", "STEAM", "APPLE.COM/BILL", "BANDAI", "POP MART", "TOYSRUS"]):
+            cat = "games_hobby"
+        elif any(k in u for k in ["DISNEY", "NETFLIX", "SPOTIFY", "GROK", "KAHOOT", "CANVA", "ADOBE", "EASYSBC", "GOOGLE", "NOW TV", "YOUTUBE", "OPENAI", "CLAUDE", "PATREON"]):
+            cat = "subscriptions"
+        elif any(k in u for k in ["FOODVILLE", "MAXSCENE", "YATA", "CHOW TAI FOOK", "HKTVMALL", "HKTV MALL", "FUN TO READ", "HOMELESS", "SEVEN ELEVE", "CIRCLE K", "KONGGUESS", "TAOBAO", "PARKNSHOP", "WELLCOME", "FUSION", "TASTE", "MARKET PLACE", "UNIQLO", "AEON", "DONKI", "MANNINGS", "WATSONS", "IKEA", "DECATHLON", "LOG-ON", "SOGO"]):
+            cat = "shopping"
+        elif any(k in u for k in ["SUKIYA", "GENKI SUSHI", "SEN RYO", "SEN-RYO", "SUSHIRO", "PIZZA HUT", "INNODUCTION", "TAMSSHOP", "THE PEARL", "FOOD PANDA", "FOODPANDA", "MCDONALD", "MOS BURGER", "PEPPER LUNCH", "TAI HING", "CAFE", "RESTAURANT", "STARBUCKS", "PACIFIC COFFEE", "TAMJAI", "KEETA", "MAXIM", "FAIRWOOD"]):
+            cat = "dining"
+        elif any(k in u for k in ["CATHAY", "HK EXPRESS", "TRIP.COM", "TRIP COM", "MINISTRY OF VILLAS", "AGODA", "BOOKING.COM", "EXPEDIA", "AIRBNB", "HERTZ", "KLOOK", "KKDAY", "GETYOURGUIDE", "JAPAN", "HOTEL"]):
+            cat = "travel"
+        elif any(k in u for k in ["HONG KONG T", "HKT", "CLP", "HK ELECTRIC", "WATER SUPPLIES", "CSL", "SMARTONE", "3HK", "CHINA MOBILE", "ZURICH", "CTF LIFE", "AIA", "PRUDENTIAL", "BUPA"]):
+            cat = "bills_family"
+        else:
+            cat = "other"
 
-    is_sub = any(k in u for k in ["DISNEY", "NETFLIX", "SPOTIFY", "GROK", "KAHOOT", "CANVA", "ADOBE", "UBER *ONE", "APPLE.COM/BILL", "NOW TV", "GOOGLE", "EASYSBC", "XSOLLA", "PLAYSTATION"])
+    is_sub = (cat == "subscriptions")
     status = "已退款" if is_return else ("預授權 (Pending)" if "PENDING" in u else "已入帳")
     return clean, ch, cat, is_sub, status
 
@@ -826,6 +842,8 @@ def classify_and_extract_ocr(lines: list, db: dict) -> dict:
 
 
 def hourly_sync_worker():
+    if os.environ.get("PENGUIN_DISABLE_GMAIL_BG") == "1":
+        return
     while True:
         time.sleep(3600)
         try:
